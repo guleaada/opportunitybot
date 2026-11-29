@@ -5253,20 +5253,21 @@
     "reasoning": "No reasoning returned.",
     "id": "6d63c8106736202f",
     "first_seen": "2026-08-23T05:35:06.654157+00:00",
-    "last_updated": "2026-09-20T09:41:37.330395+00:00",
+    "last_updated": "2026-11-29T13:59:36.297773+00:00",
     "analysis_recovery_queued": true,
     "deadline": "2026-08-28"
   },
   "cce47d178ed00810": {
     "url": "https://opportunitydesk.org/2026/08/22/mitacs-globalink-research-award-program-2026/",
     "title": "Mitacs Globalink Research Award (GRA) Program 2026",
-    "status": "unknown",
+    "status": "filtered_out",
     "eligibility_status": "UNCERTAIN",
     "reasoning": "No reasoning returned.",
     "id": "cce47d178ed00810",
     "first_seen": "2026-08-23T05:35:38.516687+00:00",
-    "last_updated": "2026-08-23T05:35:38.516695+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-11-29T13:59:38.601002+00:00",
+    "analysis_recovery_queued": true,
+    "reason": "Candidate is not a full-time student, but the award requires senior undergraduate, graduate or postdoctoral status"
   },
   "79669dfcc3277193": {
     "url": "https://opportunitydesk.org/2026/08/22/lester-b-pearson-international-student-scholarships-2027/",
@@ -5408,14 +5409,15 @@
   "5c6712b3f2a48998": {
     "url": "https://opportunitiesforyouth.org/2026/08/23/eac-student-mobility-scholarship-2026-2027-197-fully-funded-undergraduate-masters-phd-scholarships-across-east-africa/",
     "title": "USIU-Africa EAC Scholarship 2026: Fully Funded Master’s Scholarships in Kenya for EAC Students",
-    "status": "legitimacy_unknown",
+    "status": "closed",
     "credibility_status": "NEEDS_VERIFICATION",
     "source_tier": "TIER_3",
     "reasoning": "No reasoning returned.",
     "id": "5c6712b3f2a48998",
     "first_seen": "2026-08-24T05:42:14.448633+00:00",
-    "last_updated": "2026-08-24T05:42:14.448642+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-11-29T14:00:09.457885+00:00",
+    "analysis_recovery_queued": true,
+    "deadline": "2026-09-10"
   },
   "f16938c057c5e81e": {
     "url": "https://opportunitiescorners.com/world-leaders-convention-2027-in-austria/",
@@ -5535,13 +5537,32 @@
   "7829e9edec8dd813": {
     "url": "https://opportunitiesforyouth.org/2026/08/24/insait-graduate-research/",
     "title": "PhD at INSAIT in Bulgaria: Fully Funded Doctoral Fellowship of €39,684 Per Year for International Students",
-    "status": "unknown",
-    "eligibility_status": "UNCERTAIN",
+    "status": "analyzed",
+    "eligibility_status": "PROBABLY_ELIGIBLE",
     "reasoning": "No reasoning returned.",
     "id": "7829e9edec8dd813",
     "first_seen": "2026-08-25T05:35:24.715093+00:00",
-    "last_updated": "2026-08-25T05:35:24.715101+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-11-29T14:02:57.728419+00:00",
+    "analysis_recovery_queued": true,
+    "score": 5.6,
+    "category": null,
+    "official_url": "https://opportunitiesforyouth.org/2026/08/24/insait-graduate-research/",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [
+      "Curriculum Vitae",
+      "Degree Certificates",
+      "University Transcripts",
+      "Recommendation Letters (optional)",
+      "Motivation Letter",
+      "English Language Proficiency evidence (optional)"
+    ]
   },
   "cf6fdb023389fa38": {
     "url": "https://www.opportunitiesforafricans.com/the-heirs-holdings-graduate-trainee-programme-2026-for-young-nigerian-graduates/",
@@ -5598,13 +5619,21 @@
   "810304eb0b91c9d4": {
     "url": "https://opportunitydesk.org/2026/08/24/zukunftskolleg-postdoctoral-fellowships-2026/",
     "title": "Zukunftskolleg Postdoctoral Fellowships 2026",
-    "status": "unknown",
-    "eligibility_status": "UNCERTAIN",
-    "reasoning": "No reasoning returned.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "reasoning": "The Zukunftskolleg Postdoctoral Fellowship explicitly requires applicants to hold a doctoral degree awarded between 30 Sep 2024 and 1 Oct 2026 (or earlier under limited exceptions). The candidate only has a BSc and no PhD, which directly violates this core eligibility criterion. English proficiency is also required, but the candidate lacks a certified proof (though it could be obtained). Nationality is not restricted, and there is no age or student‑status requirement that blocks the candidate.",
     "id": "810304eb0b91c9d4",
     "first_seen": "2026-08-25T05:39:43.489870+00:00",
-    "last_updated": "2026-08-25T05:39:43.489878+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-11-29T14:04:06.445902+00:00",
+    "analysis_recovery_queued": true,
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Doctoral degree required; candidate only holds a BSc (degree level mismatch)"
+    ],
+    "addressable_gaps": [
+      "English language certification (Duolingo, MOI, or other accepted test) can be obtained"
+    ]
   },
   "74f48f452a0d8e2c": {
     "url": "https://opportunitydesk.org/2026/08/24/global-mental-health-africa-conference-scholarship-2027/",
@@ -25347,5 +25376,113 @@
     "id": "563dd62bb1539ac8",
     "first_seen": "2026-11-28T14:14:05.687863+00:00",
     "last_updated": "2026-11-28T14:14:05.687885+00:00"
+  },
+  "13058e730f3f41e6": {
+    "url": "https://opportunitiescorners.com/law-ai-summer-fellowship-2027-in-uk/",
+    "title": "Law AI Summer Fellowship 2027 in UK (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing provides no official website or institutional email for the Institute for Law & AI; the only contact is a generic Gmail address, which is a common red flag for fraudulent programs. While no application fee is mentioned, the lack of verifiable organizational details and the reliance on an aggregator page make the legitimacy uncertain.",
+    "id": "13058e730f3f41e6",
+    "first_seen": "2026-11-29T14:05:30.838519+00:00",
+    "last_updated": "2026-11-29T14:05:30.838538+00:00"
+  },
+  "68180773a9f5ece5": {
+    "url": "https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/",
+    "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The page describes a six‑month, fully funded fellowship by Mono, a known fintech company, and does not request any application or participation fees. However, the listing is on an aggregator site, uses only the aggregator's contact emails, and provides no direct link to an official Mono webpage, making it impossible to verify the program's existence independently.",
+    "id": "68180773a9f5ece5",
+    "first_seen": "2026-11-29T14:05:59.110814+00:00",
+    "last_updated": "2026-11-29T14:05:59.110834+00:00"
+  },
+  "6524857a69eb7493": {
+    "url": "https://opportunitiescorners.com/heidelberg-laureate-forum-2027/",
+    "title": "Heidelberg Laureate Forum 2027 in Germany (Fully Funded)",
+    "status": "closed",
+    "deadline": null,
+    "id": "6524857a69eb7493",
+    "first_seen": "2026-11-29T14:08:14.907344+00:00",
+    "last_updated": "2026-11-29T14:08:14.907368+00:00"
+  },
+  "3f5bd6dbe1c14c54": {
+    "url": "https://www.opportunitiesforafricans.com/the-innocent-chukwuma-social-impact-chair-and-fellowship-icsicf-2027-for-young-nigerians/",
+    "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "No stated English language test requirement (likely unnecessary given Nigerian program)",
+      "Degree level not specified — fellowship does not appear to require a specific degree"
+    ],
+    "blocking_issues": [
+      "Nationality: program is exclusively for Nigerians; candidate is an Ethiopian national",
+      "Requires at least two years of demonstrated impact in Nigeria's justice/human rights sector — candidate has no Nigeria-based justice-sector work",
+      "Requires applicants to be actively working on issues affecting Nigeria's justice system (legal aid, judiciary CSO leadership, legal advocacy, legal practice) — candidate's background is AI development, marketing and psychology"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The ICSICF fellowship is explicitly restricted to 'young Nigerians' — the title, the eligibility section ('The fellowship is open to young Nigerians working to improve the justice system'), and the requirement of 'At least two years of impact in Nigeria' plus active work on 'issues affecting Nigeria's justice system' all exclude the candidate. The candidate is an Ethiopian national with no stated connection to Nigeria's justice or human rights sector. Although the age criterion (18–35; candidate is 27) is met, nationality and the Nigeria-specific impact requirement are hard blockers.",
+    "id": "3f5bd6dbe1c14c54",
+    "first_seen": "2026-11-29T14:08:22.375325+00:00",
+    "last_updated": "2026-11-29T14:08:22.375347+00:00"
+  },
+  "b0127a7c77b2f65b": {
+    "url": "https://tinyurl.com/fellowships-for-students",
+    "title": "International Fellowships | Scholarships365",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Specific eligibility criteria for each listed fellowship (nationality restrictions, age limits, degree requirements, current student/enrollment status, language proficiency requirements, work experience expectations, etc.)"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [],
+    "reasoning": "The provided text is a listing page (Scholarships365 'International Fellowships') showing 12 distinct fellowships with only titles, countries, dates, and one-line descriptions. No eligibility requirements — nationality, age caps, degree level, student status, language tests, or other criteria — are stated for any individual fellowship. Since the candidate's eligibility depends entirely on the specific fellowship they would apply to, and the page omits all decision-relevant criteria for each, it is impossible to determine whether the candidate is blocked or eligible. This is not a routine omission but a complete absence of criteria for the actual programs.",
+    "id": "b0127a7c77b2f65b",
+    "first_seen": "2026-11-29T14:12:04.026954+00:00",
+    "last_updated": "2026-11-29T14:12:04.026976+00:00"
+  },
+  "d0c9d95c660605dc": {
+    "url": "https://www.scholarshipsads.com/fellowship-scholarships",
+    "title": "Fellowship Scholarships | ScholarshipsAds",
+    "status": "filtered_out",
+    "reason": "This is an empty aggregator filter page showing 0 fellowship scholarships, not an actual opportunity.",
+    "id": "d0c9d95c660605dc",
+    "first_seen": "2026-11-29T14:12:17.495409+00:00",
+    "last_updated": "2026-11-29T14:12:17.495429+00:00"
+  },
+  "0ed190318d26e302": {
+    "url": "https://opportunitiesforeveryone.net/applications-are-now-open-for-the-fully-funded-umholi-we-africa-fellowship-cohort-5",
+    "title": "Applications are now open for the Fully Funded Umholi We Africa Fellowship Cohort 5 | opportunitiesforeveryone.net",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The page content is unavailable behind a verification interstitial, so no substantive details about the fellowship, organizer, fees, or official source were provided. The automated scan reported no red flags or trust signals, but this is not enough evidence to assess legitimacy.",
+    "id": "0ed190318d26e302",
+    "first_seen": "2026-11-29T14:12:46.737555+00:00",
+    "last_updated": "2026-11-29T14:12:46.737576+00:00"
+  },
+  "d78eee10eb51d697": {
+    "url": "https://opportunitiesforyouth.org/2026/07/17/2026-world-bank-group-africa-fellowship-program-apply?amp=1",
+    "title": "World Bank Group Africa Fellowship Program 2027: Fully Funded 6-Month Fellowship for African PhD Candidates and Graduates - Opportunities for Youth",
+    "status": "closed",
+    "deadline": "2026-08-25",
+    "id": "d78eee10eb51d697",
+    "first_seen": "2026-11-29T14:13:08.774065+00:00",
+    "last_updated": "2026-11-29T14:13:08.774087+00:00"
+  },
+  "f5016500df5a47cf": {
+    "url": "https://opportunitiesfeed.com/2026/05/06/africa-fellows-in-education-program",
+    "title": "Africa Fellows in Education Program (AFEP) 2026/2027 — Fully Funded Fellowship for African Researchers - Opportunities Feed",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The page returned only a verification/loading message ('Please wait while your request is being verified...') with no substantive program content, fee details, or official source material. The automated scan found no red-flag phrases or trust signals, but the lack of accessible content means there is insufficient evidence to assess legitimacy.",
+    "id": "f5016500df5a47cf",
+    "first_seen": "2026-11-29T14:13:40.336680+00:00",
+    "last_updated": "2026-11-29T14:13:40.336703+00:00"
   }
 }

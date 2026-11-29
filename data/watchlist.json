@@ -271,45 +271,19 @@
     "title": "NUS IRIS Internship 2027 in Singapore (Fully Funded)",
     "retry_analysis": true,
     "reason": "closed at discovery; likely annual",
-    "added": "2026-09-20T09:41:37.340854+00:00",
-    "last_checked": "2026-09-20T09:41:07.170739",
+    "added": "2026-11-29T13:59:36.321259+00:00",
+    "last_checked": "2026-11-29T13:59:33.392264",
     "last_known_deadline": "2026-08-28"
-  },
-  "cce47d178ed00810": {
-    "id": "cce47d178ed00810",
-    "url": "https://opportunitydesk.org/2026/08/22/mitacs-globalink-research-award-program-2026/",
-    "title": "Mitacs Globalink Research Award (GRA) Program 2026",
-    "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-21T10:28:07.239706+00:00",
-    "last_checked": "2026-09-21T10:28:07.239028"
   },
   "5c6712b3f2a48998": {
     "id": "5c6712b3f2a48998",
     "url": "https://opportunitiesforyouth.org/2026/08/23/eac-student-mobility-scholarship-2026-2027-197-fully-funded-undergraduate-masters-phd-scholarships-across-east-africa/",
     "title": "USIU-Africa EAC Scholarship 2026: Fully Funded Master’s Scholarships in Kenya for EAC Students",
     "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-21T10:32:12.332832+00:00",
-    "last_checked": "2026-09-21T10:32:12.332226"
-  },
-  "7829e9edec8dd813": {
-    "id": "7829e9edec8dd813",
-    "url": "https://opportunitiesforyouth.org/2026/08/24/insait-graduate-research/",
-    "title": "PhD at INSAIT in Bulgaria: Fully Funded Doctoral Fellowship of €39,684 Per Year for International Students",
-    "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-22T09:40:58.807382+00:00",
-    "last_checked": "2026-09-22T09:40:58.806664"
-  },
-  "810304eb0b91c9d4": {
-    "id": "810304eb0b91c9d4",
-    "url": "https://opportunitydesk.org/2026/08/24/zukunftskolleg-postdoctoral-fellowships-2026/",
-    "title": "Zukunftskolleg Postdoctoral Fellowships 2026",
-    "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-22T09:40:59.132991+00:00",
-    "last_checked": "2026-09-22T09:40:59.131977"
+    "reason": "closed at discovery; likely annual",
+    "added": "2026-11-29T14:00:09.481654+00:00",
+    "last_checked": "2026-11-29T13:59:38.640220",
+    "last_known_deadline": "2026-09-10"
   },
   "8ab0c6ef208236d7": {
     "id": "8ab0c6ef208236d7",
@@ -1559,5 +1533,66 @@
     "id": "13ba948ddf0074e6",
     "added": "2026-11-27T14:47:08.896172+00:00",
     "last_checked": "2026-11-27T14:47:08.895347"
+  },
+  "327b5f8d35a58f3f": {
+    "url": "https://www.scholarshipsads.com/fully-funded-fellowship-scholarships",
+    "title": "Fully Funded Fellowship Scholarships | ScholarshipsAds",
+    "retry_analysis": true,
+    "snippet": "Deadlines vary by country of origin; applicants should check with their local Swiss embassy or diplomatic representation for the exact deadline. Applications open 20 August 2026 for study starting September 2027.\n\nThe Swiss Government Excellence Scholarships are offered by the Swiss Confederation through the State Secretariat for Education, Research and Innovation (SERI) to support foreign s...\n\nRead More\n\nIliad Fellowship in Applied Mathematics for AI Alignment 2026 27 days left [...] ### Iliad Fellowship in Applied Mathematics for AI Alignment 2026\n\n Fully Funded\n Fellowship\n Applied Mathematics\n International Students\n USA, UK\n Deadline: 19 Oct 2026\n\nThe Iliad Fellowship in Applied Mathematics for AI Alignment 2026 is a fully funded fellowship offered by Iliad to outstanding international students pursuing advanced research in...\n\nRead More\n\nEAC Youth Fellowship for Emerging East African Leaders Reopens Sep 2027\n\n### EAC Youth Fellowship for Emerging East African Leaders [...] The Heilbronn AI Fellowships 2026 in Germany offer an excellent opportunity for international PhD candidates and postdoctoral researchers to conduct advanced research in Artificial...\n\nRead More\n\nGuggenheim Fellowship 2027 (Study for Free in USA and Canada)\n\n### Guggenheim Fellowship 2027 (Study for Free in USA and Canada)\n\n Fully Funded\n USA Universities, Canada Universities\n Fellowship\n All Subjects\n International Students\n USA, Canada",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "327b5f8d35a58f3f",
+    "added": "2026-11-29T14:07:41.750066+00:00"
+  },
+  "dea8dfa86d1e7ada": {
+    "url": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
+    "title": "One Future Conference Switzerland 2027 (Fully Funded)",
+    "retry_analysis": true,
+    "snippet": "Applications are now open for the One Future Conference Switzerland 2027, an international conference taking place in Geneva, Switzerland, from 14th to 17th April 2027, organized by One Future Conference Inc., which will bring together young leaders, students, professionals, researchers, entrepreneurs, and changemakers from around the world. The program will offer 100 funded opportunities through […] The post One Future Conference Switzerland 2027 (Fully Funded) appeared first on Opportunities Corners .",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "dea8dfa86d1e7ada",
+    "added": "2026-11-29T14:08:06.727563+00:00"
+  },
+  "6524857a69eb7493": {
+    "url": "https://opportunitiescorners.com/heidelberg-laureate-forum-2027/",
+    "title": "Heidelberg Laureate Forum 2027 in Germany (Fully Funded)",
+    "last_known_deadline": null,
+    "reason": "closed at discovery; likely annual",
+    "id": "6524857a69eb7493",
+    "added": "2026-11-29T14:08:14.931500+00:00"
+  },
+  "9cf7e8d66dad0ddd": {
+    "url": "https://www.opportunitiesforafricans.com/the-cell-c-emerging-talent-programme-2027-for-young-south-africans/",
+    "title": "The Cell C Emerging Talent Programme 2027 for young South Africans.",
+    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "retry_analysis": true,
+    "snippet": "Application Deadline: Unspecified Applications are now open for the 2027 Cell C Emerging Talent Programme. The Cell C Emerging Talent Programme is a movement. A movement that empowers the next… The post The Cell C Emerging Talent Programme 2027 for young South Africans. appeared first on Opportunities For Africans .",
+    "id": "9cf7e8d66dad0ddd",
+    "added": "2026-11-29T14:09:40.958634+00:00"
+  },
+  "d78eee10eb51d697": {
+    "url": "https://opportunitiesforyouth.org/2026/07/17/2026-world-bank-group-africa-fellowship-program-apply?amp=1",
+    "title": "World Bank Group Africa Fellowship Program 2027: Fully Funded 6-Month Fellowship for African PhD Candidates and Graduates - Opportunities for Youth",
+    "last_known_deadline": "2026-08-25",
+    "reason": "closed at discovery; likely annual",
+    "id": "d78eee10eb51d697",
+    "added": "2026-11-29T14:13:08.798652+00:00"
+  },
+  "aa4049cd0f1c87b4": {
+    "url": "https://www.xhbt.org/open-calls/environmental-photography-award-2027",
+    "title": "Environmental Photography Award 2027 Open Call | XHBT®",
+    "retry_analysis": true,
+    "snippet": "The Grand Prize Winner receives a 5,000 euro grant and an invitation to the exhibition opening in Monaco, including travel and accommodation. Each category winner receives 1,000 euros, and the Public Award and Students' Choice Award winners receive 500 euros each. All shortlisted photographers are featured in the exhibition and accompanying book. [...] The Meridian Award, open to artists worldwide, gives its winner a $2,000 USD cash prize; the deadline is January 15, 2027.\n\nThe Meridian Award is a global art award open to artists worldwide.\n\n### Concorso internazionale di canto del Lirico Sperimentale 2027\n\nSpoleto's Teatro Lirico Sperimentale opens its 81st international singing competition to singers of all nationalities aged 18 to 32. Register by Feb 1, 2027. [...] Submissions are closed (deadline November 1, 2026). The results have not been announced yet.\n\n### Get notified when results are published\n\nWe'll email you once the winners and jury for this call are announced.\n\n# Environmental Photography Award 2027\n\nThe Prince Albert II of Monaco Foundation's free annual competition recognises photographers using visual storytelling to raise environmental awareness.",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "aa4049cd0f1c87b4",
+    "added": "2026-11-29T14:14:18.813523+00:00"
+  },
+  "c39e54c6dd5ed104": {
+    "url": "https://www.artificialnouveau.com/smalltools/grants/prizes",
+    "title": "Funded Prizes and Awards, Open for Applications | The Grant Desk",
+    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "retry_analysis": true,
+    "snippet": "Van Alen Institute · US-based applicants; international field research travel, with presentations at Van Alen Institute (New York) in Fall 2027 and the second Pan-African Biennale in 2028. · Deadline: 22 Nov 2026 · Award: USD 35,000 travel fellowship; one US-based winner selected through this open call (two Africa-based winners were selected via the 2026 Pan-African Biennale). [...] Theatre Creation scales). APPLICATION: through the Arts Council online services portal; read the 2027 guidelines on the award page first and contact theatre@artscouncil.ie with questions. Opened 20 October 2026. DEADLINE: 19 November 2026 at 17:30.",
+    "id": "c39e54c6dd5ed104",
+    "added": "2026-11-29T14:17:20.455738+00:00"
   }
 }
