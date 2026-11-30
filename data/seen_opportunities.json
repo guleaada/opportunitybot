@@ -25402,11 +25402,21 @@
   "6524857a69eb7493": {
     "url": "https://opportunitiescorners.com/heidelberg-laureate-forum-2027/",
     "title": "Heidelberg Laureate Forum 2027 in Germany (Fully Funded)",
-    "status": "closed",
+    "status": "ineligible",
     "deadline": null,
     "id": "6524857a69eb7493",
     "first_seen": "2026-11-29T14:08:14.907344+00:00",
-    "last_updated": "2026-11-29T14:08:14.907368+00:00"
+    "last_updated": "2026-11-30T16:42:16.213533+00:00",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not enrolled in a Bachelor’s/Master’s program (required for undergraduate/pre‑master applicants)",
+      "Not enrolled in a PhD program (required for graduate applicants)",
+      "Not a postdoctoral researcher with a PhD earned within the past five years"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program requires applicants to be either (a) enrolled undergraduate or pre‑master's students, (b) enrolled PhD students, or (c) postdoctoral researchers who earned their PhD within the last five years. Gulilat is a working professional who is not currently enrolled in any degree program and does not hold a PhD, so she does not fit any of the eligible categories. Nationality is unrestricted and no language test is required, but the enrollment requirement is a hard blocker."
   },
   "3f5bd6dbe1c14c54": {
     "url": "https://www.opportunitiesforafricans.com/the-innocent-chukwuma-social-impact-chair-and-fellowship-icsicf-2027-for-young-nigerians/",
@@ -25484,5 +25494,237 @@
     "id": "f5016500df5a47cf",
     "first_seen": "2026-11-29T14:13:40.336680+00:00",
     "last_updated": "2026-11-29T14:13:40.336703+00:00"
+  },
+  "327b5f8d35a58f3f": {
+    "url": "https://www.scholarshipsads.com/fully-funded-fellowship-scholarships",
+    "title": "Fully Funded Fellowship Scholarships | ScholarshipsAds",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The page is a generic aggregator that lists many \"fully funded\" fellowships without providing concrete details, official contacts, or links to the original scholarship providers. No explicit fee or payment request is shown, but the lack of verifiable program information makes it impossible to confirm legitimacy.",
+    "id": "327b5f8d35a58f3f",
+    "first_seen": "2026-11-30T16:40:03.705532+00:00",
+    "last_updated": "2026-11-30T16:40:03.705549+00:00"
+  },
+  "dea8dfa86d1e7ada": {
+    "url": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
+    "title": "One Future Conference Switzerland 2027 (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The page advertises a fully funded conference but explicitly requires an \"application fee\" with no amount or official payment details, which is a classic red flag. The organizer \"One Future Conference Inc.\" cannot be verified, the only contact is a generic Gmail address, and no direct link to an official conference website is provided.",
+    "id": "dea8dfa86d1e7ada",
+    "first_seen": "2026-11-30T16:40:51.609105+00:00",
+    "last_updated": "2026-11-30T16:40:51.609122+00:00"
+  },
+  "9cf7e8d66dad0ddd": {
+    "url": "https://www.opportunitiesforafricans.com/the-cell-c-emerging-talent-programme-2027-for-young-south-africans/",
+    "title": "The Cell C Emerging Talent Programme 2027 for young South Africans.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality: Ethiopian, program targets South African nationals",
+      "Degree field mismatch: BSc Psychology not listed among eligible qualification areas"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme is explicitly for \"young South Africans\" and requires qualifications in Finance, Marketing, IT, Engineering, Law, Data/Analytics, or HR. The candidate is Ethiopian (not South African) and holds a BSc in Psychology, which is not among the listed eligible fields.",
+    "id": "9cf7e8d66dad0ddd",
+    "first_seen": "2026-11-30T16:43:12.815465+00:00",
+    "last_updated": "2026-11-30T16:43:12.815484+00:00"
+  },
+  "ba6d07cd4cb95b16": {
+    "url": "https://opportunitiescorners.com/trinity-leadership-fellowship-2027-in-usa/",
+    "title": "Trinity Leadership Fellowship 2027 in USA (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The page provides no verifiable official website or institutional contact for the Trinity Leadership Fellowship; the only email shown is a generic Gmail address for the aggregator. There is no clear sponsor information from Trinity Church or a recognized organization, and the description is vague and promotional, which are typical of unverified scholarship listings.",
+    "id": "ba6d07cd4cb95b16",
+    "first_seen": "2026-11-30T16:44:43.622147+00:00",
+    "last_updated": "2026-11-30T16:44:43.622167+00:00"
+  },
+  "05aa83d97c7c772c": {
+    "url": "https://opportunitiescorners.com/rest-and-resilience-fellowship-in-germany-2027/",
+    "title": "Rest and Resilience Fellowship in Germany 2027 (Fully Funded)",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing mentions a \"taz Panter Foundation\" but provides no verifiable official website or direct application link, and the only contact is a generic Gmail address for the aggregator. While no application fee is stated, the lack of independent confirmation of the foundation and the reliance on an aggregator page are insufficient to confirm legitimacy.",
+    "id": "05aa83d97c7c772c",
+    "first_seen": "2026-11-30T16:45:18.631565+00:00",
+    "last_updated": "2026-11-30T16:45:18.631584+00:00"
+  },
+  "7995e0ee24065bfd": {
+    "url": "https://www.instagram.com/p/DcAvrmjM2Go",
+    "title": "Scholarships Corner International on Instagram: \"Fully Funded 6 months Virtual Fellowship 2026–2027 Host: Kennan Institute, USA Duration: October 202…\"",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The provided source is an Instagram post URL with no visible content or details about a scholarship or fellowship. Without any description of the program, fees, contact information, or other relevant information, we cannot assess legitimacy.",
+    "id": "7995e0ee24065bfd",
+    "first_seen": "2026-11-30T16:45:30.167997+00:00",
+    "last_updated": "2026-11-30T16:45:30.168016+00:00"
+  },
+  "55b2c6cc64371308": {
+    "url": "https://www.opportunitiesforafricans.com/merck-group-innovation-cup-2027-for-postgraduate-studentts/",
+    "title": "The Merck Group Innovation Cup 2027 for postgraduate students Worldwide (€25,000 prize and fully funded trip to Darmstadt, Germany)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Degree level mismatch: candidate only has a bachelor's degree, not a PhD, postdoc, or MBA.",
+      "Student status: candidate is not currently a postgraduate student, which is required."
+    ],
+    "addressable_gaps": [
+      "Enroll in a PhD program, postdoctoral position, or an advanced MBA program to meet the postgraduate requirement."
+    ],
+    "reasoning": "The Innovation Cup explicitly requires applicants to be postgraduate students pursuing a PhD, postdoctoral researchers, or advanced MBA students/recent graduates. The candidate holds only a BSc, is not currently enrolled in any postgraduate program, and works as a professional. Therefore the core eligibility criterion (postgraduate status) is not met. No nationality restriction is stated, so citizenship is not a blocker.",
+    "id": "55b2c6cc64371308",
+    "first_seen": "2026-11-30T16:46:27.467349+00:00",
+    "last_updated": "2026-11-30T16:46:27.467368+00:00"
+  },
+  "9927b263859dff7f": {
+    "url": "https://www.opportunitiesforafricans.com/the-jacobs-foundation-cifar-research-fellowship-2026-for-early-and-mid-career-researchers/",
+    "title": "The Jacobs Foundation CIFAR Research Fellowship 2028/2030 for early- and mid-career researchers (CHF 150’000 in funding)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Degree level mismatch: candidate does not have a PhD or equivalent (hard blocker).",
+      "Employment requirement not met: candidate is not employed in a full‑time position at a higher‑education or research institution (hard blocker)."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The fellowship requires candidates to hold a PhD or equivalent degree obtained in or after November 2016 and to be employed full‑time at a higher‑education or research institution (tenure‑track or equivalent). The candidate only has a BSc and is a working professional not employed by a university or research institute, so these core eligibility criteria are not met.",
+    "id": "9927b263859dff7f",
+    "first_seen": "2026-11-30T16:47:52.566801+00:00",
+    "last_updated": "2026-11-30T16:47:52.566819+00:00"
+  },
+  "6aaba2b8b82ccc08": {
+    "url": "https://www.opportunitiesforafricans.com/one-champions-africa-programme-2027-2028-two-year-volunteer-programme-for-young-emerging-leaders/",
+    "title": "ONE Champions Africa Programme 2027/2028 ( two-year volunteer programme) for young emerging Leaders.",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing does not request any application or participation fee, which is a good sign, but it provides only generic @opportunitiesforafricans.com email contacts and no direct link to an official ONE Campaign page, making it impossible to verify the program's authenticity.",
+    "id": "6aaba2b8b82ccc08",
+    "first_seen": "2026-11-30T16:48:26.128224+00:00",
+    "last_updated": "2026-11-30T16:48:26.128241+00:00"
+  },
+  "54c9ac1b5bed071d": {
+    "url": "https://www.linkedin.com/pulse/30-fully-funded-fellowship-opportunities-u9etf",
+    "title": "🚀🌍 30 Fully Funded Fellowship Opportunities, 2026–2027 | Harvard, Oxford, Yale, UNESCO, AI, Journalism, Human Rights, Climate & Leadership Programs",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Student status (must be currently enrolled or a recent graduate)",
+      "Age limit (if any)",
+      "Degree level requirement (e.g., must hold a master's or be a PhD candidate)",
+      "English language proficiency test score (IELTS/TOEFL/acceptable alternatives)",
+      "Nationality eligibility (whether Ethiopian nationals are allowed)"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [],
+    "reasoning": "The program description lists 30 fully funded fellowship opportunities but does not specify any eligibility criteria such as required nationality, student status, age limits, degree level, or English proficiency. Because these criteria are absent, we cannot confirm that the candidate meets them, and they could potentially exclude the candidate.",
+    "id": "54c9ac1b5bed071d",
+    "first_seen": "2026-11-30T16:50:44.478557+00:00",
+    "last_updated": "2026-11-30T16:50:44.478574+00:00"
+  },
+  "5aadcd87032a1aea": {
+    "url": "https://www.scholarshipsads.com/fellowship-scholarships-for-tajikistan-students",
+    "title": "Fellowship Scholarships for Tajikistan Students",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The page is a generic aggregator listing many scholarships without providing specific details, application procedures, or fee information. No explicit red‑flag language (e.g., payment required, guaranteed selection) is present, but there is insufficient evidence to confirm that the listed opportunities are legitimate.",
+    "id": "5aadcd87032a1aea",
+    "first_seen": "2026-11-30T16:52:06.467916+00:00",
+    "last_updated": "2026-11-30T16:52:06.467932+00:00"
+  },
+  "9805d6f70c526359": {
+    "url": "https://opportunitiesforyouth.org/2026/07/17/2026-world-bank-group-africa-fellowship-program-apply",
+    "title": "World Bank Group Africa Fellowship Program 2027: Fully Funded 6-Month Fellowship for African PhD Candidates and Graduates - Opportunities for Youth",
+    "status": "closed",
+    "deadline": "2026-08-25",
+    "id": "9805d6f70c526359",
+    "first_seen": "2026-11-30T16:52:37.740883+00:00",
+    "last_updated": "2026-11-30T16:52:37.740901+00:00"
+  },
+  "1c84b9aab9f8911c": {
+    "url": "https://opportunitiesforyouth.org/2026/11/04/ceps-climate-leadership-programme-2026-2027-fully-funded-opportunity-for-young-climate-leaders-worldwide-apply-now",
+    "title": "CEPS Climate Leadership Programme 2026–2027: Fully Funded Opportunity for Young Climate Leaders Worldwide – Apply Now - Opportunities for Youth",
+    "status": "analyzed",
+    "score": 4.2,
+    "category": "programs",
+    "official_url": "https://opportunitiesforyouth.org/2026/11/04/ceps-climate-leadership-programme-2026-2027-fully-funded-opportunity-for-young-climate-leaders-worldwide-apply-now",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [],
+    "id": "1c84b9aab9f8911c",
+    "first_seen": "2026-11-30T16:55:14.189625+00:00",
+    "last_updated": "2026-11-30T16:55:14.189641+00:00"
+  },
+  "6e15064341389154": {
+    "url": "https://dailyopportunityhub.com/opportunities/761/2027-young-leaders-fellowship-fully-funded-international-leadership-opportunity-for-young-people-aged-18-26",
+    "title": "2027 Young Leaders Fellowship: Fully Funded International Leadership Opportunity for Young People Aged 18–26 | Daily Opportunity Hub",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The fellowship is run by a private organization (MCW Global) and does not require a large application fee, but it does ask accepted participants to pay a refundable $100 deposit via Square, which is a modest but unusual requirement for a fully funded program. The lack of widely known institutional backing and limited publicly verifiable information about MCW Global make it difficult to confirm legitimacy.",
+    "id": "6e15064341389154",
+    "first_seen": "2026-11-30T16:56:19.541091+00:00",
+    "last_updated": "2026-11-30T16:56:19.541108+00:00"
+  },
+  "c8bf8b526cb0068f": {
+    "url": "https://www.applykite.com/scholarships/fully-funded-mccain-global-leaders-program-2026-in-leadership-and-social-change-c8mmbyqrpu",
+    "title": "Scholarship: Fully Funded McCain Global Leaders Program 2026 in Leadership and Social Change | ApplyKite",
+    "status": "closed",
+    "deadline": "2026-02-15",
+    "id": "c8bf8b526cb0068f",
+    "first_seen": "2026-11-30T16:56:28.041600+00:00",
+    "last_updated": "2026-11-30T16:56:28.041617+00:00"
+  },
+  "63c94dd258c37e5a": {
+    "url": "https://opportunitiesforyouth.org/2026/06/09/united-nations-regional-course-in-international-law-2026-santiago-chile-fully-funded-training-for-legal-professionals-from-latin-america-and-the-caribbean?noamp=mobile",
+    "title": "United Nations Regional Course in International Law for Asia-Pacific 2026 in Bangkok, Thailand (Fully Funded Fellowship Available) - Opportunities for Youth",
+    "status": "analyzed",
+    "score": 3.1,
+    "category": "programs",
+    "official_url": "https://opportunitiesforyouth.org/2026/06/09/united-nations-regional-course-in-international-law-2026-santiago-chile-fully-funded-training-for-legal-professionals-from-latin-america-and-the-caribbean?noamp=mobile",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "UNCERTAIN",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [],
+    "id": "63c94dd258c37e5a",
+    "first_seen": "2026-11-30T16:57:28.945385+00:00",
+    "last_updated": "2026-11-30T16:57:28.945403+00:00"
+  },
+  "b9c769defb1c7655": {
+    "url": "https://www.opportunitiesforafricans.com/the-africa-climate-collaborative-young-leaders-committee-2026-for-young-african-climate-leaders/",
+    "title": "The Africa Climate Collaborative Young Leaders’ Committee 2026 for Young African Climate Leaders.",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The posting does not request any application or participation fee and describes a voluntary, unpaid role, which are positive signs. However, the only contact information is a generic email on the aggregator domain and there is no direct link to an official Africa Climate Collaborative website, making it impossible to verify the program’s authenticity.",
+    "id": "b9c769defb1c7655",
+    "first_seen": "2026-11-30T16:58:08.698695+00:00",
+    "last_updated": "2026-11-30T16:58:08.698712+00:00"
   }
 }
