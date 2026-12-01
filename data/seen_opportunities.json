@@ -5659,13 +5659,14 @@
   "8ab0c6ef208236d7": {
     "url": "https://opportunitiesforyouth.org/2026/08/24/unisq-international-phd-scholarship-2027-in-australia-aud-39000-stipend-full-tuition-fees/",
     "title": "UniSQ International PhD Scholarship 2027 in Australia | AUD $39,000 Stipend + Full Tuition Fees",
-    "status": "unknown",
+    "status": "closed",
     "eligibility_status": "UNCERTAIN",
     "reasoning": "No reasoning returned.",
     "id": "8ab0c6ef208236d7",
     "first_seen": "2026-08-25T05:41:54.808585+00:00",
-    "last_updated": "2026-08-25T05:41:54.808598+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-12-01T23:34:35.574303+00:00",
+    "analysis_recovery_queued": true,
+    "deadline": "2026-09-27"
   },
   "bdef2274bca8584b": {
     "url": "https://opportunitiesforyouth.org/2026/08/24/digital-education-council-postgraduate-research-fellowship-2026-research-opportunity-in-ai-and-higher-education/",
@@ -25726,5 +25727,260 @@
     "id": "b9c769defb1c7655",
     "first_seen": "2026-11-30T16:58:08.698695+00:00",
     "last_updated": "2026-11-30T16:58:08.698712+00:00"
+  },
+  "aa4049cd0f1c87b4": {
+    "url": "https://www.xhbt.org/open-calls/environmental-photography-award-2027",
+    "title": "Environmental Photography Award 2027 Open Call | XHBT®",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_4",
+    "reasoning": "The page lists the award but provides no official link to the Prince Albert II of Monaco Foundation, no contact details, and mixes unrelated competitions, which makes verification difficult. While no application fee is mentioned, the lack of verifiable source and vague presentation raise concerns.",
+    "id": "aa4049cd0f1c87b4",
+    "first_seen": "2026-12-01T23:33:48.610340+00:00",
+    "last_updated": "2026-12-01T23:33:48.610359+00:00"
+  },
+  "c39e54c6dd5ed104": {
+    "url": "https://www.artificialnouveau.com/smalltools/grants/prizes",
+    "title": "Funded Prizes and Awards, Open for Applications | The Grant Desk",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality/residency requirement: program limited to US-based applicants"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly states it is open only to US-based applicants. The candidate is an Ethiopian national residing in Laos, which does not meet this nationality/residency requirement. This is a hard blocker.",
+    "id": "c39e54c6dd5ed104",
+    "first_seen": "2026-12-01T23:33:52.636276+00:00",
+    "last_updated": "2026-12-01T23:33:52.636296+00:00"
+  },
+  "2d9a491f34fbca12": {
+    "url": "https://www.opportunitiesforafricans.com/the-united-nations-economic-commission-for-africa-uneca-senior-fellowship-programme-2026/",
+    "title": "The United Nations Economic Commission for Africa (UNECA) Senior Fellowship Programme 2026 for African Professionals (Fully Funded plus USD 8,000 monthly stipend)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The posting uses a generic @opportunitiesforafricans.com email instead of an official UNECA (uneca.org) address and provides no direct link to an official UNECA web page. The advertised $8,000 monthly stipend and 20‑year experience requirement are unusually generous for a UN fellowship, and applications are requested via email rather than a secure UN portal, which are typical red‑flags for scams.",
+    "id": "2d9a491f34fbca12",
+    "first_seen": "2026-12-01T23:36:04.903659+00:00",
+    "last_updated": "2026-12-01T23:36:04.903677+00:00"
+  },
+  "4da4a7960f29d7f6": {
+    "url": "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/",
+    "title": "TaiwanICDF’s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program 2027 for study in Taiwan (Fully Funded)",
+    "status": "notified",
+    "score": 5.4,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-03-15",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [],
+    "id": "4da4a7960f29d7f6",
+    "first_seen": "2026-12-01T23:38:11.458097+00:00",
+    "last_updated": "2026-12-01T23:48:28.387634+00:00",
+    "notification_tier": "GOOD",
+    "notified_at": "2026-12-01T23:48:28.373614+00:00"
+  },
+  "01ebbe6f4b52aae6": {
+    "url": "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/",
+    "title": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Evidence of active work, study, or research in health equity, health systems resilience, or climate‑nature action."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (e.g., Duolingo English Test, IELTS, TOEFL, or MOI certificate) to prove ability to participate in English sessions."
+    ],
+    "reasoning": "The program requires candidates to be actively working, studying, or researching in health equity, health systems resilience, or climate‑nature action. The candidate’s profile does not demonstrate involvement in any of these areas, so we cannot confirm this criterion. Age (27) and nationality (Ethiopian) meet the stated limits, and the program is open to all countries. English proficiency is required; the candidate currently lacks a formal test score but can obtain a Duolingo or MOI certificate, which is an addressable gap.",
+    "id": "01ebbe6f4b52aae6",
+    "first_seen": "2026-12-01T23:39:20.158509+00:00",
+    "last_updated": "2026-12-01T23:39:20.158525+00:00"
+  },
+  "abdadf8a5bfcc641": {
+    "url": "https://www.opportunitiesforafricans.com/the-unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa/",
+    "title": "The UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa.",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The page provides no direct link to an official UNESCO or Equatorial Guinea government site, uses a generic aggregator email address, and contains contradictory statements (only governments may submit applications yet individuals are asked to apply). These inconsistencies and lack of verifiable official sources raise doubts about authenticity.",
+    "id": "abdadf8a5bfcc641",
+    "first_seen": "2026-12-01T23:40:05.487440+00:00",
+    "last_updated": "2026-12-01T23:40:05.487457+00:00"
+  },
+  "9de8339697d3e051": {
+    "url": "https://www.opportunitiesforafricans.com/the-sankofa-fusion-residency-ii-program-2027/",
+    "title": "The Sankofa Fusion Residency II Program 2027 for emerging and mid-career creatives (Fully Funded to Accra, Ghana)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality not among the eligible countries (Ghana, Togo, Côte d’Ivoire)",
+      "Professional background does not match required artistic fields (musician, fashion designer, visual artist)"
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency certificate (if needed for proof of fluency)"
+    ],
+    "reasoning": "The program explicitly requires applicants to be artists (musicians, fashion designers, or visual artists) from Ghana, Togo, or Côte d’Ivoire. The candidate is an Ethiopian national and works as an AI developer/psychologist, not in any of the specified artistic disciplines. Therefore the candidate does not meet the core eligibility criteria.",
+    "id": "9de8339697d3e051",
+    "first_seen": "2026-12-01T23:41:14.941633+00:00",
+    "last_updated": "2026-12-01T23:41:14.941652+00:00"
+  },
+  "b1643357e678729f": {
+    "url": "https://www.opportunitiesforafricans.com/the-changemakers-for-responsible-tech-ai-programme-2027/",
+    "title": "The Changemakers for Responsible Tech & AI Programme 2027 for young changemakers (€1,200 Stipend plus Fully Funded Regional Summit)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Explicit confirmation that the candidate is a founder, co‑founder, or decision‑making leader of an operational initiative."
+    ],
+    "blocking_issues": [
+      "Candidate's nationality/residence (Ethiopia) is not among the eligible African countries listed."
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency proof (e.g., Duolingo English Test or MOI certificate)."
+    ],
+    "reasoning": "The programme restricts eligibility to residents of specific African countries (Algeria, Egypt, Libya, Morocco, Sudan, Tunisia, Western Sahara). The candidate is Ethiopian and lives in Laos, which are not on the list, creating a hard nationality/eligible‑country blocker. Additionally, the programme requires the applicant to be a founder/co‑founder or decision‑making leader of an operational initiative; the candidate’s founder status is not explicitly confirmed. While English proficiency can be demonstrated with a test, the country eligibility alone disqualifies the candidate.",
+    "id": "b1643357e678729f",
+    "first_seen": "2026-12-01T23:42:20.814459+00:00",
+    "last_updated": "2026-12-01T23:42:20.814475+00:00"
+  },
+  "4cde993f2d08ffb6": {
+    "url": "https://scholarshipunion.com/tag/fully-funded-fellowship/feed",
+    "title": "Fully Funded Fellowship – Scholarship Union",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The listing appears on an aggregator without linking to an official Harvard or Rowland Institute page, and provides no application details, eligibility criteria, or contact information. While no explicit fee or scam language is present, the lack of verifiable source makes legitimacy indeterminate.",
+    "id": "4cde993f2d08ffb6",
+    "first_seen": "2026-12-01T23:42:37.725930+00:00",
+    "last_updated": "2026-12-01T23:42:37.725946+00:00"
+  },
+  "1c2bc73803182826": {
+    "url": "https://www.opportunitiesforafricans.com/fulbright-visiting-student-researchers-program-2026-2027",
+    "title": "Fulbright Visiting Student Researchers Program 2026/2027 for Doctoral Students (Fully Funded to the United States ) – Opportunities For Africans",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Confirmation that Ethiopian nationals are eligible (Ethiopia not listed among participating countries).",
+      "Standardized test scores (TOEFL/IELTS, GRE/GMAT) – not yet provided."
+    ],
+    "blocking_issues": [
+      "Degree level mismatch – candidate has only a first‑degree (BSc) and is not a doctoral student or post‑doc.",
+      "Not currently a student – program requires enrollment as a doctoral researcher."
+    ],
+    "addressable_gaps": [
+      "English proficiency test (candidate could obtain Duolingo or MOI certificate)."
+    ],
+    "reasoning": "The Fulbright Visiting Student Researchers Program is explicitly for doctoral students/post‑doctoral researchers. It states: \"Note: MASTERS and First-Degree applicants are NOT qualified to apply for this program.\" The candidate holds only a BSc and is not currently enrolled in a doctoral program, which directly violates the degree‑level requirement. Additionally, the program lists participating countries (Côte d’Ivoire, Djibouti, Mali) and does not include Ethiopia, creating a potential nationality mismatch. Even if English proficiency were obtained, the degree‑level and student‑status requirements are hard blockers.",
+    "id": "1c2bc73803182826",
+    "first_seen": "2026-12-01T23:43:43.637809+00:00",
+    "last_updated": "2026-12-01T23:43:43.637825+00:00"
+  },
+  "6c2d232116559770": {
+    "url": "https://opportunitiescorners.com/hiv-science-geneva-2027-conference-in-switzerland/",
+    "title": "HIV Science Geneva 2027 Conference in Switzerland (Fully Funded)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Proof of involvement in the HIV field (required but not stated)."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide documented evidence of work, volunteering, or study experience in the HIV field (e.g., project participation, research, community outreach)."
+    ],
+    "reasoning": "The program requires applicants to be working, volunteering, or studying in the HIV field. The candidate's profile does not mention any experience or involvement in HIV research, prevention, treatment, or related community work, so this decision‑relevant criterion cannot be verified. All other listed requirements (age, nationality, availability, etc.) are met or not excluded.",
+    "id": "6c2d232116559770",
+    "first_seen": "2026-12-01T23:44:57.321752+00:00",
+    "last_updated": "2026-12-01T23:44:57.321766+00:00"
+  },
+  "d454bcbb8318db19": {
+    "url": "https://opportunitiescorners.com/broad-summer-research-program-2027/",
+    "title": "Broad Summer Research Program 2027 in USA (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "GPA (minimum 3.2 on a 4.0 scale).",
+      "Proof of U.S. citizenship, permanent residency, or employment authorization.",
+      "Confirmation of graduation date (December 2027 or later).",
+      "English proficiency test score (if required)."
+    ],
+    "blocking_issues": [
+      "Must be currently enrolled in a four-year U.S. college for Fall 2026 (candidate is not a student).",
+      "Must be majoring in physical, biological, computer sciences, engineering, or mathematics (candidate's major is Psychology).",
+      "Must be a U.S. citizen, permanent resident, or non‑U.S. citizen with employment authorization (candidate is Ethiopian with no indicated authorization)."
+    ],
+    "addressable_gaps": [
+      "Candidate could enroll in a U.S. college and meet the enrollment requirement.",
+      "Candidate could obtain U.S. employment authorization (e.g., J‑1 visa) if accepted.",
+      "Candidate could pursue a qualifying STEM major or add a second major.",
+      "Candidate could provide a GPA transcript if applicable.",
+      "Candidate could obtain an English proficiency test score (Duolingo, MOE, etc.)."
+    ],
+    "reasoning": "The Broad Summer Research Program explicitly requires applicants to be currently enrolled in a four-year U.S. college for Fall 2026, to be majoring in physical, biological, computer sciences, engineering, or mathematics, and to have a graduation date of December 2027 or later. The candidate is a working professional, not a student, holds a BSc in Psychology (outside the accepted majors), and has no stated U.S. citizenship, permanent residency, or employment authorization. These are hard blockers that cannot be assumed to be met.",
+    "id": "d454bcbb8318db19",
+    "first_seen": "2026-12-01T23:46:04.545778+00:00",
+    "last_updated": "2026-12-01T23:46:04.545789+00:00"
+  },
+  "0fd1d8bb6720d55e": {
+    "url": "https://www.opportunitiesforafricans.com/aspire-coronation-trust-foundation-2027-grants-cycle-for-nonprofits-and-social-enterprises-in-africa/",
+    "title": "The Aspire Coronation Trust Foundation 2027 Grants cycle for nonprofits and social enterprises in Africa",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not a legally registered nonprofit/NGO/CBO or eligible social enterprise (hard blocker)",
+      "Lacks required organisational structure (board, staff, 24‑month registration) (hard blocker)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The Aspire Coronation Trust Foundation Grants cycle is explicitly for legally registered African nonprofit organisations, NGOs/CBOs, or eligible social enterprises with at least 24 months of operation, a board, and paid staff. The candidate is an individual professional, not a registered nonprofit or social enterprise, and therefore does not meet the core eligibility criteria.",
+    "id": "0fd1d8bb6720d55e",
+    "first_seen": "2026-12-01T23:46:59.246124+00:00",
+    "last_updated": "2026-12-01T23:46:59.246141+00:00"
+  },
+  "161318a19a32ae61": {
+    "url": "https://scholarshipinfocenter.com/fully-funded-postdoctoral-fellowships",
+    "title": "Fully Funded Postdoctoral Fellowships For International Researchers (2026-27)",
+    "status": "closed",
+    "deadline": "2026-09-09",
+    "id": "161318a19a32ae61",
+    "first_seen": "2026-12-01T23:47:36.698509+00:00",
+    "last_updated": "2026-12-01T23:47:36.698523+00:00"
+  },
+  "ade19a31986ef763": {
+    "url": "https://www.youtube.com/watch?v=le3OzVGq14c",
+    "title": "🚀 Fully Funded Postdoctoral & Early-Career Research Fellowships 2026–2027 | Apply Now Worldwide",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The provided source is a generic YouTube page with no information about any scholarship or fellowship program, making it impossible to evaluate legitimacy. Without details on the program, organizer, fees, or contact information, no assessment can be made.",
+    "id": "ade19a31986ef763",
+    "first_seen": "2026-12-01T23:47:53.501844+00:00",
+    "last_updated": "2026-12-01T23:47:53.501858+00:00"
+  },
+  "96d3d316508b4bcf": {
+    "url": "https://www.myariahub.com/en/opportunities/arc-future-fellowship-2027-fully-funded-by-the-australian-research-cou",
+    "title": "ARC Future Fellowship 2027 | Fully Funded by the Australian Research Council | ARIA HUB",
+    "status": "closed",
+    "deadline": null,
+    "id": "96d3d316508b4bcf",
+    "first_seen": "2026-12-01T23:48:25.332695+00:00",
+    "last_updated": "2026-12-01T23:48:25.332709+00:00"
   }
 }

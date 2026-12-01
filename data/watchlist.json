@@ -290,9 +290,10 @@
     "url": "https://opportunitiesforyouth.org/2026/08/24/unisq-international-phd-scholarship-2027-in-australia-aud-39000-stipend-full-tuition-fees/",
     "title": "UniSQ International PhD Scholarship 2027 in Australia | AUD $39,000 Stipend + Full Tuition Fees",
     "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-22T09:40:59.389023+00:00",
-    "last_checked": "2026-09-22T09:40:59.388002"
+    "reason": "closed at discovery; likely annual",
+    "added": "2026-12-01T23:34:35.597029+00:00",
+    "last_checked": "2026-12-01T23:33:56.119083",
+    "last_known_deadline": "2026-09-27"
   },
   "58544d0fe1f2f187": {
     "id": "58544d0fe1f2f187",
@@ -1543,31 +1544,14 @@
     "added": "2026-11-30T16:43:12.862948+00:00",
     "last_checked": "2026-11-30T16:43:12.862275"
   },
-  "aa4049cd0f1c87b4": {
-    "url": "https://www.xhbt.org/open-calls/environmental-photography-award-2027",
-    "title": "Environmental Photography Award 2027 Open Call | XHBT®",
-    "retry_analysis": true,
-    "snippet": "The Grand Prize Winner receives a 5,000 euro grant and an invitation to the exhibition opening in Monaco, including travel and accommodation. Each category winner receives 1,000 euros, and the Public Award and Students' Choice Award winners receive 500 euros each. All shortlisted photographers are featured in the exhibition and accompanying book. [...] The Meridian Award, open to artists worldwide, gives its winner a $2,000 USD cash prize; the deadline is January 15, 2027.\n\nThe Meridian Award is a global art award open to artists worldwide.\n\n### Concorso internazionale di canto del Lirico Sperimentale 2027\n\nSpoleto's Teatro Lirico Sperimentale opens its 81st international singing competition to singers of all nationalities aged 18 to 32. Register by Feb 1, 2027. [...] Submissions are closed (deadline November 1, 2026). The results have not been announced yet.\n\n### Get notified when results are published\n\nWe'll email you once the winners and jury for this call are announced.\n\n# Environmental Photography Award 2027\n\nThe Prince Albert II of Monaco Foundation's free annual competition recognises photographers using visual storytelling to raise environmental awareness.",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
-    "id": "aa4049cd0f1c87b4",
-    "added": "2026-11-29T14:14:18.813523+00:00"
-  },
-  "c39e54c6dd5ed104": {
-    "url": "https://www.artificialnouveau.com/smalltools/grants/prizes",
-    "title": "Funded Prizes and Awards, Open for Applications | The Grant Desk",
-    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
-    "retry_analysis": true,
-    "snippet": "Van Alen Institute · US-based applicants; international field research travel, with presentations at Van Alen Institute (New York) in Fall 2027 and the second Pan-African Biennale in 2028. · Deadline: 22 Nov 2026 · Award: USD 35,000 travel fellowship; one US-based winner selected through this open call (two Africa-based winners were selected via the 2026 Pan-African Biennale). [...] Theatre Creation scales). APPLICATION: through the Arts Council online services portal; read the 2027 guidelines on the award page first and contact theatre@artscouncil.ie with questions. Opened 20 October 2026. DEADLINE: 19 November 2026 at 17:30.",
-    "id": "c39e54c6dd5ed104",
-    "added": "2026-11-29T14:17:20.455738+00:00"
-  },
   "9805d6f70c526359": {
     "url": "https://opportunitiesforyouth.org/2026/07/17/2026-world-bank-group-africa-fellowship-program-apply",
     "title": "World Bank Group Africa Fellowship Program 2027: Fully Funded 6-Month Fellowship for African PhD Candidates and Graduates - Opportunities for Youth",
     "last_known_deadline": "2026-08-25",
     "reason": "closed at discovery; likely annual",
     "id": "9805d6f70c526359",
-    "added": "2026-11-30T16:52:37.766914+00:00"
+    "added": "2026-12-01T23:33:52.675594+00:00",
+    "last_checked": "2026-12-01T23:33:52.674995"
   },
   "c8bf8b526cb0068f": {
     "url": "https://www.applykite.com/scholarships/fully-funded-mccain-global-leaders-program-2026-in-leadership-and-social-change-c8mmbyqrpu",
@@ -1575,6 +1559,23 @@
     "last_known_deadline": "2026-02-15",
     "reason": "closed at discovery; likely annual",
     "id": "c8bf8b526cb0068f",
-    "added": "2026-11-30T16:56:28.068639+00:00"
+    "added": "2026-12-01T23:33:55.965990+00:00",
+    "last_checked": "2026-12-01T23:33:55.965372"
+  },
+  "161318a19a32ae61": {
+    "url": "https://scholarshipinfocenter.com/fully-funded-postdoctoral-fellowships",
+    "title": "Fully Funded Postdoctoral Fellowships For International Researchers (2026-27)",
+    "last_known_deadline": "2026-09-09",
+    "reason": "closed at discovery; likely annual",
+    "id": "161318a19a32ae61",
+    "added": "2026-12-01T23:47:36.721144+00:00"
+  },
+  "96d3d316508b4bcf": {
+    "url": "https://www.myariahub.com/en/opportunities/arc-future-fellowship-2027-fully-funded-by-the-australian-research-cou",
+    "title": "ARC Future Fellowship 2027 | Fully Funded by the Australian Research Council | ARIA HUB",
+    "last_known_deadline": null,
+    "reason": "closed at discovery; likely annual",
+    "id": "96d3d316508b4bcf",
+    "added": "2026-12-01T23:48:25.355706+00:00"
   }
 }
