@@ -300,27 +300,30 @@
     "url": "https://opportunitiesforyouth.org/2026/08/24/unicef-thailand-ypp-2026/",
     "title": "UNICEF Thailand Young Professionals Programme 2026: Communication Internship in Bangkok for University Students and Recent Graduates",
     "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-22T09:40:59.604920+00:00",
-    "last_checked": "2026-09-22T09:40:59.603814"
+    "reason": "closed at discovery; likely annual",
+    "added": "2026-12-03T04:41:30.478566+00:00",
+    "last_checked": "2026-12-03T04:41:13.350379",
+    "last_known_deadline": "2026-09-03"
   },
   "7daad5cd9ccb1cc7": {
     "id": "7daad5cd9ccb1cc7",
     "url": "https://opportunitiesforyouth.org/2026/08/27/big-ten-academic-alliance-smithsonian-fellowship-2026-45000-stipend-for-doctoral-candidates-to-conduct-research-at-the-smithsonian/",
     "title": "Big Ten Academic Alliance Smithsonian Fellowship 2026: $45,000 Stipend for Doctoral Candidates to Conduct Research at the Smithsonian",
     "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-23T09:49:08.616664+00:00",
-    "last_checked": "2026-09-23T09:49:08.616137"
+    "reason": "closed at discovery; likely annual",
+    "added": "2026-12-03T04:42:10.484848+00:00",
+    "last_checked": "2026-12-03T04:41:30.500469",
+    "last_known_deadline": "2026-10-15"
   },
   "689a18edb3ef2a22": {
     "id": "689a18edb3ef2a22",
     "url": "https://opportunitiesforyouth.org/2026/08/27/fully-funded-ucl-phd-studentships-2026-in-social-networks-stereotypes-and-social-inequalities-open-to-international-applicants/",
     "title": "Fully Funded UCL PhD Studentships 2026 in Social Networks, Stereotypes and Social Inequalities – Open to International Applicants",
     "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-23T09:49:08.949115+00:00",
-    "last_checked": "2026-09-23T09:49:08.948390"
+    "reason": "closed at discovery; likely annual",
+    "added": "2026-12-03T04:42:50.723957+00:00",
+    "last_checked": "2026-12-03T04:42:10.506859",
+    "last_known_deadline": "2026-09-01"
   },
   "6c93539019efad38": {
     "id": "6c93539019efad38",
@@ -1568,7 +1571,8 @@
     "last_known_deadline": "2026-09-09",
     "reason": "closed at discovery; likely annual",
     "id": "161318a19a32ae61",
-    "added": "2026-12-01T23:47:36.721144+00:00"
+    "added": "2026-12-03T04:41:08.774540+00:00",
+    "last_checked": "2026-12-03T04:41:08.773696"
   },
   "96d3d316508b4bcf": {
     "url": "https://www.myariahub.com/en/opportunities/arc-future-fellowship-2027-fully-funded-by-the-australian-research-cou",
@@ -1576,6 +1580,15 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "96d3d316508b4bcf",
-    "added": "2026-12-01T23:48:25.355706+00:00"
+    "added": "2026-12-03T04:41:11.790396+00:00",
+    "last_checked": "2026-12-03T04:41:11.789611"
+  },
+  "4a7fcb33dc3945a0": {
+    "url": "https://grantsdatabase.org/2026/03/30/unesco-poland-co-sponsored-fellowships-in-archaeology-and-conservation-2026-2027",
+    "title": "UNESCO/Poland Co-Sponsored Fellowships in Archaeology and Conservation 2026–2027 | Grants Database",
+    "last_known_deadline": "2026-05-15",
+    "reason": "closed at discovery; likely annual",
+    "id": "4a7fcb33dc3945a0",
+    "added": "2026-12-03T04:56:02.654906+00:00"
   }
 }

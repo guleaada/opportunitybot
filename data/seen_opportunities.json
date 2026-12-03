@@ -5703,14 +5703,15 @@
   "58544d0fe1f2f187": {
     "url": "https://opportunitiesforyouth.org/2026/08/24/unicef-thailand-ypp-2026/",
     "title": "UNICEF Thailand Young Professionals Programme 2026: Communication Internship in Bangkok for University Students and Recent Graduates",
-    "status": "legitimacy_unknown",
+    "status": "closed",
     "credibility_status": "NEEDS_VERIFICATION",
     "source_tier": "TIER_3",
     "reasoning": "No reasoning returned.",
     "id": "58544d0fe1f2f187",
     "first_seen": "2026-08-25T05:45:26.031543+00:00",
-    "last_updated": "2026-08-25T05:45:26.031553+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-12-03T04:41:30.448268+00:00",
+    "analysis_recovery_queued": true,
+    "deadline": "2026-09-03"
   },
   "9bdc7f33401bd97f": {
     "url": "https://opportunitiescorners.com/erasmus-mundus-scholarship-2027/",
@@ -5981,14 +5982,15 @@
   "7daad5cd9ccb1cc7": {
     "url": "https://opportunitiesforyouth.org/2026/08/27/big-ten-academic-alliance-smithsonian-fellowship-2026-45000-stipend-for-doctoral-candidates-to-conduct-research-at-the-smithsonian/",
     "title": "Big Ten Academic Alliance Smithsonian Fellowship 2026: $45,000 Stipend for Doctoral Candidates to Conduct Research at the Smithsonian",
-    "status": "legitimacy_unknown",
+    "status": "closed",
     "credibility_status": "NEEDS_VERIFICATION",
     "source_tier": "TIER_3",
     "reasoning": "No reasoning returned.",
     "id": "7daad5cd9ccb1cc7",
     "first_seen": "2026-08-27T16:19:21.545478+00:00",
-    "last_updated": "2026-08-27T16:19:21.545488+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-12-03T04:42:10.455693+00:00",
+    "analysis_recovery_queued": true,
+    "deadline": "2026-10-15"
   },
   "ebc27068dde8246f": {
     "url": "https://opportunitiesforyouth.org/2026/08/27/lasr-labs-winter-2027-ai-safety-research-programme-15000-stipend-and-13-week-research-opportunity-in-london/",
@@ -6004,13 +6006,14 @@
   "689a18edb3ef2a22": {
     "url": "https://opportunitiesforyouth.org/2026/08/27/fully-funded-ucl-phd-studentships-2026-in-social-networks-stereotypes-and-social-inequalities-open-to-international-applicants/",
     "title": "Fully Funded UCL PhD Studentships 2026 in Social Networks, Stereotypes and Social Inequalities – Open to International Applicants",
-    "status": "unknown",
+    "status": "closed",
     "eligibility_status": "UNCERTAIN",
     "reasoning": "No reasoning returned.",
     "id": "689a18edb3ef2a22",
     "first_seen": "2026-08-27T16:21:51.697010+00:00",
-    "last_updated": "2026-08-27T16:21:51.697019+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-12-03T04:42:50.694629+00:00",
+    "analysis_recovery_queued": true,
+    "deadline": "2026-09-01"
   },
   "f6e3b698d287a3b0": {
     "url": "https://opportunitiesforyouth.org/2026/08/27/chatham-house-research-associate-digital-society-programme-38000-permanent-job-in-london/",
@@ -25982,5 +25985,264 @@
     "id": "96d3d316508b4bcf",
     "first_seen": "2026-12-01T23:48:25.332695+00:00",
     "last_updated": "2026-12-01T23:48:25.332709+00:00"
+  },
+  "ec9e3f08084726f6": {
+    "url": "https://www.opportunitiesforafricans.com/the-office-of-the-high-commissioner-for-human-rights-un-ohchr-minorities-fellowship-programme-2027/",
+    "title": "The Office of the High Commissioner for Human Rights (UN OHCHR) Minorities Fellowship Programme 2027 (Fully Funded to Geneva, Switzerland)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Verification of belonging to a recognized minority group (national, ethnic, linguistic, or religious).",
+      "Official recommendation letter from the nominating minority organization or community."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain a formal proof of English proficiency (e.g., Duolingo or MOI certificate) if the selection panel requires documented evidence.",
+      "Secure a sponsoring minority organization and obtain the required official recommendation letter."
+    ],
+    "reasoning": "The fellowship requires applicants to belong to a national, ethnic, linguistic, or religious minority group. The candidate's profile does not state any minority affiliation, so we cannot confirm this essential criterion. All other stated requirements (no degree needed, English proficiency, age, nationality) appear compatible. However, the program also requires a nomination and recommendation letter from a minority organization, which the candidate has not yet secured.",
+    "id": "ec9e3f08084726f6",
+    "first_seen": "2026-12-03T04:44:24.631264+00:00",
+    "last_updated": "2026-12-03T04:44:24.631276+00:00"
+  },
+  "557ed7890f7f24b4": {
+    "url": "https://www.opportunitiesforafricans.com/jsps-unu-postdoctoral-fellowship-programme-2027/",
+    "title": "JSPS-UNU Postdoctoral Fellowship Programme 2027 for young scholars and policymakers (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Doctoral degree required; candidate only holds a BSc (hard blocker)."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly requires applicants to hold a doctoral degree (or be scheduled to receive one by July 2027). The candidate only has a BSc and no doctorate, which does not meet this core eligibility criterion. All other stated requirements (citizenship of a country with diplomatic relations with Japan, non‑Japanese nationality, etc.) are satisfied or not contradictory.",
+    "id": "557ed7890f7f24b4",
+    "first_seen": "2026-12-03T04:45:26.951250+00:00",
+    "last_updated": "2026-12-03T04:45:26.951264+00:00"
+  },
+  "6a31b696f9b7fe6b": {
+    "url": "https://www.opportunitiesforafricans.com/world-press-institute-fellowship-program-2027/",
+    "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "No documented journalism experience (required minimum five years)",
+      "Not currently employed as a journalist"
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (e.g., Duolingo, TOEFL, IELTS) to demonstrate fluency"
+    ],
+    "reasoning": "The World Press Institute Fellowship requires at least five years of full‑time employment as a journalist (print, broadcast or online) and current employment as a non‑U.S. journalist working outside the United States. The candidate’s profile lists AI development, marketing, psychology and community leadership experience, with no evidence of any journalism work, let alone five years. This fails a core eligibility criterion. Fluency in English is required; the candidate has no certified proof yet, though this could be addressed with a test. Nationality is acceptable (Ethiopian).",
+    "id": "6a31b696f9b7fe6b",
+    "first_seen": "2026-12-03T04:46:32.207519+00:00",
+    "last_updated": "2026-12-03T04:46:32.207532+00:00"
+  },
+  "9096c56e75ace843": {
+    "url": "https://www.opportunitiesforafricans.com/ishr-human-rights-defenders-advocacy-programme-2027/",
+    "title": "ISHR Human Rights Defenders Advocacy Programme 2027 for Human Rights Defenders (Scholarships Available)",
+    "status": "notified",
+    "score": 5.2,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/ishr-human-rights-defenders-advocacy-programme-2027/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-12",
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [],
+    "id": "9096c56e75ace843",
+    "first_seen": "2026-12-03T04:48:31.139725+00:00",
+    "last_updated": "2026-12-03T05:02:29.050486+00:00",
+    "notification_tier": "GOOD",
+    "notified_at": "2026-12-03T05:02:29.030199+00:00"
+  },
+  "9e03ce0d1ff32f39": {
+    "url": "https://www.opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028/",
+    "title": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa & the United Kingdom (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality not eligible (Ethiopian, not Zambian/Zimbabwean/Malawian)",
+      "Permanent residency not eligible (no residency in Zambia, Zimbabwe, or Malawi)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The Beit Trust Postgraduate Scholarships explicitly require applicants to be nationals of Zambia, Zimbabwe, or Malawi and/or permanent residents of those countries. The candidate is an Ethiopian national with no indication of residency in any of the eligible countries, which directly violates the core eligibility criteria. Other requirements (age, degree level, student status) are not disqualifying, but the citizenship/residency requirement is a hard blocker.",
+    "id": "9e03ce0d1ff32f39",
+    "first_seen": "2026-12-03T04:49:59.185684+00:00",
+    "last_updated": "2026-12-03T04:49:59.185696+00:00"
+  },
+  "27e9a04b6df935fe": {
+    "url": "https://opportunitiescorners.com/merck-innovation-cup-summer-camp-2027/",
+    "title": "Merck Innovation Cup Summer Camp 2027 in Germany (Fully Funded)",
+    "status": "notified",
+    "score": 6.5,
+    "category": null,
+    "official_url": "https://opportunitiescorners.com/merck-innovation-cup-summer-camp-2027/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-31",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [
+      "CV",
+      "Motivation Letter",
+      "Idea"
+    ],
+    "id": "27e9a04b6df935fe",
+    "first_seen": "2026-12-03T04:52:11.783940+00:00",
+    "last_updated": "2026-12-03T05:02:29.000353+00:00",
+    "notification_tier": "HIGH",
+    "notified_at": "2026-12-03T05:02:28.978988+00:00"
+  },
+  "802a08a0dcf9c271": {
+    "url": "https://www.opportunitiesforafricans.com/amalitech-aws-re-start-cloud-programme-2027-for-ghanaian-tertiary-stem-graduates/",
+    "title": "AmaliTech AWS re/Start Cloud Programme 2027 for Ghanaian tertiary STEM graduates (12-week training programme with Stipends)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality not Ghanaian",
+      "Degree is not in a STEM discipline"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly requires applicants to be Ghanaian tertiary STEM graduates. The candidate is Ethiopian and holds a BSc in Psychology, which is not a STEM field. Both nationality and degree field are hard blockers.",
+    "id": "802a08a0dcf9c271",
+    "first_seen": "2026-12-03T04:53:14.047852+00:00",
+    "last_updated": "2026-12-03T04:53:14.047865+00:00"
+  },
+  "e0dc67949c09eb35": {
+    "url": "https://www.opportunitiesforafricans.com/svri-kering-foundation-early-career-research-fellowships-2027-for-early-career-researchers/",
+    "title": "SVRI-Kering Foundation Early Career Research Fellowships 2027 for early-career researchers.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not enrolled full-time at an in-person accredited institution in an LMIC (must be a student).",
+      "Degree level mismatch: only a BSc, while the fellowship is for PhD or postdoctoral researchers.",
+      "Research focus does not align with VAW/VAC (violence against women/children)."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The fellowship requires applicants to be enrolled full-time at an accredited in-person institution in an LMIC and to be undertaking a PhD dissertation or postdoctoral research on violence against women/children. The candidate is a working professional, not currently enrolled in any academic program, holds only a BSc, and does not have a PhD or postdoctoral research focus on the required topic.",
+    "id": "e0dc67949c09eb35",
+    "first_seen": "2026-12-03T04:54:11.837597+00:00",
+    "last_updated": "2026-12-03T04:54:11.837609+00:00"
+  },
+  "46b37bc9a092e691": {
+    "url": "https://www.opportunitiesforafricans.com/the-unhcr-duolingo-university-access-programme-2027-for-bachelors-degrees/",
+    "title": "The UNHCR Duolingo University Access Programme 2027 for Bachelor’s degrees.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not a refugee (required status)",
+      "Has already completed a bachelor's degree (must not have completed one)",
+      "Resides outside the eligible countries (Kenya, Uganda, Rwanda, Zimbabwe, India)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program requires applicants to (1) be a refugee registered with UNHCR or the government, (2) have not completed a bachelor's degree, and (3) be currently residing in Kenya, Uganda, Rwanda, Zimbabwe, or India. The candidate is an Ethiopian national who is not a refugee, already holds a BSc degree, and resides in Lao PDR, thus failing multiple mandatory criteria.",
+    "id": "46b37bc9a092e691",
+    "first_seen": "2026-12-03T04:55:34.868064+00:00",
+    "last_updated": "2026-12-03T04:55:34.868076+00:00"
+  },
+  "4a7fcb33dc3945a0": {
+    "url": "https://grantsdatabase.org/2026/03/30/unesco-poland-co-sponsored-fellowships-in-archaeology-and-conservation-2026-2027",
+    "title": "UNESCO/Poland Co-Sponsored Fellowships in Archaeology and Conservation 2026–2027 | Grants Database",
+    "status": "closed",
+    "deadline": "2026-05-15",
+    "id": "4a7fcb33dc3945a0",
+    "first_seen": "2026-12-03T04:56:02.624351+00:00",
+    "last_updated": "2026-12-03T04:56:02.624365+00:00"
+  },
+  "19ef36cde2e568d5": {
+    "url": "https://www.scholarshipbob.com/entrepreneurs/3",
+    "title": "Grants, Opportunities and Funding for Entrepreneurs 2026 - 2027 - Page 3 - Page 3 | ScholarshipBob",
+    "status": "analyzed",
+    "score": 4.1,
+    "category": "incubators",
+    "official_url": "https://www.scholarshipbob.com/entrepreneurs/3",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "19ef36cde2e568d5",
+    "first_seen": "2026-12-03T04:58:54.069132+00:00",
+    "last_updated": "2026-12-03T04:58:54.069145+00:00"
+  },
+  "4d0915780e3d9fb4": {
+    "url": "https://www.sesamers.com/open-calls-grants-europe",
+    "title": "Open calls and grants for European startups",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "SME must be established in an EU Member State or Associated Country – candidate's startup/company is not EU‑registered"
+    ],
+    "addressable_gaps": [
+      "Register or incorporate a company in an EU Member State or Associated Country",
+      "Form a partnership with an EU‑based SME to meet the eligibility requirement"
+    ],
+    "reasoning": "The program states that applicants must be a single SME established in an EU Member State or Associated Country. The candidate is an Ethiopian national based in Lao PDR and does not have an SME registered in the EU. This does not meet the core eligibility criterion.",
+    "id": "4d0915780e3d9fb4",
+    "first_seen": "2026-12-03T05:00:42.354565+00:00",
+    "last_updated": "2026-12-03T05:00:42.354580+00:00"
+  },
+  "7de4f10dba534e1b": {
+    "url": "https://www.opportunitiesforafricans.com/aesp-ipa-pan-africa-policy-challenge-2026/",
+    "title": "AESP/IPA Pan-Africa Policy Challenge 2026 for African Undergraduate Students (USD $1,000 in Prizes)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Must be a currently enrolled undergraduate student (student status)",
+      "Degree level mismatch (program targets undergraduates, candidate holds a completed bachelor's degree)"
+    ],
+    "addressable_gaps": [
+      "Enroll in an undergraduate program before the application deadline (if feasible)"
+    ],
+    "reasoning": "The program explicitly requires participants to be *undergraduate students* across Africa. The candidate is a working professional who graduated with a BSc in 2021 and is not currently enrolled in any undergraduate program. This violates the core eligibility criterion.",
+    "id": "7de4f10dba534e1b",
+    "first_seen": "2026-12-03T05:01:34.644407+00:00",
+    "last_updated": "2026-12-03T05:01:34.644422+00:00"
+  },
+  "2cbf5e4129677a25": {
+    "url": "https://www.opportunitiesforafricans.com/royal-society-africa-prize-2027-for-early-career-research-scientists/",
+    "title": "Royal Society Africa Prize 2027 for early-career research scientists.",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Evidence of senior‑stage research scientist status (e.g., PhD, post‑doctoral experience, peer‑reviewed publications, leadership of research projects)"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [],
+    "reasoning": "The prize is open to African citizens, which the candidate satisfies (Ethiopian). There is no age limit or student‑status requirement. However, the eligibility explicitly states the award is intended for \"research scientists at a senior stage of their research career\". The candidate holds only a BSc and works as an AI developer/marketing specialist with no documented senior research experience, publications, or PhD, so it is unclear whether they meet the senior‑researcher criterion.",
+    "id": "2cbf5e4129677a25",
+    "first_seen": "2026-12-03T05:02:24.228527+00:00",
+    "last_updated": "2026-12-03T05:02:24.228540+00:00"
   }
 }
