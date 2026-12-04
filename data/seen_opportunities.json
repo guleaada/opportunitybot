@@ -6040,13 +6040,14 @@
   "6c93539019efad38": {
     "url": "https://opportunitiesforyouth.org/2026/08/27/erasmus-public-policy-2027/",
     "title": "Erasmus Mundus Scholarship 2027–2029: Up to €33,600 Plus Full Tuition for a Joint Master’s in Public Policy",
-    "status": "unknown",
+    "status": "closed",
     "eligibility_status": "UNCERTAIN",
     "reasoning": "No reasoning returned.",
     "id": "6c93539019efad38",
     "first_seen": "2026-08-27T16:25:25.136188+00:00",
-    "last_updated": "2026-08-27T16:25:25.136198+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-12-04T05:46:46.065224+00:00",
+    "analysis_recovery_queued": true,
+    "deadline": "2026-12-01"
   },
   "ad30613f73a0045d": {
     "url": "https://opportunitiescorners.com/open-doors-scholarship-2027/",
@@ -6094,14 +6095,15 @@
   "25d2a515868f9342": {
     "url": "https://opportunitiesforyouth.org/2026/08/28/mats-residency-winter-2027-fully-funded-ai-safety-research-opportunity-for-talented-researchers-worldwide/",
     "title": "MATS Residency Winter 2027: Fully Funded AI Safety Research Opportunity for Talented Researchers Worldwide",
-    "status": "legitimacy_unknown",
+    "status": "closed",
     "credibility_status": "NEEDS_VERIFICATION",
     "source_tier": "TIER_3",
     "reasoning": "No reasoning returned.",
     "id": "25d2a515868f9342",
     "first_seen": "2026-08-28T17:17:14.020468+00:00",
-    "last_updated": "2026-08-28T17:17:14.020483+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-12-04T05:47:27.507533+00:00",
+    "analysis_recovery_queued": true,
+    "deadline": "2026-10-31"
   },
   "b66d16ea483b5191": {
     "url": "https://opportunitiescorners.com/unctad-supply-chain-innovation-challenge-2026/",
@@ -6138,13 +6140,14 @@
   "24bbf61f7d1fb821": {
     "url": "https://opportunitydesk.org/2026/08/28/cybersafe-x-sans-ai-security-fellowship-2026/",
     "title": "Cybersafe x SANS AI Security Fellowship 2026 (Fully-funded)",
-    "status": "unknown",
+    "status": "closed",
     "eligibility_status": "UNCERTAIN",
     "reasoning": "No reasoning returned.",
     "id": "24bbf61f7d1fb821",
     "first_seen": "2026-08-28T17:20:06.710672+00:00",
-    "last_updated": "2026-08-28T17:20:06.710684+00:00",
-    "analysis_recovery_queued": true
+    "last_updated": "2026-12-04T05:47:54.821890+00:00",
+    "analysis_recovery_queued": true,
+    "deadline": "2026-09-10"
   },
   "c0664ec88ae034bf": {
     "url": "https://opportunitydesk.org/2026/08/28/big-ten-academic-alliance-smithsonian-fellowship-2026/",
@@ -6281,9 +6284,9 @@
     "reasoning": "No reasoning returned.",
     "id": "d67f7db298ab8370",
     "first_seen": "2026-08-29T11:36:57.914826+00:00",
-    "last_updated": "2026-09-24T09:45:02.656808+00:00",
+    "last_updated": "2026-12-04T05:48:22.779219+00:00",
     "analysis_recovery_queued": true,
-    "deadline": null
+    "deadline": "2026-09-20"
   },
   "767c2d0470800933": {
     "url": "https://opportunitydesk.org/2026/08/29/ema-traineeship-programme-2026/",
@@ -26244,5 +26247,247 @@
     "id": "2cbf5e4129677a25",
     "first_seen": "2026-12-03T05:02:24.228527+00:00",
     "last_updated": "2026-12-03T05:02:24.228540+00:00"
+  },
+  "9a81bb44ba044340": {
+    "url": "https://opportunitiescorners.com/kwi-international-fellowship",
+    "title": "KWI International Fellowship 2026/27 in Germany (Fully Funded)",
+    "status": "closed",
+    "deadline": "2026-08-17",
+    "id": "9a81bb44ba044340",
+    "first_seen": "2026-12-04T05:49:56.882195+00:00",
+    "last_updated": "2026-12-04T05:49:56.882211+00:00"
+  },
+  "572a70745eba1b2e": {
+    "url": "https://opportunitiescorners.com/commonwealth-shared-scholarship-2027/",
+    "title": "Commonwealth Shared Scholarship 2027 in UK (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Specific English language proficiency requirement (not stated in the excerpt)",
+      "Proof of financial need"
+    ],
+    "blocking_issues": [
+      "Nationality not in eligible Commonwealth countries (Ethiopia not listed)",
+      "No evidence of required degree classification or postgraduate qualification (if bachelor's degree is below 2:1)"
+    ],
+    "addressable_gaps": [
+      "Provide official transcript to prove 2:1 or higher classification",
+      "Obtain English proficiency test (IELTS/TOEFL/Duolingo) if required"
+    ],
+    "reasoning": "The Commonwealth Shared Scholarship requires applicants to be citizens or refugees of listed Commonwealth countries. Ethiopia is not on the eligible list, so the candidate's Ethiopian nationality is a hard blocker. Additional gaps (degree classification, English test) exist but do not affect the decisive citizenship exclusion.",
+    "id": "572a70745eba1b2e",
+    "first_seen": "2026-12-04T05:50:39.530416+00:00",
+    "last_updated": "2026-12-04T05:50:39.530433+00:00"
+  },
+  "fb070cdc914de158": {
+    "url": "https://www.opportunitiesforafricans.com/the-africa-finance-corporation-afc-2027-summer-internship-programme/",
+    "title": "The Africa Finance Corporation (AFC) 2027 Summer Internship Programme for young Africans (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Specific AFC full‑time hiring standards (not detailed in the posting)."
+    ],
+    "blocking_issues": [
+      "Degree field mismatch: BSc Psychology is not among the required fields (engineering, economics, finance, sciences).",
+      "No current enrolment or recent completion of a postgraduate programme (MBA/MSc/MPhil/PhD)."
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (Duolingo, MOI, IELTS, TOEFL).",
+      "Enroll in a relevant postgraduate programme (e.g., MBA, MSc in finance/economics) to meet the education requirement."
+    ],
+    "reasoning": "The AFC internship explicitly requires applicants to be either currently enrolled in, about to start, or have recently completed a postgraduate programme (MBA, MSc, MPhil, PhD) in a relevant field, and to hold a strong first degree in engineering, economics, finance or the sciences. The candidate holds only a BSc in Psychology, is not enrolled in any postgraduate programme, and does not meet the specified degree‑field criteria. While English fluency is mandatory, the candidate currently lacks a verifiable English test score (addressable).",
+    "id": "fb070cdc914de158",
+    "first_seen": "2026-12-04T05:51:54.053789+00:00",
+    "last_updated": "2026-12-04T05:51:54.053805+00:00"
+  },
+  "a0f7fed69c670196": {
+    "url": "https://www.opportunitiesforafricans.com/nlng-undergraduate-scholarship-award-2026-2027-for-young-nigerian-students/",
+    "title": "NLNG Undergraduate Scholarship Award 2026/2027 for young Nigerian students",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality: not a citizen of Nigeria",
+      "Residency: does not reside in Nigeria",
+      "Student status: not a full‑time first‑year undergraduate",
+      "Degree level: already holds a bachelor's degree",
+      "Age: 27 exceeds the 16‑25 limit"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The NLNG Undergraduate Scholarship explicitly requires applicants to be Nigerian citizens residing in Nigeria, to be full-time first‑year undergraduates at a Nigerian federal or state university, and to be aged between 16 and 25. The candidate is an Ethiopian national living in Laos, is a working professional with a completed BSc (not a first‑year undergraduate), and is 27 years old. These criteria are directly violated.",
+    "id": "a0f7fed69c670196",
+    "first_seen": "2026-12-04T05:52:52.234020+00:00",
+    "last_updated": "2026-12-04T05:52:52.234044+00:00"
+  },
+  "0485106d9246a0ee": {
+    "url": "https://daadscholarship.com/macdowell-fully-funded-fellowship-2026-inviting-applications",
+    "title": "MacDowell Fully Funded Fellowship 2026 Inviting Applications - Fully-funded Scholarships 2027-2028 For International Students By DAADScholarships.com",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Evidence of artistic achievements in an eligible discipline",
+      "Project proposal demonstrating artistic merit"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Submit a portfolio of work that fits one of the eligible artistic disciplines (e.g., visual art, film, literature, etc.)",
+      "Provide a clear, compelling project proposal for the residency that aligns with the fellowship’s artistic focus"
+    ],
+    "reasoning": "The fellowship is explicitly for artists in listed disciplines (architecture, film/video, interdisciplinary arts, literature, music composition, theatre, visual arts). The candidate’s profile lists AI development, marketing, psychology and community leadership but does not demonstrate artistic work in any of the eligible fields. No portfolio or project proposal is provided, which are required for evaluation. There are no hard blockers (nationality, age, degree, student status).",
+    "id": "0485106d9246a0ee",
+    "first_seen": "2026-12-04T05:54:19.565080+00:00",
+    "last_updated": "2026-12-04T05:54:19.565094+00:00"
+  },
+  "3026755a944968d9": {
+    "url": "https://reigngigs.com/2026/03/19/icj-judicial-fellowship-programme",
+    "title": "ICJ Judicial Fellowship Programme 2026–2027 — Fully Funded International Law Opportunity - Reign Gigs",
+    "status": "closed",
+    "deadline": "2026-02-05",
+    "id": "3026755a944968d9",
+    "first_seen": "2026-12-04T05:54:27.240337+00:00",
+    "last_updated": "2026-12-04T05:54:27.240352+00:00"
+  },
+  "2b2eb2cf42ae2669": {
+    "url": "https://www.opportunitiesforafricans.com/the-american-university-of-beirut-aub-mastercard-foundation-scholars-program-2027-2028/",
+    "title": "The American University of Beirut (AUB) Mastercard Foundation Scholars Program 2027/2028 for Master’s and PhD study (Fully Funded)",
+    "status": "analyzed",
+    "score": 4.5,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/the-american-university-of-beirut-aub-mastercard-foundation-scholars-program-2027-2028/",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [
+      "AUB online graduate application",
+      "AUB Financial Aid Application",
+      "English test score (TOEFL iBT, IELTS Academic, GRE Verbal, GMAT Verbal, Duolingo English Test, or AUB‑EN test)"
+    ],
+    "id": "2b2eb2cf42ae2669",
+    "first_seen": "2026-12-04T05:56:36.131716+00:00",
+    "last_updated": "2026-12-04T05:56:36.131732+00:00"
+  },
+  "6faf9657329a4e36": {
+    "url": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/",
+    "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not an undergraduate student (degree level mismatch)",
+      "Nationality (Ethiopian) not among listed eligible countries"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The Global UGRAD program explicitly requires applicants to be *eligible undergraduate students* from *participating countries/areas*. The candidate is a working professional who graduated with a BSc in 2021 and is not currently enrolled in an undergraduate program, which violates the student‑status requirement. Additionally, the list of participating Sub‑Saharan African countries includes only Kenya and Mozambique; Ethiopia is not listed, so the candidate's nationality is not eligible.",
+    "id": "6faf9657329a4e36",
+    "first_seen": "2026-12-04T05:57:58.473043+00:00",
+    "last_updated": "2026-12-04T05:57:58.473060+00:00"
+  },
+  "977908176f445e93": {
+    "url": "https://www.opportunitiesforafricans.com/bayer-foundation-women-empowerment-award-2027/",
+    "title": "Bayer Foundation Women Empowerment Award 2027 for Female Entrepreneurs (25,000 Euro Cash Prize and Sponsored Trip to Berlin, Germany)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Annual revenue figure",
+      "Sector focus on health/food security",
+      "Traction evidence (impact metrics, growth data)",
+      "Legal entity type and incorporation date"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide documented annual revenue (≤ USD 1,000,000) for the venture",
+      "Demonstrate that the business addresses health and/or food security challenges",
+      "Show measurable traction (e.g., user numbers, impact metrics) and readiness to scale",
+      "Establish a qualifying legal structure (social enterprise, hybrid, or non‑profit preparing to launch a for‑profit) and proof of incorporation before 1 Dec 2025"
+    ],
+    "reasoning": "The program requires a revenue‑generating venture with annual revenue up to USD 1,000,000, a focus on health and/or food security, demonstrated traction, and a specific legal structure (social enterprise, hybrid, or non‑profit preparing to launch a for‑profit) incorporated before 1 Dec 2025. The candidate’s profile does not provide evidence of revenue, sector focus, traction metrics, or legal incorporation, so these decision‑critical criteria are unverifiable. No hard blockers (nationality, age, degree level) are present.",
+    "id": "977908176f445e93",
+    "first_seen": "2026-12-04T05:59:09.240591+00:00",
+    "last_updated": "2026-12-04T05:59:09.240607+00:00"
+  },
+  "6030eff4dff4b41e": {
+    "url": "https://www.opportunitiesforafricans.com/if-design-student-award-2027/",
+    "title": "iF Design Student Award 2027 for students worldwide (EUR 50,000 in Prize Money)",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The page does not request any application or participation fee, which is a good sign, but it provides no direct link to the official iF Design Student Award website and the advertised EUR 50,000 prize seems unusually high compared to the known iF student award, leaving the authenticity uncertain.",
+    "id": "6030eff4dff4b41e",
+    "first_seen": "2026-12-04T05:59:49.615527+00:00",
+    "last_updated": "2026-12-04T05:59:49.615545+00:00"
+  },
+  "cb49bc1ec0e912c5": {
+    "url": "https://www.careershelpdesk.com/newton-international-fellowships-2026-fully-funded-uk-postdoctoral-fellowship",
+    "title": "Newton International Fellowships 2026 | Fully Funded UK Postdoctoral Fellowship",
+    "status": "closed",
+    "deadline": "2026-03-11",
+    "id": "cb49bc1ec0e912c5",
+    "first_seen": "2026-12-04T06:00:24.862118+00:00",
+    "last_updated": "2026-12-04T06:00:24.862136+00:00"
+  },
+  "a45db2051b0bae46": {
+    "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/kwi-international-fellowships-2027-in-germany-fully-funded-6-month-research-fellowship",
+    "title": "KWI International Fellowships 2027 in Germany | Fully Funded 6-Month Research Fellowship - OYA Opportunities | OYA Opportunities",
+    "status": "closed",
+    "deadline": "2026-08-17",
+    "id": "a45db2051b0bae46",
+    "first_seen": "2026-12-04T06:00:56.867460+00:00",
+    "last_updated": "2026-12-04T06:00:56.867479+00:00"
+  },
+  "969c13f20659eab7": {
+    "url": "https://worldscholarshipforum.com/20172018-fully-funded-scholarships-apply-now",
+    "title": "Fully Funded Scholarships 2026–2027 - World Scholarship Forum",
+    "status": "notified",
+    "score": 5.9,
+    "category": "scholarships",
+    "official_url": "https://worldscholarshipforum.com/20172018-fully-funded-scholarships-apply-now",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "969c13f20659eab7",
+    "first_seen": "2026-12-04T06:01:54.409706+00:00",
+    "last_updated": "2026-12-04T06:05:14.778350+00:00",
+    "notification_tier": "WATCHLIST",
+    "notified_at": "2026-12-04T06:05:14.756780+00:00"
+  },
+  "0d6f785e1fba58ef": {
+    "url": "https://www.scholarshipbob.com/fully-funded",
+    "title": "Fully Funded Scholarships for International Students 2026 - 2027 | ScholarshipBob",
+    "status": "analyzed",
+    "score": 2.5,
+    "category": "scholarships",
+    "official_url": "https://www.scholarshipbob.com/fully-funded",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "unknown",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "0d6f785e1fba58ef",
+    "first_seen": "2026-12-04T06:05:11.748883+00:00",
+    "last_updated": "2026-12-04T06:05:11.748901+00:00"
   }
 }

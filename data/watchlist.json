@@ -330,27 +330,30 @@
     "url": "https://opportunitiesforyouth.org/2026/08/27/erasmus-public-policy-2027/",
     "title": "Erasmus Mundus Scholarship 2027–2029: Up to €33,600 Plus Full Tuition for a Joint Master’s in Public Policy",
     "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-23T09:49:09.079143+00:00",
-    "last_checked": "2026-09-23T09:49:09.078411"
+    "reason": "closed at discovery; likely annual",
+    "added": "2026-12-04T05:46:46.095739+00:00",
+    "last_checked": "2026-12-04T05:46:36.660635",
+    "last_known_deadline": "2026-12-01"
   },
   "25d2a515868f9342": {
     "id": "25d2a515868f9342",
     "url": "https://opportunitiesforyouth.org/2026/08/28/mats-residency-winter-2027-fully-funded-ai-safety-research-opportunity-for-talented-researchers-worldwide/",
     "title": "MATS Residency Winter 2027: Fully Funded AI Safety Research Opportunity for Talented Researchers Worldwide",
     "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-23T09:49:09.448805+00:00",
-    "last_checked": "2026-09-23T09:49:09.448080"
+    "reason": "closed at discovery; likely annual",
+    "added": "2026-12-04T05:47:27.537110+00:00",
+    "last_checked": "2026-12-04T05:46:46.119021",
+    "last_known_deadline": "2026-10-31"
   },
   "24bbf61f7d1fb821": {
     "id": "24bbf61f7d1fb821",
     "url": "https://opportunitydesk.org/2026/08/28/cybersafe-x-sans-ai-security-fellowship-2026/",
     "title": "Cybersafe x SANS AI Security Fellowship 2026 (Fully-funded)",
     "retry_analysis": true,
-    "reason": "Recover historical malformed model response",
-    "added": "2026-09-24T09:44:59.486460+00:00",
-    "last_checked": "2026-09-24T09:44:59.485574"
+    "reason": "closed at discovery; likely annual",
+    "added": "2026-12-04T05:47:54.851817+00:00",
+    "last_checked": "2026-12-04T05:47:27.560651",
+    "last_known_deadline": "2026-09-10"
   },
   "d67f7db298ab8370": {
     "id": "d67f7db298ab8370",
@@ -358,9 +361,9 @@
     "title": "Chicago Booth Residence Program 2027 in USA (Fully Funded)",
     "retry_analysis": true,
     "reason": "closed at discovery; likely annual",
-    "added": "2026-09-24T09:45:02.669695+00:00",
-    "last_checked": "2026-09-24T09:44:59.797677",
-    "last_known_deadline": null
+    "added": "2026-12-04T05:48:22.810020+00:00",
+    "last_checked": "2026-12-04T05:47:54.875607",
+    "last_known_deadline": "2026-09-20"
   },
   "7b5ac571cd2c5806": {
     "id": "7b5ac571cd2c5806",
@@ -1589,6 +1592,47 @@
     "last_known_deadline": "2026-05-15",
     "reason": "closed at discovery; likely annual",
     "id": "4a7fcb33dc3945a0",
-    "added": "2026-12-03T04:56:02.654906+00:00"
+    "added": "2026-12-04T05:46:34.629440+00:00",
+    "last_checked": "2026-12-04T05:46:34.628599"
+  },
+  "9a81bb44ba044340": {
+    "url": "https://opportunitiescorners.com/kwi-international-fellowship",
+    "title": "KWI International Fellowship 2026/27 in Germany (Fully Funded)",
+    "last_known_deadline": "2026-08-17",
+    "reason": "closed at discovery; likely annual",
+    "id": "9a81bb44ba044340",
+    "added": "2026-12-04T05:49:56.914020+00:00"
+  },
+  "3026755a944968d9": {
+    "url": "https://reigngigs.com/2026/03/19/icj-judicial-fellowship-programme",
+    "title": "ICJ Judicial Fellowship Programme 2026–2027 — Fully Funded International Law Opportunity - Reign Gigs",
+    "last_known_deadline": "2026-02-05",
+    "reason": "closed at discovery; likely annual",
+    "id": "3026755a944968d9",
+    "added": "2026-12-04T05:54:27.270895+00:00"
+  },
+  "cb49bc1ec0e912c5": {
+    "url": "https://www.careershelpdesk.com/newton-international-fellowships-2026-fully-funded-uk-postdoctoral-fellowship",
+    "title": "Newton International Fellowships 2026 | Fully Funded UK Postdoctoral Fellowship",
+    "last_known_deadline": "2026-03-11",
+    "reason": "closed at discovery; likely annual",
+    "id": "cb49bc1ec0e912c5",
+    "added": "2026-12-04T06:00:24.894902+00:00"
+  },
+  "a45db2051b0bae46": {
+    "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/kwi-international-fellowships-2027-in-germany-fully-funded-6-month-research-fellowship",
+    "title": "KWI International Fellowships 2027 in Germany | Fully Funded 6-Month Research Fellowship - OYA Opportunities | OYA Opportunities",
+    "last_known_deadline": "2026-08-17",
+    "reason": "closed at discovery; likely annual",
+    "id": "a45db2051b0bae46",
+    "added": "2026-12-04T06:00:56.901773+00:00"
+  },
+  "969c13f20659eab7": {
+    "url": "https://worldscholarshipforum.com/20172018-fully-funded-scholarships-apply-now",
+    "title": "Fully Funded Scholarships 2026–2027 - World Scholarship Forum",
+    "last_known_deadline": null,
+    "reason": "monitoring — not confirmed open at scan time",
+    "id": "969c13f20659eab7",
+    "added": "2026-12-04T06:05:11.784729+00:00"
   }
 }
