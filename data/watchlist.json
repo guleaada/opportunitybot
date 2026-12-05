@@ -1601,7 +1601,8 @@
     "last_known_deadline": "2026-08-17",
     "reason": "closed at discovery; likely annual",
     "id": "9a81bb44ba044340",
-    "added": "2026-12-04T05:49:56.914020+00:00"
+    "added": "2026-12-05T14:03:57.146736+00:00",
+    "last_checked": "2026-12-05T14:03:57.145748"
   },
   "3026755a944968d9": {
     "url": "https://reigngigs.com/2026/03/19/icj-judicial-fellowship-programme",
@@ -1609,7 +1610,8 @@
     "last_known_deadline": "2026-02-05",
     "reason": "closed at discovery; likely annual",
     "id": "3026755a944968d9",
-    "added": "2026-12-04T05:54:27.270895+00:00"
+    "added": "2026-12-05T14:03:59.316505+00:00",
+    "last_checked": "2026-12-05T14:03:59.315687"
   },
   "cb49bc1ec0e912c5": {
     "url": "https://www.careershelpdesk.com/newton-international-fellowships-2026-fully-funded-uk-postdoctoral-fellowship",
@@ -1617,7 +1619,8 @@
     "last_known_deadline": "2026-03-11",
     "reason": "closed at discovery; likely annual",
     "id": "cb49bc1ec0e912c5",
-    "added": "2026-12-04T06:00:24.894902+00:00"
+    "added": "2026-12-05T14:03:59.937797+00:00",
+    "last_checked": "2026-12-05T14:03:59.936809"
   },
   "a45db2051b0bae46": {
     "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/kwi-international-fellowships-2027-in-germany-fully-funded-6-month-research-fellowship",
@@ -1625,7 +1628,8 @@
     "last_known_deadline": "2026-08-17",
     "reason": "closed at discovery; likely annual",
     "id": "a45db2051b0bae46",
-    "added": "2026-12-04T06:00:56.901773+00:00"
+    "added": "2026-12-05T14:04:03.705905+00:00",
+    "last_checked": "2026-12-05T14:04:03.705053"
   },
   "969c13f20659eab7": {
     "url": "https://worldscholarshipforum.com/20172018-fully-funded-scholarships-apply-now",
@@ -1633,6 +1637,75 @@
     "last_known_deadline": null,
     "reason": "monitoring — not confirmed open at scan time",
     "id": "969c13f20659eab7",
-    "added": "2026-12-04T06:05:11.784729+00:00"
+    "added": "2026-12-05T14:04:06.708593+00:00",
+    "last_checked": "2026-12-05T14:04:06.707755"
+  },
+  "68887861db1d2aea": {
+    "url": "https://www.facebook.com/fullyfundedscholarships2027/posts/list-of-26-fully-funded-fellowships-2027-for-international-student-applicants-wo/1586143056869390",
+    "title": "Fully Funded Scholarships on Facebook: \"🚨List of 26 Fully Funded Fellowships 2027 for International Student Applicants Worldwide 26 fellowsh…\"",
+    "last_known_deadline": "2026-12-01",
+    "reason": "closed at discovery; likely annual",
+    "id": "68887861db1d2aea",
+    "added": "2026-12-05T14:09:25.603675+00:00"
+  },
+  "2ea5607bc81e3637": {
+    "url": "https://www.opportunitiesforafricans.com/the-eu-funded-synapse-youth-facilitators-programme-2027/",
+    "title": "The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available)",
+    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "retry_analysis": true,
+    "snippet": "Application Deadline: January 15, 2027 Applications are now open for the 2027 SYNAPSE Youth Facilitators Programme. Train as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect… The post The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available) appeared first on Opportunities For Africans .",
+    "id": "2ea5607bc81e3637",
+    "added": "2026-12-05T14:17:32.596807+00:00"
+  },
+  "cc83a96f06392cf9": {
+    "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
+    "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
+    "retry_analysis": true,
+    "snippet": "Application Deadline: 5 January 2027 Applications are now open for the 2027 Professional Provident Society (PPS) Pioneer Scholarship. Now in its third year, the PPS Pioneer Scholarship continues to create… The post The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans. appeared first on Opportunities For Africans .",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "cc83a96f06392cf9",
+    "added": "2026-12-05T14:18:09.207709+00:00"
+  },
+  "c5d88476026af430": {
+    "url": "https://www.opportunitiesforafricans.com/the-4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize/",
+    "title": "The 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize for African scholars and practitioners (USD 5,000 research grant)",
+    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "retry_analysis": true,
+    "snippet": "Application Deadline: February 14, 2027 (midnight Pacific Time) Applications are now open for the 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize. ADEA and the Comparative and International Education… The post The 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize for African scholars and practitioners (USD 5,000 research grant) appeared first on Opportunities For Africans .",
+    "id": "c5d88476026af430",
+    "added": "2026-12-05T14:19:41.482734+00:00"
+  },
+  "7366e961bd1cee72": {
+    "url": "https://potenue.com/2026/10/03/fung-global-fellows-program",
+    "title": "Fung Global Fellows 2027–28, Princeton — Fully Funded 10-Month Fellowship",
+    "last_known_deadline": null,
+    "reason": "closed at discovery; likely annual",
+    "id": "7366e961bd1cee72",
+    "added": "2026-12-05T14:21:36.278030+00:00"
+  },
+  "45819a5fa70435f5": {
+    "url": "https://pixcontests.com/fotofestival-open-call-2027",
+    "title": "Fotofestival Open Call 2027: Photography Award with €1,000",
+    "last_known_deadline": null,
+    "reason": "closed at discovery; likely annual",
+    "id": "45819a5fa70435f5",
+    "added": "2026-12-05T14:21:41.923587+00:00"
+  },
+  "3119fe61ab6b1a0a": {
+    "url": "https://opportunitiescorners.com/china-youth-summit-2027/",
+    "title": "China Youth Summit 2027 | Shenzhen (28 Jun-1 Jul)",
+    "retry_analysis": true,
+    "snippet": "The China Youth Summit 2027 is an international youth innovation and project competition that will take place in Shenzhen, China, from 28 June to 1 July 2027. Organized by Youth Break the Boundaries (YBB), the summit will bring together students, young leaders, and professionals from different countries to exchange ideas, develop innovative projects, and explore […] The post China Youth Summit 2027 | Shenzhen (28 Jun-1 Jul) appeared first on Opportunities Corners .",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "3119fe61ab6b1a0a",
+    "added": "2026-12-05T14:22:27.323450+00:00"
+  },
+  "a10bcb634edcb63f": {
+    "url": "https://opportunitiescorners.com/list-of-summer-programs-in-japan-2027/",
+    "title": "List of Summer Programs in Japan for 2027 (Fully Funded)",
+    "last_known_deadline": null,
+    "reason": "monitoring — not confirmed open at scan time",
+    "id": "a10bcb634edcb63f",
+    "added": "2026-12-05T14:22:27.327626+00:00"
   }
 }
