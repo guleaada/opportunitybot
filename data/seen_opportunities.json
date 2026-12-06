@@ -26678,5 +26678,233 @@
     "id": "45819a5fa70435f5",
     "first_seen": "2026-12-05T14:21:41.891777+00:00",
     "last_updated": "2026-12-05T14:21:41.891795+00:00"
+  },
+  "2ea5607bc81e3637": {
+    "url": "https://www.opportunitiesforafricans.com/the-eu-funded-synapse-youth-facilitators-programme-2027/",
+    "title": "The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available)",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The posting does not request any application or participation fees and offers an allowance, which aligns with legitimate EU‑funded youth programmes. However, the page provides no direct link to an official EU or SYNAPSE website and uses generic contact emails on a third‑party aggregator domain, making it impossible to verify the programme’s official status.",
+    "id": "2ea5607bc81e3637",
+    "first_seen": "2026-12-06T14:14:07.544565+00:00",
+    "last_updated": "2026-12-06T14:14:07.544585+00:00"
+  },
+  "cc83a96f06392cf9": {
+    "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
+    "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Academic average (percentage) not stated"
+    ],
+    "blocking_issues": [
+      "Not a South African citizen (hard blocker)",
+      "Academic average not provided (hard blocker if below 75%)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The scholarship explicitly requires applicants to be South African citizens. The candidate is an Ethiopian national, which does not satisfy this mandatory criterion. Additionally, the required minimum academic average of 75%+ is not provided, but the nationality requirement alone disqualifies the candidate.",
+    "id": "cc83a96f06392cf9",
+    "first_seen": "2026-12-06T14:14:51.298055+00:00",
+    "last_updated": "2026-12-06T14:14:51.298074+00:00"
+  },
+  "c5d88476026af430": {
+    "url": "https://www.opportunitiesforafricans.com/the-4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize/",
+    "title": "The 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize for African scholars and practitioners (USD 5,000 research grant)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Verification of recent African residence (past 24 months).",
+      "Explicit declaration of intention to work in Africa during the grant period."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide evidence of having lived in an African country for ≥2 weeks within the last 24 months (e.g., travel stamps, rental agreements).",
+      "Include a statement or plan showing intention to conduct research/work in an African country within the next one to two years."
+    ],
+    "reasoning": "The prize requires the primary applicant to (a) hold African citizenship (candidate is Ethiopian – satisfied) and (b) either currently reside in an African country or have resided in Africa for at least two weeks in the past 24 months and demonstrate an intention to work in Africa for the next 1‑2 years. The candidate now lives in Laos and the profile does not confirm recent African residence or a clear intention to conduct work in Africa, making this a decision‑relevant unknown.",
+    "id": "c5d88476026af430",
+    "first_seen": "2026-12-06T14:16:01.101435+00:00",
+    "last_updated": "2026-12-06T14:16:01.101455+00:00"
+  },
+  "9dfc64bae19d03e8": {
+    "url": "https://opportunitiescorners.com/ireland-fellows-program-2026",
+    "title": "Ireland Fellows Program 2026/27 (Fully Funded Scholarship)",
+    "status": "closed",
+    "deadline": "2025-07-25",
+    "id": "9dfc64bae19d03e8",
+    "first_seen": "2026-12-06T14:17:49.266942+00:00",
+    "last_updated": "2026-12-06T14:17:49.266958+00:00"
+  },
+  "1e28846bad3097a4": {
+    "url": "https://www.opportunitiesforafricans.com/ireland-fellows-programme-africa-2026-2027",
+    "title": "Ireland Fellows Programme Africa 2026/2027 for early to mid-career professionals (Fully Funded Study in Ireland) | Opportunities For Africans",
+    "status": "closed",
+    "deadline": "2025-07-25",
+    "id": "1e28846bad3097a4",
+    "first_seen": "2026-12-06T14:18:03.164334+00:00",
+    "last_updated": "2026-12-06T14:18:03.164353+00:00"
+  },
+  "d8be8a3dbe9ece9e": {
+    "url": "https://www.facebook.com/fullyfundedscholarships2027/videos/list-of-26-fully-funded-fellowships-2027-for-international-student-applicants-wo/1128226336656125",
+    "title": "Fully Funded Scholarships on Facebook: \"🚨List of 26 Fully Funded Fellowships 2027 for International Student Applicants Worldwide 26 fellowsh…\"",
+    "status": "closed",
+    "deadline": "2026-12-01",
+    "id": "d8be8a3dbe9ece9e",
+    "first_seen": "2026-12-06T14:18:11.309169+00:00",
+    "last_updated": "2026-12-06T14:18:11.309187+00:00"
+  },
+  "76e373e8076ba320": {
+    "url": "https://www.icanstudent.com/commonwealth-young-leaders-fellowship-2026",
+    "title": "Commonwealth Young Leaders Fellowship 2026 | Fully Funded International Leadership Programme",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The page is an aggregator listing with no direct link to an official Commonwealth Young Leaders Fellowship website, and it provides no application details, contact information, or fee statements. However, there are also no explicit red‑flag indicators such as payment requests, personal email contacts, or guaranteed selection, so the legitimacy cannot be confirmed nor dismissed.",
+    "id": "76e373e8076ba320",
+    "first_seen": "2026-12-06T14:18:29.659288+00:00",
+    "last_updated": "2026-12-06T14:18:29.659309+00:00"
+  },
+  "1582eb77b6442618": {
+    "url": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
+    "title": "Woven Toyota Japan Internship 2027 (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The page is hosted on a third‑party aggregator and provides only a generic Gmail address (opportunitiescorners.com@gmail.com) for contact, with no official Toyota domain or direct link to a verified Woven by Toyota recruitment page. The promised benefits (return airfare, free accommodation, visa support, hourly wage) are unusually generous for a corporate internship and are not mentioned on Toyota’s official career sites, suggesting the claim may be fabricated or misrepresented.",
+    "id": "1582eb77b6442618",
+    "first_seen": "2026-12-06T14:19:13.560025+00:00",
+    "last_updated": "2026-12-06T14:19:13.560047+00:00"
+  },
+  "bb408b6897ea987a": {
+    "url": "https://www.opportunitiesforafricans.com/the-core-mh-african-migration-health-policy-dialogue-and-training-workshop-2027/",
+    "title": "The CoRE-MH African Migration & Health Policy Dialogue and Training Workshop 2027 for early-career researchers (Fully Funded to Addis Ababa, Ethiopia)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Confirmation that passport is valid for at least six months after the workshop"
+    ],
+    "blocking_issues": [
+      "Not based at an African institution (required affiliation with university, research centre, NGO, etc. in Africa)",
+      "Does not hold a qualifying early‑career researcher status (no doctoral enrolment, post‑doc, or junior faculty position)",
+      "Research focus is not on migration and health in Africa"
+    ],
+    "addressable_gaps": [
+      "Provide English proficiency evidence (IELTS/TOEFL/Duolingo) – though not sufficient to overcome primary blockers"
+    ],
+    "reasoning": "The program requires applicants to be based at an African institution, to be an early‑career researcher (doctoral candidate, post‑doc or junior faculty), and to work on migration and health research in Africa. The candidate is currently employed in Laos, not affiliated with any African university or research centre, is not a doctoral candidate or post‑doc/junior faculty, and her background does not involve migration‑health research. These are hard, non‑addressable blockers. Citizenship and age criteria are met, but the core eligibility conditions are not.",
+    "id": "bb408b6897ea987a",
+    "first_seen": "2026-12-06T14:20:21.862753+00:00",
+    "last_updated": "2026-12-06T14:20:21.862773+00:00"
+  },
+  "55b9ea72897fac08": {
+    "url": "https://opportunitiesjournal.com/international-affairs-fellowship-2026-available",
+    "title": "International Affairs Fellowship 2026 Available - Fully-funded Scholarships 2027-2028 For International Students By DAADScholarships.com",
+    "status": "closed",
+    "deadline": "2025-10-31",
+    "id": "55b9ea72897fac08",
+    "first_seen": "2026-12-06T14:20:57.923840+00:00",
+    "last_updated": "2026-12-06T14:20:57.923861+00:00"
+  },
+  "74f85fb1671ace2e": {
+    "url": "https://www.linkedin.com/pulse/fully-funded-princeton-africa-fellowship-yimbe",
+    "title": "🌍 Fully Funded Princeton in Africa Fellowship 2026–27 – Apply Now",
+    "status": "closed",
+    "deadline": null,
+    "id": "74f85fb1671ace2e",
+    "first_seen": "2026-12-06T14:21:28.188623+00:00",
+    "last_updated": "2026-12-06T14:21:28.188646+00:00"
+  },
+  "b3786a145bd4f500": {
+    "url": "https://www.linkedin.com/pulse/shiraka-training-programme-2027-scholarship-supported-iskaf",
+    "title": "🌍 Shiraka Training Programme 2027: Scholarship-Supported Local Governance Training in the Netherlands!",
+    "status": "closed",
+    "deadline": "2026-11-26",
+    "id": "b3786a145bd4f500",
+    "first_seen": "2026-12-06T14:22:01.553370+00:00",
+    "last_updated": "2026-12-06T14:22:01.553389+00:00"
+  },
+  "3119fe61ab6b1a0a": {
+    "url": "https://opportunitiescorners.com/china-youth-summit-2027/",
+    "title": "China Youth Summit 2027 | Shenzhen (28 Jun-1 Jul)",
+    "status": "scam",
+    "credibility_status": "HIGH_RISK",
+    "source_tier": "TIER_3",
+    "reasoning": "The page states the summit is \"fully funded\" yet explicitly requires an \"application fee\" to apply, a classic red flag. The organizer (Youth Break the Boundaries) has no verifiable institutional presence, and the only contact is a generic Gmail address. No official website link or credible affiliation is provided.",
+    "id": "3119fe61ab6b1a0a",
+    "first_seen": "2026-12-06T14:22:45.353977+00:00",
+    "last_updated": "2026-12-06T14:22:45.353999+00:00"
+  },
+  "41da12a8c74ab4fb": {
+    "url": "https://www.opportunitiesforafricans.com/the-coronation-fund-managers-graduate-programmes-2027-for-south-african-graduates/",
+    "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality mismatch: program limited to South African graduates",
+      "Degree field mismatch: candidate's BSc Psychology is not among the accepted qualifications"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly states it is for \"South African graduates\" and lists eligible degree fields (e.g., BCom, BBusSci, Actuarial Science, Financial Mathematics, Economics, Engineering, or majors in accounting, investments, finance, economics, statistics or mathematics). The candidate is an Ethiopian national and holds a BSc in Psychology, which does not fall within the listed eligible fields. Both nationality and degree field are hard blockers.",
+    "id": "41da12a8c74ab4fb",
+    "first_seen": "2026-12-06T14:23:42.135823+00:00",
+    "last_updated": "2026-12-06T14:23:42.135843+00:00"
+  },
+  "d6d2ae199bcfdc98": {
+    "url": "https://www.opportunitiesforafricans.com/the-unaoc-generation-dialogue-2027-for-young-peacebuilders-and-youth-led-organizations-across-africa/",
+    "title": "The UNAOC Generation Dialogue 2027 for young peacebuilders and youth-led organizations across Africa.",
+    "status": "analyzed",
+    "score": 3.8,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/the-unaoc-generation-dialogue-2027-for-young-peacebuilders-and-youth-led-organizations-across-africa/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-15",
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [],
+    "id": "d6d2ae199bcfdc98",
+    "first_seen": "2026-12-06T14:25:45.227926+00:00",
+    "last_updated": "2026-12-06T14:25:45.227948+00:00"
+  },
+  "be4af4f746c51ec6": {
+    "url": "https://www.facebook.com/ResearchKMUTT/photos/three-international-research-grants-for-2026-are-now-open-1-call-for-proposals-2/122226581360330861",
+    "title": "สำนักงานวิจัย นวัตกรรมและพันธมิตร - สวนพ. on Facebook: \"📣Three international research grants for 2026 are now open: 1. Call for proposals 2026: Ophthalmolog…\"",
+    "status": "closed",
+    "deadline": "2026-10-01",
+    "id": "be4af4f746c51ec6",
+    "first_seen": "2026-12-06T14:25:57.456609+00:00",
+    "last_updated": "2026-12-06T14:25:57.456628+00:00"
+  },
+  "cac4fc1992724467": {
+    "url": "https://www.meritleaders.com/grants/iki-small-grants-8th-call-for-proposals-2027",
+    "title": "IKI Small Grants 8th Call for Proposals (2027): Deadline 8 Jan 2027",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Proof of non‑profit registration",
+      "Project proposal and detailed budget",
+      "Evidence of local implementation capacity"
+    ],
+    "blocking_issues": [
+      "Applicant is not a local non‑profit organisation (hard blocker)"
+    ],
+    "addressable_gaps": [
+      "Candidate could establish a registered non‑profit organisation in Ethiopia or Laos to meet the organisational requirement"
+    ],
+    "reasoning": "The IKI Small Grants program explicitly states that it is for \"Local non-profit organisations\" in developing (ODA‑eligible) countries. The candidate is an individual working professional, not a registered non‑profit entity, which does not meet the core eligibility criterion. While the candidate’s nationality (Ethiopian) and residence in a developing country are compatible, the lack of an organisational status is a hard blocker.",
+    "id": "cac4fc1992724467",
+    "first_seen": "2026-12-06T14:26:30.308179+00:00",
+    "last_updated": "2026-12-06T14:26:30.308201+00:00"
   }
 }

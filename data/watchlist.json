@@ -1646,34 +1646,8 @@
     "last_known_deadline": "2026-12-01",
     "reason": "closed at discovery; likely annual",
     "id": "68887861db1d2aea",
-    "added": "2026-12-05T14:09:25.603675+00:00"
-  },
-  "2ea5607bc81e3637": {
-    "url": "https://www.opportunitiesforafricans.com/the-eu-funded-synapse-youth-facilitators-programme-2027/",
-    "title": "The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available)",
-    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
-    "retry_analysis": true,
-    "snippet": "Application Deadline: January 15, 2027 Applications are now open for the 2027 SYNAPSE Youth Facilitators Programme. Train as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect… The post The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available) appeared first on Opportunities For Africans .",
-    "id": "2ea5607bc81e3637",
-    "added": "2026-12-05T14:17:32.596807+00:00"
-  },
-  "cc83a96f06392cf9": {
-    "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
-    "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
-    "retry_analysis": true,
-    "snippet": "Application Deadline: 5 January 2027 Applications are now open for the 2027 Professional Provident Society (PPS) Pioneer Scholarship. Now in its third year, the PPS Pioneer Scholarship continues to create… The post The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans. appeared first on Opportunities For Africans .",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
-    "id": "cc83a96f06392cf9",
-    "added": "2026-12-05T14:18:09.207709+00:00"
-  },
-  "c5d88476026af430": {
-    "url": "https://www.opportunitiesforafricans.com/the-4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize/",
-    "title": "The 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize for African scholars and practitioners (USD 5,000 research grant)",
-    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
-    "retry_analysis": true,
-    "snippet": "Application Deadline: February 14, 2027 (midnight Pacific Time) Applications are now open for the 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize. ADEA and the Comparative and International Education… The post The 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize for African scholars and practitioners (USD 5,000 research grant) appeared first on Opportunities For Africans .",
-    "id": "c5d88476026af430",
-    "added": "2026-12-05T14:19:41.482734+00:00"
+    "added": "2026-12-06T14:14:03.976236+00:00",
+    "last_checked": "2026-12-06T14:14:03.975678"
   },
   "7366e961bd1cee72": {
     "url": "https://potenue.com/2026/10/03/fung-global-fellows-program",
@@ -1681,7 +1655,8 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "7366e961bd1cee72",
-    "added": "2026-12-05T14:21:36.278030+00:00"
+    "added": "2026-12-06T14:16:01.142096+00:00",
+    "last_checked": "2026-12-06T14:16:01.141626"
   },
   "45819a5fa70435f5": {
     "url": "https://pixcontests.com/fotofestival-open-call-2027",
@@ -1707,5 +1682,61 @@
     "reason": "monitoring — not confirmed open at scan time",
     "id": "a10bcb634edcb63f",
     "added": "2026-12-05T14:22:27.327626+00:00"
+  },
+  "9dfc64bae19d03e8": {
+    "url": "https://opportunitiescorners.com/ireland-fellows-program-2026",
+    "title": "Ireland Fellows Program 2026/27 (Fully Funded Scholarship)",
+    "last_known_deadline": "2025-07-25",
+    "reason": "closed at discovery; likely annual",
+    "id": "9dfc64bae19d03e8",
+    "added": "2026-12-06T14:17:49.289290+00:00"
+  },
+  "1e28846bad3097a4": {
+    "url": "https://www.opportunitiesforafricans.com/ireland-fellows-programme-africa-2026-2027",
+    "title": "Ireland Fellows Programme Africa 2026/2027 for early to mid-career professionals (Fully Funded Study in Ireland) | Opportunities For Africans",
+    "last_known_deadline": "2025-07-25",
+    "reason": "closed at discovery; likely annual",
+    "id": "1e28846bad3097a4",
+    "added": "2026-12-06T14:18:03.187250+00:00"
+  },
+  "d8be8a3dbe9ece9e": {
+    "url": "https://www.facebook.com/fullyfundedscholarships2027/videos/list-of-26-fully-funded-fellowships-2027-for-international-student-applicants-wo/1128226336656125",
+    "title": "Fully Funded Scholarships on Facebook: \"🚨List of 26 Fully Funded Fellowships 2027 for International Student Applicants Worldwide 26 fellowsh…\"",
+    "last_known_deadline": "2026-12-01",
+    "reason": "closed at discovery; likely annual",
+    "id": "d8be8a3dbe9ece9e",
+    "added": "2026-12-06T14:18:11.332096+00:00"
+  },
+  "55b9ea72897fac08": {
+    "url": "https://opportunitiesjournal.com/international-affairs-fellowship-2026-available",
+    "title": "International Affairs Fellowship 2026 Available - Fully-funded Scholarships 2027-2028 For International Students By DAADScholarships.com",
+    "last_known_deadline": "2025-10-31",
+    "reason": "closed at discovery; likely annual",
+    "id": "55b9ea72897fac08",
+    "added": "2026-12-06T14:20:57.949738+00:00"
+  },
+  "74f85fb1671ace2e": {
+    "url": "https://www.linkedin.com/pulse/fully-funded-princeton-africa-fellowship-yimbe",
+    "title": "🌍 Fully Funded Princeton in Africa Fellowship 2026–27 – Apply Now",
+    "last_known_deadline": null,
+    "reason": "closed at discovery; likely annual",
+    "id": "74f85fb1671ace2e",
+    "added": "2026-12-06T14:21:28.213289+00:00"
+  },
+  "b3786a145bd4f500": {
+    "url": "https://www.linkedin.com/pulse/shiraka-training-programme-2027-scholarship-supported-iskaf",
+    "title": "🌍 Shiraka Training Programme 2027: Scholarship-Supported Local Governance Training in the Netherlands!",
+    "last_known_deadline": "2026-11-26",
+    "reason": "closed at discovery; likely annual",
+    "id": "b3786a145bd4f500",
+    "added": "2026-12-06T14:22:01.576232+00:00"
+  },
+  "be4af4f746c51ec6": {
+    "url": "https://www.facebook.com/ResearchKMUTT/photos/three-international-research-grants-for-2026-are-now-open-1-call-for-proposals-2/122226581360330861",
+    "title": "สำนักงานวิจัย นวัตกรรมและพันธมิตร - สวนพ. on Facebook: \"📣Three international research grants for 2026 are now open: 1. Call for proposals 2026: Ophthalmolog…\"",
+    "last_known_deadline": "2026-10-01",
+    "reason": "closed at discovery; likely annual",
+    "id": "be4af4f746c51ec6",
+    "added": "2026-12-06T14:25:57.478778+00:00"
   }
 }
