@@ -26553,8 +26553,8 @@
   "a10bcb634edcb63f": {
     "url": "https://opportunitiescorners.com/list-of-summer-programs-in-japan-2027/",
     "title": "List of Summer Programs in Japan for 2027 (Fully Funded)",
-    "status": "notified",
-    "score": 6.2,
+    "status": "analyzed",
+    "score": 4.7,
     "category": null,
     "official_url": "https://opportunitiescorners.com/list-of-summer-programs-in-japan-2027/",
     "location": null,
@@ -26569,7 +26569,7 @@
     "requirements": [],
     "id": "a10bcb634edcb63f",
     "first_seen": "2026-12-05T14:11:35.252126+00:00",
-    "last_updated": "2026-12-05T14:22:33.417240+00:00",
+    "last_updated": "2026-12-07T16:45:57.105576+00:00",
     "notification_tier": "WATCHLIST",
     "notified_at": "2026-12-05T14:22:33.396656+00:00"
   },
@@ -26830,13 +26830,13 @@
   "3119fe61ab6b1a0a": {
     "url": "https://opportunitiescorners.com/china-youth-summit-2027/",
     "title": "China Youth Summit 2027 | Shenzhen (28 Jun-1 Jul)",
-    "status": "scam",
-    "credibility_status": "HIGH_RISK",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
     "source_tier": "TIER_3",
-    "reasoning": "The page states the summit is \"fully funded\" yet explicitly requires an \"application fee\" to apply, a classic red flag. The organizer (Youth Break the Boundaries) has no verifiable institutional presence, and the only contact is a generic Gmail address. No official website link or credible affiliation is provided.",
+    "reasoning": "The listing requires an application fee despite promising a fully funded summit, uses a generic Gmail address for contact, and provides no verifiable official website or information about the organizer Youth Break the Boundaries (YBB). These are classic indicators of a potential scam.",
     "id": "3119fe61ab6b1a0a",
     "first_seen": "2026-12-06T14:22:45.353977+00:00",
-    "last_updated": "2026-12-06T14:22:45.353999+00:00"
+    "last_updated": "2026-12-07T16:43:42.973117+00:00"
   },
   "41da12a8c74ab4fb": {
     "url": "https://www.opportunitiesforafricans.com/the-coronation-fund-managers-graduate-programmes-2027-for-south-african-graduates/",
@@ -26906,5 +26906,45 @@
     "id": "cac4fc1992724467",
     "first_seen": "2026-12-06T14:26:30.308179+00:00",
     "last_updated": "2026-12-06T14:26:30.308201+00:00"
+  },
+  "0f43654ac0ea3f11": {
+    "url": "https://opportunitiescorners.com/kindling-global-summit-2027/",
+    "title": "KINDLING Global Summit 2027 in Malaysia (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The summit is organized by an unknown entity (OPPNERGY) with only a Gmail address as contact and no verifiable official website. It requires a $19 application fee, a $150 commitment fee for partially funded seats, and a $590‑$650 self‑funded fee, which is atypical for legitimate fully‑funded scholarship programs that never charge application or participation fees.",
+    "id": "0f43654ac0ea3f11",
+    "first_seen": "2026-12-07T16:48:03.158098+00:00",
+    "last_updated": "2026-12-07T16:48:03.158120+00:00"
+  },
+  "da40e84afe0c261f": {
+    "url": "https://commonwealthfoundation.com/wp-content/uploads/2026/10/Guidelines-Individual-Organisations-Grants-26-27.pdf",
+    "title": "OPEN CALL GRANTS 2026-2027 APPLICATION GUIDELINES AND ASSESSMENT",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The source is a PDF whose text content could not be extracted (only binary stream data is visible), and the automated scan found no red-flag phrases or trust signals, so the document's actual content and legitimacy cannot be assessed.",
+    "id": "da40e84afe0c261f",
+    "first_seen": "2026-12-07T16:49:36.650419+00:00",
+    "last_updated": "2026-12-07T16:49:36.650441+00:00"
+  },
+  "492907a178fb6234": {
+    "url": "https://www.onlyforartists.com/event-details/free-entry-a-design-award-competition-srl-2026-2027-open-call/form",
+    "title": "FREE ENTRY / A' Design Award & Competition SRL - 2026-2027 Open Call | Only for Artists",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Artist status verification (Only for Artists)"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide evidence of artistic or design work (e.g., portfolio, project descriptions) to satisfy the 'Only for Artists' requirement"
+    ],
+    "reasoning": "The program explicitly states 'Only for Artists', a requirement that cannot be verified from the candidate's profile, which describes a working professional in AI/technology rather than an artist. This unverifiable criterion could exclude the candidate.",
+    "id": "492907a178fb6234",
+    "first_seen": "2026-12-07T16:54:22.939358+00:00",
+    "last_updated": "2026-12-07T16:54:22.939381+00:00"
   }
 }
