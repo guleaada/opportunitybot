@@ -1691,7 +1691,8 @@
     "last_known_deadline": "2026-12-01",
     "reason": "closed at discovery; likely annual",
     "id": "d8be8a3dbe9ece9e",
-    "added": "2026-12-06T14:18:11.332096+00:00"
+    "added": "2026-12-08T16:19:48.641418+00:00",
+    "last_checked": "2026-12-08T16:19:48.640586"
   },
   "55b9ea72897fac08": {
     "url": "https://opportunitiesjournal.com/international-affairs-fellowship-2026-available",
@@ -1699,7 +1700,8 @@
     "last_known_deadline": "2025-10-31",
     "reason": "closed at discovery; likely annual",
     "id": "55b9ea72897fac08",
-    "added": "2026-12-06T14:20:57.949738+00:00"
+    "added": "2026-12-08T16:19:50.079372+00:00",
+    "last_checked": "2026-12-08T16:19:50.078562"
   },
   "74f85fb1671ace2e": {
     "url": "https://www.linkedin.com/pulse/fully-funded-princeton-africa-fellowship-yimbe",
@@ -1707,7 +1709,8 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "74f85fb1671ace2e",
-    "added": "2026-12-06T14:21:28.213289+00:00"
+    "added": "2026-12-08T16:19:52.626723+00:00",
+    "last_checked": "2026-12-08T16:19:52.625851"
   },
   "b3786a145bd4f500": {
     "url": "https://www.linkedin.com/pulse/shiraka-training-programme-2027-scholarship-supported-iskaf",
@@ -1715,7 +1718,8 @@
     "last_known_deadline": "2026-11-26",
     "reason": "closed at discovery; likely annual",
     "id": "b3786a145bd4f500",
-    "added": "2026-12-06T14:22:01.576232+00:00"
+    "added": "2026-12-08T16:19:54.020828+00:00",
+    "last_checked": "2026-12-08T16:19:54.019972"
   },
   "be4af4f746c51ec6": {
     "url": "https://www.facebook.com/ResearchKMUTT/photos/three-international-research-grants-for-2026-are-now-open-1-call-for-proposals-2/122226581360330861",
@@ -1723,7 +1727,8 @@
     "last_known_deadline": "2026-10-01",
     "reason": "closed at discovery; likely annual",
     "id": "be4af4f746c51ec6",
-    "added": "2026-12-06T14:25:57.478778+00:00"
+    "added": "2026-12-08T16:19:55.250789+00:00",
+    "last_checked": "2026-12-08T16:19:55.249927"
   },
   "0021687f3250708c": {
     "url": "https://www.scholarshipbob.com/fully-funded/2",
@@ -1766,9 +1771,10 @@
     "title": "Grants to U.S.-based organizations for programs in developing countries (2026)",
     "retry_analysis": true,
     "snippet": "Below is a detailed breakdown of key dates: April 8, 2026 – Information Session Webinar introducing the grant program May 7, 2026 – Advancement notices issued (for selected applicants) May 8, 2026 – Grant Application Portal opens June 1, 2026 – Application submission deadline August – September 2026 – Award notifications issued September – October 2026 – Grant funds distributed Grant Implementation & Reporting June 2027 – Mid-term reports due December 31, 2027 – Grant term concludes January 31, [...] The Foundation has confirmed that information about the 2027 grant cycle will be released in the new year . Organizations that participated in the 2026 cycle should monitor their application status based on the timeline below. Full Grant Timeline (2026 Cycle) Understanding the timeline is crucial for planning and preparation. [...] Key Rules and Considerations Before applying, organizations should take note of the following important conditions: Only one proposal per organization is allowed per grant cycle Fully completed their prior grant Submitted all required reports before reapplying Failure to meet these requirements may result in disqualification.\n\nWhy you should Apply for this Grant The International Foundation Grant Program stands out due to its strong emphasis on long-term impact and sustainability .",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "reason": "closed at discovery; likely annual",
     "id": "dbea75de117e8145",
-    "added": "2026-12-07T16:56:32.911340+00:00"
+    "added": "2026-12-08T16:31:43.442298+00:00",
+    "last_known_deadline": null
   },
   "5fa8fa7f7ef26414": {
     "url": "https://grantedai.com/grants/international-foundation-grant-the-international-foundation-28320f9f",
@@ -1823,5 +1829,21 @@
     "snippet": "Apply for Ireland Fellows Program 2026-2027 [Fully Funded]: Wish to study in Ireland on a fellowship? Ireland Fellow Program 2026-27 is offered to international students who wish to study for a graduate degree program. This fully funded scholarship program is offered by the Department of Foreign Affairs. This fully funded scholarship program offers a full tuition fee, airfare, monthly allowance, and accommodation. The fellowship tenure will be 10 to 16 months in reputable Irish institutions. In",
     "id": "8bd6a6d8e60bf8df",
     "added": "2026-12-07T17:00:55.523163+00:00"
+  },
+  "7f4c96da05f39f37": {
+    "url": "https://www.africanresearchers.org/moses-mapesa-research-grant-2026-2027-funding-opportunity-for-african-heritage-masters-and-phd-students",
+    "title": "Moses Mapesa Research Grant 2026–2027: Funding Opportunity for African Heritage Master's and PhD Students  - African Researchers Magazine (ISSN: 2714-2787) - premier source for latest African research, science and scholarly news",
+    "last_known_deadline": "2025-07-31",
+    "reason": "closed at discovery; likely annual",
+    "id": "7f4c96da05f39f37",
+    "added": "2026-12-08T16:33:59.180101+00:00"
+  },
+  "e9d63efa56918005": {
+    "url": "https://careerflora.com/post/world-bank-africa-fellowship-program-2027",
+    "title": "World Bank Africa Fellowship Program 2027 | | Career Flora",
+    "last_known_deadline": "2026-08-25",
+    "reason": "closed at discovery; likely annual",
+    "id": "e9d63efa56918005",
+    "added": "2026-12-08T16:36:23.461956+00:00"
   }
 }

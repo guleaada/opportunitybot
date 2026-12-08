@@ -26946,5 +26946,230 @@
     "id": "492907a178fb6234",
     "first_seen": "2026-12-07T16:54:22.939358+00:00",
     "last_updated": "2026-12-07T16:54:22.939381+00:00"
+  },
+  "5e2368e89b705b8d": {
+    "url": "https://www.opportunitiesforafricans.com/islamic-development-bank-isdb-undergraduate-masters-phd-scholarship-programme-2027-2028/",
+    "title": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Explicit confirmation that Ethiopia qualifies as a Least Developed Member Country (not stated in the program text).",
+      "Specific English language proficiency requirement details (not listed in the excerpt).",
+      "Proof of university admission or institutional nomination."
+    ],
+    "blocking_issues": [
+      "Nationality not eligible for the Master of Science Scholarship (requires LDMC status; Ethiopia is not an LDMC)."
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (Duolingo, IELTS, TOEFL, or MOI certificate).",
+      "Secure admission or nomination from an eligible university for the chosen field of study.",
+      "Ensure the intended field of study aligns with the program’s eligible areas (e.g., Computer Science, Engineering, Technology)."
+    ],
+    "reasoning": "The Master of Science Scholarship Program explicitly targets candidates from IsDB Least Developed Member Countries (LDMCs). Ethiopia graduated from LDC status in 2023 and is no longer classified as a Least Developed Member Country, so the candidate’s nationality does not meet this core eligibility criterion. While the candidate meets other general requirements (age, degree level, can provide English proficiency, can secure university admission), the nationality restriction is a hard blocker for the available Masters scheme.",
+    "id": "5e2368e89b705b8d",
+    "first_seen": "2026-12-08T16:22:06.154262+00:00",
+    "last_updated": "2026-12-08T16:22:06.154280+00:00"
+  },
+  "490d036ff450139b": {
+    "url": "https://opportunitiescorners.com/islamic-development-bank-isdb-scholarship-2027/",
+    "title": "Islamic Development Bank IsDB Scholarship 2027 (Fully Funded)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Confirmation of candidate’s Muslim religious affiliation",
+      "Admission letter or proof of enrollment for the intended master’s program"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide proof of Muslim faith (e.g., certificate of religion) to satisfy SPMC requirement",
+      "Obtain admission offer from a recognized university in Ethiopia (or other eligible country) for the intended master’s program",
+      "If required by the host university, obtain an English proficiency test result (Duolingo, MOI, etc.)"
+    ],
+    "reasoning": "The IsDB Scholarship is open to citizens of IsDB member countries or Muslim communities in non‑member countries. Ethiopia is not an IsDB member, but it is listed under the eligible non‑member countries for the Scholarship Program for Muslim Communities (SPMC). The candidate’s nationality (Ethiopian) is therefore potentially acceptable, but the program requires the applicant to be a Muslim, which is not stated in the profile. All other stated criteria (degree level, age, student status, English proficiency) are either met or not explicitly required. Because the candidate’s religious affiliation—a decision‑relevant eligibility factor—is missing, the eligibility cannot be confirmed.",
+    "id": "490d036ff450139b",
+    "first_seen": "2026-12-08T16:23:36.019612+00:00",
+    "last_updated": "2026-12-08T16:23:36.019644+00:00"
+  },
+  "9b098160ca7fcf30": {
+    "url": "https://grantsdatabase.org/2026/03/12/singapore-icao-developing-countries-training-programme-dctp-fellowships-2026-2027",
+    "title": "Singapore–ICAO Developing Countries Training Programme (DCTP) Fellowships 2026/2027 | Grants Database",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Hard blocker: Not a government official in a civil aviation authority or related government agency (required by 'Government Employment' criterion)."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly requires applicants to be government officials working in civil aviation authorities or relevant government agencies of eligible developing countries and to be nominated/endorsed by their government. The candidate is a private‑sector professional (AI developer, marketing specialist, psychologist) with no government employment or civil aviation role, thus does not meet the core eligibility criterion.",
+    "id": "9b098160ca7fcf30",
+    "first_seen": "2026-12-08T16:25:13.854852+00:00",
+    "last_updated": "2026-12-08T16:25:13.854874+00:00"
+  },
+  "b31bc775632c3871": {
+    "url": "https://opportunitiescorners.com/international-dialogue-on-peace-and-leadership-2027-switzerland/",
+    "title": "International Dialogue on Peace and Leadership 2027 Switzerland (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The page lists a $20 non‑refundable application fee and provides only a generic Gmail address for contact, which are common red flags. The organizer (Voice for Rights International Association) lacks a verifiable official website or institutional email, and the opportunity is promoted through an aggregator rather than a direct, official source.",
+    "id": "b31bc775632c3871",
+    "first_seen": "2026-12-08T16:26:02.326951+00:00",
+    "last_updated": "2026-12-08T16:26:02.326971+00:00"
+  },
+  "8397d36bf9ede99b": {
+    "url": "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028/",
+    "title": "The University of Nottingham Developing Solutions Master’s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Verified domicile in an eligible country",
+      "Confirmed offer of admission to a qualifying master's program",
+      "English language proficiency evidence (if the university later requires it)"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain a confirmed offer for a full‑time master's (or MRes) at the University of Nottingham for September 2027",
+      "Provide proof of domicile in an eligible country (e.g., Ethiopian residence documentation or proof of intent to return)",
+      "If required, submit an English language test result (e.g., Duolingo, IELTS, TOEFL, or MOI certificate)"
+    ],
+    "reasoning": "The scholarship requires applicants to be domiciled in Africa, India, or selected Commonwealth countries. The candidate is an Ethiopian national (eligible nationality) but currently resides in Laos, so domicile cannot be verified from the provided information. All other explicit criteria (African nationality, bachelor's degree, not a current Nottingham student, not studying in the UK) appear to be met. The candidate also needs to secure a confirmed offer for a full‑time master's program at Nottingham and may need to provide English language proof, though the scholarship page does not state this requirement.",
+    "id": "8397d36bf9ede99b",
+    "first_seen": "2026-12-08T16:27:08.657684+00:00",
+    "last_updated": "2026-12-08T16:27:08.657705+00:00"
+  },
+  "b0d93a3d02518497": {
+    "url": "https://www.opportunitiesforafricans.com/the-international-monetary-fund-imf-research-analyst-program-rap-2027-for-young-professionals/",
+    "title": "The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Verified cumulative GPA meeting the 3.5/4.0 threshold"
+    ],
+    "blocking_issues": [
+      "Degree field mismatch: BSc Psychology is not a listed quantitative discipline",
+      "Missing GPA evidence (required minimum 3.5/4.0)"
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (Duolingo, MOI, etc.)",
+      "Provide official transcript showing GPA"
+    ],
+    "reasoning": "The IMF RAP explicitly requires a recent bachelor's degree in a quantitative field (economics, computer science, statistics, mathematics, finance, data science, or related). The candidate holds a BSc in Psychology, which is not listed as a qualifying field, constituting a hard blocker. Additionally, the program mandates a cumulative GPA of at least 3.5/4.0, which the candidate has not provided. While the candidate can address English proficiency and supply GPA documentation, the degree‑field mismatch cannot be remedied.",
+    "id": "b0d93a3d02518497",
+    "first_seen": "2026-12-08T16:28:19.410532+00:00",
+    "last_updated": "2026-12-08T16:28:19.410552+00:00"
+  },
+  "d252677ef4381f2c": {
+    "url": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
+    "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The page lists no application fee and no payment request, but it provides only a generic contact email and no direct link to an official OpenAI domain. No known OpenAI program matches this description, and the future 2027 timeline cannot be verified, so there is insufficient evidence to label it legitimate or a scam.",
+    "id": "d252677ef4381f2c",
+    "first_seen": "2026-12-08T16:29:06.035241+00:00",
+    "last_updated": "2026-12-08T16:29:06.035263+00:00"
+  },
+  "2e6a5660e6a634a5": {
+    "url": "https://www.opportunitiesforafricans.com/wipo-young-experts-program-2027-2028/",
+    "title": "WIPO Young Experts Program 2027/2028 for emerging Intellectual Property leaders (Funded to Geneva, Switzerland, plus a 5,000 CHF monthly stipend)",
+    "status": "analyzed",
+    "score": 4.1,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/wipo-young-experts-program-2027-2028/",
+    "location": null,
+    "remote": null,
+    "deadline": "2026-12-17",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [],
+    "id": "2e6a5660e6a634a5",
+    "first_seen": "2026-12-08T16:31:09.496101+00:00",
+    "last_updated": "2026-12-08T16:31:09.496121+00:00"
+  },
+  "dbea75de117e8145": {
+    "url": "https://grantedai.com/grants/grants-to-u-s-based-organizations-for-programs-in-developing-countries-the-international-foundation-abf088a4",
+    "title": "Grants to U.S.-based organizations for programs in developing countries (2026)",
+    "status": "closed",
+    "deadline": null,
+    "id": "dbea75de117e8145",
+    "first_seen": "2026-12-08T16:31:43.414731+00:00",
+    "last_updated": "2026-12-08T16:31:43.414747+00:00"
+  },
+  "3e8d6a629cafa628": {
+    "url": "https://grantintelafrica.com/grants",
+    "title": "Open grants and funding calls for African organisations | GrantIntel Africa",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Explicit statement on whether individual applicants are allowed",
+      "Confirmation of membership status"
+    ],
+    "blocking_issues": [
+      "Applicant type mismatch: individual not an eligible organisation",
+      "Membership requirement not met"
+    ],
+    "addressable_gaps": [
+      "Can join the GrantIntel platform as a member",
+      "Can register or partner with an eligible African organisation to apply"
+    ],
+    "reasoning": "The GrantIntel Africa portal lists grants \"Open to applicants in\" Ethiopia, so the candidate's nationality is acceptable. However, the portal is described as \"Open grants and funding calls for African organisations\" and the filter \"Applicant type: For members\" suggests that only registered organisations or members can apply. The candidate is an individual professional and not indicated to be a member or part of an eligible organisation, which is a hard blocker for most listed calls.",
+    "id": "3e8d6a629cafa628",
+    "first_seen": "2026-12-08T16:33:43.711865+00:00",
+    "last_updated": "2026-12-08T16:33:43.711883+00:00"
+  },
+  "1929d18553f2aa24": {
+    "url": "https://www.instagram.com/p/DW8dgSziWw4",
+    "title": "🌍 International Foundation Grant 2026 is NOW OPEN! Are you a nonprofit in the Global ...",
+    "status": "filtered_out",
+    "reason": "Only 'Instagram' is provided, no scholarship details to assess",
+    "id": "1929d18553f2aa24",
+    "first_seen": "2026-12-08T16:33:48.173000+00:00",
+    "last_updated": "2026-12-08T16:33:48.173021+00:00"
+  },
+  "7f4c96da05f39f37": {
+    "url": "https://www.africanresearchers.org/moses-mapesa-research-grant-2026-2027-funding-opportunity-for-african-heritage-masters-and-phd-students",
+    "title": "Moses Mapesa Research Grant 2026–2027: Funding Opportunity for African Heritage Master's and PhD Students  - African Researchers Magazine (ISSN: 2714-2787) - premier source for latest African research, science and scholarly news",
+    "status": "closed",
+    "deadline": "2025-07-31",
+    "id": "7f4c96da05f39f37",
+    "first_seen": "2026-12-08T16:33:59.151967+00:00",
+    "last_updated": "2026-12-08T16:33:59.151984+00:00"
+  },
+  "a7c48fa59db1d4b3": {
+    "url": "https://www.linkedin.com/pulse/princeton-africa-nexus-program-2026-2027-fellowships-ohaechesi-t0uef",
+    "title": "Princeton in Africa Nexus Program 2026-2027: Fellowships for African Leaders",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Residency requirement not met (currently based in Laos, not an African country)"
+    ],
+    "addressable_gaps": [
+      "English proficiency certificate (obtain MOI or Duolingo test)"
+    ],
+    "reasoning": "The program explicitly requires African citizenship and current residency in an African country (see 'Geographic Focus' and 'Residency and Citizenship Requirements' sections). The candidate is an Ethiopian national (African citizenship) but resides in Vientiane, Lao PDR, which is not an African country, thus failing the residency requirement—a confirmed exclusion. All other eligibility criteria (BSc from an African university, age 27, not enrolled in graduate studies, meets age limit) are satisfied. An English proficiency certificate (MOI or Duolingo) is an addressable gap, not a blocker.",
+    "id": "a7c48fa59db1d4b3",
+    "first_seen": "2026-12-08T16:35:45.560769+00:00",
+    "last_updated": "2026-12-08T16:35:45.560788+00:00"
+  },
+  "e9d63efa56918005": {
+    "url": "https://careerflora.com/post/world-bank-africa-fellowship-program-2027",
+    "title": "World Bank Africa Fellowship Program 2027 | | Career Flora",
+    "status": "closed",
+    "deadline": "2026-08-25",
+    "id": "e9d63efa56918005",
+    "first_seen": "2026-12-08T16:36:23.434054+00:00",
+    "last_updated": "2026-12-08T16:36:23.434072+00:00"
   }
 }
