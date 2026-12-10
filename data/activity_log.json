@@ -1,174 +1,5 @@
 [
   {
-    "at": "2026-11-12T13:52:14.762347+00:00",
-    "kind": "scan_complete",
-    "message": "daily scan finished",
-    "matches": 1,
-    "stats": {
-      "discovered": 277,
-      "already_seen": 94,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 1,
-      "legit_unknown": 2,
-      "ineligible": 8,
-      "closed": 1,
-      "deep_analyzed": 2,
-      "scored_high": 1,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 1,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 54
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 284,
-          "after_dedupe": 277
-        }
-      },
-      "signal_rescued": 11,
-      "deduped": 0
-    }
-  },
-  {
-    "at": "2026-11-12T13:52:14.765811+00:00",
-    "kind": "run",
-    "mode": "scan",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 277,
-      "already_seen": 94,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 1,
-      "legit_unknown": 2,
-      "ineligible": 8,
-      "closed": 1,
-      "deep_analyzed": 2,
-      "scored_high": 1,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 1,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 54
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 284,
-          "after_dedupe": 277
-        }
-      },
-      "signal_rescued": 11,
-      "deduped": 0,
-      "matches": 1
-    }
-  },
-  {
-    "at": "2026-11-13T12:56:13.666539+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.liveplan.com/free-tools/small-business-grants-directory: 202"
-  },
-  {
-    "at": "2026-11-13T12:56:49.492341+00:00",
-    "kind": "run",
-    "mode": "watchlist",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 0,
-      "already_seen": 0,
-      "known_scam": 0,
-      "fetch_failed": 0,
-      "first_pass_dropped": 0,
-      "scam": 1,
-      "legit_unknown": 3,
-      "ineligible": 0,
-      "closed": 1,
-      "deep_analyzed": 0,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 1,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "signal_rescued": 3,
-      "reopened": 5,
-      "matches": 0
-    }
-  },
-  {
-    "at": "2026-11-13T12:56:49.722302+00:00",
-    "kind": "scan_start",
-    "message": "daily scan started"
-  },
-  {
-    "at": "2026-11-13T13:01:21.867154+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
-  },
-  {
-    "at": "2026-11-13T13:01:22.008642+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/Pantamifoundation/posts/20-fully-funded-scholarships-and-study-opportunities-for-2027are-you-planning-to/1382340374045611: 400"
-  },
-  {
     "at": "2026-11-13T13:04:13.414794+00:00",
     "kind": "error",
     "message": "Fetch failed for https://www.facebook.com/100091911940560/posts/-2027-younged-fellowship-applications-open-for-african-education-professionalsar/1088935417513513: 400"
@@ -4553,6 +4384,175 @@
       "signal_rescued": 4,
       "deduped": 0,
       "matches": 1
+    }
+  },
+  {
+    "at": "2026-12-10T20:42:06.293761+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.inspireopportunities.com/2026/03/7-funding-opportunities-for-african.html: 404"
+  },
+  {
+    "at": "2026-12-10T20:44:06.552935+00:00",
+    "kind": "run",
+    "mode": "watchlist",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 0,
+      "already_seen": 0,
+      "known_scam": 0,
+      "fetch_failed": 0,
+      "first_pass_dropped": 0,
+      "scam": 0,
+      "legit_unknown": 2,
+      "ineligible": 3,
+      "closed": 0,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 1,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 1,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "signal_rescued": 1,
+      "reopened": 5,
+      "matches": 0
+    }
+  },
+  {
+    "at": "2026-12-10T20:44:06.756004+00:00",
+    "kind": "scan_start",
+    "message": "daily scan started"
+  },
+  {
+    "at": "2026-12-10T20:50:42.870920+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+    "at": "2026-12-10T20:50:42.921010+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.scholarshipregion.com/funded-fellowship-opportunities-for-africans: 202"
+  },
+  {
+    "at": "2026-12-10T20:55:52.237437+00:00",
+    "kind": "scan_complete",
+    "message": "daily scan finished",
+    "matches": 0,
+    "stats": {
+      "discovered": 279,
+      "already_seen": 49,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 2,
+      "legit_unknown": 0,
+      "ineligible": 6,
+      "closed": 0,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 1,
+      "legit_unparseable": 6,
+      "trusted_thin_pass": 1,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 54
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 284,
+          "after_dedupe": 279
+        }
+      },
+      "signal_rescued": 3,
+      "deduped": 0
+    }
+  },
+  {
+    "at": "2026-12-10T20:55:52.240766+00:00",
+    "kind": "run",
+    "mode": "scan",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 279,
+      "already_seen": 49,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 2,
+      "legit_unknown": 0,
+      "ineligible": 6,
+      "closed": 0,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 1,
+      "legit_unparseable": 6,
+      "trusted_thin_pass": 1,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 54
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 284,
+          "after_dedupe": 279
+        }
+      },
+      "signal_rescued": 3,
+      "deduped": 0,
+      "matches": 0
     }
   }
 ]

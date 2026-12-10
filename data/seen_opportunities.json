@@ -27394,5 +27394,224 @@
     "id": "8a9656bbf9e3a2c9",
     "first_seen": "2026-12-09T19:05:13.237666+00:00",
     "last_updated": "2026-12-09T19:05:13.237690+00:00"
+  },
+  "5fa8fa7f7ef26414": {
+    "url": "https://grantedai.com/grants/international-foundation-grant-the-international-foundation-28320f9f",
+    "title": "International Foundation Grant (2027)",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The listing shows no fee, payment request, or pressure tactics, and it directs applicants to apply directly with the funder, which are positive signs. However, there is no verifiable information about \"The International Foundation\" (no website, contact details, or known track record) beyond this aggregator entry, so the legitimacy cannot be confirmed.",
+    "id": "5fa8fa7f7ef26414",
+    "first_seen": "2026-12-10T20:38:52.662742+00:00",
+    "last_updated": "2026-12-10T20:38:52.662759+00:00"
+  },
+  "d0a01f82fa3f832a": {
+    "url": "https://grantsandproposals.com/grants/in/africa",
+    "title": "Grants for Africa: 15 open (November 2026) · Grants & Proposals",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Specific eligibility details for the Africa‑wide calls (e.g., whether individual Ethiopian professionals can apply).",
+      "Whether any of the listed grants accept individual applicants without organizational affiliation."
+    ],
+    "blocking_issues": [
+      "Hard blocker: Not a student (many scholarships/fellowships require current enrollment).",
+      "Hard blocker: Degree level – only a BSc, while several research grants require PhD or post‑doctoral status.",
+      "Hard blocker: Not affiliated with a nonprofit/CSO (most grant calls target organizations, not individuals).",
+      "Hard blocker: Country‑specific calls exclude Ethiopian nationals (e.g., Liberia only, Kenya only, Nigeria only)."
+    ],
+    "addressable_gaps": [
+      "Can obtain an English proficiency test (Duolingo, MOI) if required.",
+      "Could potentially register a nonprofit or partner with an Ethiopian NGO to meet organization‑based eligibility.",
+      "Could pursue further academic qualifications (e.g., Master's, PhD) to meet research‑level requirements."
+    ],
+    "reasoning": "The listed program is a collection of grant calls, most of which are restricted to NGOs/CSOs, specific countries (e.g., Liberia, Kenya, Nigeria), or require a post‑doctoral researcher or a PhD. The candidate is a working professional with only a BSc, not currently a student, not affiliated with a nonprofit, and many calls are not open to Ethiopian nationals. Therefore the candidate does not meet the core eligibility criteria for the majority of the opportunities.",
+    "id": "d0a01f82fa3f832a",
+    "first_seen": "2026-12-10T20:40:19.394947+00:00",
+    "last_updated": "2026-12-10T20:40:19.394985+00:00"
+  },
+  "8fb4d305aec3d74c": {
+    "url": "https://www.advance-africa.com/Grants-for-NGOs-in-Tunisia.html",
+    "title": "Grants for NGOs in Tunisia - Funding Opportunities for Tunisia",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Nationality or residency requirement (likely limited to Tunisian NGOs or citizens)",
+      "Requirement to be an NGO or represent an NGO",
+      "Potential language proficiency requirements (e.g., English test scores)",
+      "Specific project or sector focus that may be required by individual grants"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [],
+    "reasoning": "The program description lists a broad collection of grant opportunities, many of which likely have specific eligibility criteria (e.g., nationality, residency, NGO status, language proficiency). No explicit requirements are stated in the provided text, so we cannot confirm that the candidate meets them. A key potential blocker—whether the grant is limited to Tunisian NGOs or Tunisian nationals—is missing, and this could exclude an Ethiopian applicant.",
+    "id": "8fb4d305aec3d74c",
+    "first_seen": "2026-12-10T20:42:03.612286+00:00",
+    "last_updated": "2026-12-10T20:42:03.612302+00:00"
+  },
+  "47e8186db1f65588": {
+    "url": "https://www.inspireopportunities.com/2026/03/7-funding-opportunities-for-african.html",
+    "title": "7 Funding Opportunities for African Education Projects 2026-2028 (Africa – Grant Funding Available)",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The page lists grants from the Issroff Family Foundation but provides no verifiable website link, contact details, or background information about the foundation, making it impossible to confirm legitimacy. While it states there is no application fee—a positive sign— the lack of concrete evidence about the sponsor leads to uncertainty.",
+    "id": "47e8186db1f65588",
+    "first_seen": "2026-12-10T20:42:26.759298+00:00",
+    "last_updated": "2026-12-10T20:42:26.759312+00:00"
+  },
+  "b2a3fe7766b7261a": {
+    "url": "https://africadslive.com/30-verified-grant-opportunities-november-december-2026",
+    "title": "30 Verified Grant Opportunities for NGOs and Researchers: November–December 2026 Funding Guide -",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Specific citizenship or residency restrictions for individual‑focused grants.",
+      "Detailed eligibility for the National Geographic Human Thread grant (host institution, project scope, etc.).",
+      "Exact English language score requirements for each grant."
+    ],
+    "blocking_issues": [
+      "Most grants require NGO status or a PhD (hard blocker for a BSc‑holding professional)."
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test (Duolingo, MOI) if required by a specific grant.",
+      "Form a partnership with an eligible NGO or research institution where required."
+    ],
+    "reasoning": "The guide lists grant opportunities primarily aimed at NGOs, research institutions, or individuals with specific qualifications (e.g., PhD, NGO registration, government lead). The candidate is a working professional with a BSc, not an NGO or PhD holder, and the majority of listed grants explicitly require organizational status or advanced research degrees, which she does not have. While one entry (National Geographic The Human Thread) appears open to individuals, the detailed eligibility criteria (citizenship, host institution, etc.) are not provided, making it impossible to confirm her suitability.",
+    "id": "b2a3fe7766b7261a",
+    "first_seen": "2026-12-10T20:44:04.788679+00:00",
+    "last_updated": "2026-12-10T20:44:04.788697+00:00"
+  },
+  "51b91426c08e8379": {
+    "url": "https://opportunitiescorners.com/yef-turkiye-2027/",
+    "title": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The fellowship claims to be hosted by UNU Global Health, a legitimate UN institute, but the only contact provided is a generic Gmail address and the application link is missing or indirect, which are common red flags. The page is hosted on an aggregator site without linking to an official UNU or Global Youth Network domain, suggesting the offer may not be officially sanctioned.",
+    "id": "51b91426c08e8379",
+    "first_seen": "2026-12-10T20:45:29.870659+00:00",
+    "last_updated": "2026-12-10T20:45:29.870674+00:00"
+  },
+  "3366b1186b49473a": {
+    "url": "https://www.opportunitiesforafricans.com/the-techleaders-critical-emerging-technologies-exchange-programme-2027/",
+    "title": "The TechLeaders: Critical Emerging Technologies Exchange Programme 2027 for Emerging Technology Professionals (Fully Funded to the United States)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality not in the list of eligible countries (Ethiopia excluded)",
+      "Residency not in an eligible country"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program requires applicants to be citizens (and residents) of one of the 16 listed eligible countries. Ethiopia is not on the list, and the candidate is an Ethiopian national residing in Laos, which directly violates the citizenship/residency requirement. This is a hard blocker.",
+    "id": "3366b1186b49473a",
+    "first_seen": "2026-12-10T20:46:29.140686+00:00",
+    "last_updated": "2026-12-10T20:46:29.140706+00:00"
+  },
+  "921b07c2caeb7f89": {
+    "url": "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries/",
+    "title": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Degree level mismatch: candidate does not hold a doctorate or equivalent degree required for postdoctoral fellowship."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme requires candidates to hold a doctorate or equivalent degree in natural, applied or social sciences. The candidate only has a BSc in Psychology, which does not meet this requirement. All other criteria (English proficiency, nationality from a developing country, no residence visa in Brazil or a developed country) are satisfied or can be satisfied. The lack of a doctorate is a hard blocker.",
+    "id": "921b07c2caeb7f89",
+    "first_seen": "2026-12-10T20:47:32.800448+00:00",
+    "last_updated": "2026-12-10T20:47:32.800466+00:00"
+  },
+  "007badcd5225c03b": {
+    "url": "https://opportunitiescorners.com/nexus-youth-exchange-2027/",
+    "title": "Nexus Youth Exchange 2027 in Italy | Fully Funded",
+    "status": "scam",
+    "credibility_status": "HIGH_RISK",
+    "source_tier": "TIER_3",
+    "reasoning": "The page requires an application fee for a supposedly fully funded program and provides only a generic Gmail address (opportunitiescorners.com@gmail.com) as contact, with no verifiable official website for the Nexus Public Policy Institute. Legitimate fully funded scholarships never charge fees to apply, and the lack of institutional credentials is a strong red flag.",
+    "id": "007badcd5225c03b",
+    "first_seen": "2026-12-10T20:48:13.137277+00:00",
+    "last_updated": "2026-12-10T20:48:13.137294+00:00"
+  },
+  "66a15969903abea6": {
+    "url": "https://www.opportunitiesforafricans.com/the-heineken-supply-chain-management-trainee-programme-2026-2027/",
+    "title": "The Heineken Supply Chain Management Trainee Programme 2026/2027 for young Nigerian graduates.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "O’Level credits (not provided)",
+      "English proficiency certificate (not provided)"
+    ],
+    "blocking_issues": [
+      "Nationality mismatch (program limited to Nigerian nationals)",
+      "Degree field mismatch (required biological sciences, candidate has Psychology)",
+      "NYSC certificate required (cannot be obtained by non‑Nigerian)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly states it is for \"young Nigerian graduates\" and requires a NYSC Discharge/Exemption/Exclusion Certificate, which only Nigerian citizens can obtain. The candidate is Ethiopian, so the nationality requirement is not met. Additionally, the required bachelor's degree fields are in biological sciences (e.g., Microbiology, Biochemistry, Food Science) whereas the candidate holds a BSc in Psychology, which does not match the stipulated disciplines. These are hard blockers.",
+    "id": "66a15969903abea6",
+    "first_seen": "2026-12-10T20:49:13.080587+00:00",
+    "last_updated": "2026-12-10T20:49:13.080609+00:00"
+  },
+  "752b5609f0add8ad": {
+    "url": "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027/",
+    "title": "The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Doctoral degree required; candidate only has a bachelor's degree"
+    ],
+    "addressable_gaps": [
+      "English proficiency documentation (e.g., Duolingo or MOI certificate) could be obtained, but does not overcome the doctorate requirement"
+    ],
+    "reasoning": "The fellowship explicitly requires applicants to have obtained a doctoral degree (PhD) within the preceding five years or have completed all requirements for the award. The candidate only holds a BSc in Psychology and does not have a doctorate, which is a hard blocker. Other criteria (English proficiency, African nationality) are met or addressable, but the degree requirement alone makes the candidate ineligible.",
+    "id": "752b5609f0add8ad",
+    "first_seen": "2026-12-10T20:50:17.718873+00:00",
+    "last_updated": "2026-12-10T20:50:17.718892+00:00"
+  },
+  "3bf8eed794d67251": {
+    "url": "https://www.scholarshipregion.com/funded-fellowship-opportunities-for-africans",
+    "title": "12 Funded Fellowship Opportunities for Africans (2026/2027) | Scholarship Region",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "English proficiency requirement (not stated in the program text)",
+      "Specific definition of 'eligible African countries' (assumed Ethiopia is eligible but not explicitly listed)"
+    ],
+    "blocking_issues": [
+      "Not a journalist – does not meet the program's primary requirement of being a journalist with ≥3 years experience"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The fellowship explicitly requires applicants to be journalists (including freelancers or full‑time media employees) with at least three years of professional experience in journalism. The candidate’s profile lists experience as an AI developer, marketing specialist, psychologist, and community leader, with no mention of journalism work or related publications. Therefore the core eligibility criterion is not met.",
+    "id": "3bf8eed794d67251",
+    "first_seen": "2026-12-10T20:50:47.889855+00:00",
+    "last_updated": "2026-12-10T20:50:47.889873+00:00"
+  },
+  "88edc389b9039149": {
+    "url": "https://www.opportunitiesforafricans.com/the-un-ohchr-third-youth-human-rights-challenge-2026-for-young-leaders-worldwide/",
+    "title": "The UN OHCHR Third Youth Human Rights Challenge 2026 for Young Leaders Worldwide.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Age exceeds 18-26 limit (candidate is 27)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly requires applicants to be aged 18-26. The candidate is 27, exceeding the age cap, which directly excludes them despite meeting other criteria such as nationality and submission format.",
+    "id": "88edc389b9039149",
+    "first_seen": "2026-12-10T20:52:07.535297+00:00",
+    "last_updated": "2026-12-10T20:52:07.535313+00:00"
   }
 }
