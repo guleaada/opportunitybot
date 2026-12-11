@@ -27613,5 +27613,98 @@
     "id": "88edc389b9039149",
     "first_seen": "2026-12-10T20:52:07.535297+00:00",
     "last_updated": "2026-12-10T20:52:07.535313+00:00"
+  },
+  "8bd6a6d8e60bf8df": {
+    "url": "https://scholarships365.info/ireland-fellows-program-2026-fully-funded",
+    "title": "Ireland Fellows Program 2026-2027 [Fully Funded]",
+    "status": "analyzed",
+    "score": 5.5,
+    "category": null,
+    "official_url": "https://scholarships365.info/ireland-fellows-program-2026-fully-funded",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [
+      "Academic transcripts",
+      "Degree certificates",
+      "Two recommendation letters",
+      "Personal statement",
+      "Passport copy",
+      "CV or resume",
+      "Recent passport-sized photo",
+      "IELTS certification"
+    ],
+    "id": "8bd6a6d8e60bf8df",
+    "first_seen": "2026-12-11T21:46:30.494301+00:00",
+    "last_updated": "2026-12-11T21:46:30.494319+00:00"
+  },
+  "88584584f279f57f": {
+    "url": "https://opportunitiescorners.com/woods-hole-summer-student-fellowship-2027/",
+    "title": "Woods Hole Summer Student Fellowship 2027 USA (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "English language proficiency requirement (not stated on the page)",
+      "Minimum GPA or specific coursework requirements (not stated)",
+      "Age limit (not stated)"
+    ],
+    "blocking_issues": [
+      "Applicants must be currently enrolled undergraduate students; graduates are explicitly not eligible. The candidate graduated with a BSc in 2021 and is a working professional, not a student."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly requires applicants to be currently enrolled undergraduate students who will have completed their junior year by the start of the fellowship, and states 'Graduates are not eligible.' The candidate holds a BSc (graduated 2021) and is a working professional, not a currently enrolled student. This is an explicit exclusion based on student status/degree level. Nationality is not a barrier because the fellowship is open to international students from all countries.",
+    "id": "88584584f279f57f",
+    "first_seen": "2026-12-11T21:48:47.969114+00:00",
+    "last_updated": "2026-12-11T21:48:47.969135+00:00"
+  },
+  "afca35ab4b0c4738": {
+    "url": "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027/",
+    "title": "The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Valid South African ID number",
+      "South African citizenship",
+      "Matric/Grade 12 results with 70% average",
+      "Proof of combined household income of R600,000 or less",
+      "Enrollment or acceptance at an accredited South African public university or university of technology in a funded field"
+    ],
+    "blocking_issues": [
+      "South African citizenship with valid South African ID number required; candidate is Ethiopian",
+      "Aged 16 to 20 required; candidate is 27",
+      "Must not already hold a degree or diploma; candidate holds a BSc",
+      "Must be studying or about to study for a first undergraduate qualification; candidate is a working professional, not a student"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The Sasria Bursary Scheme explicitly states it is open to South Africans only and requires a valid South African ID number; the candidate is an Ethiopian national. It also explicitly limits applicants to ages 16–20 (candidate is 27), requires applicants to be studying or about to study for a first undergraduate qualification and not already hold a degree or diploma (candidate is a working professional who already holds a BSc), and requires full-time study at a South African public university or university of technology. Each of these is an explicit exclusion stated on the page.",
+    "id": "afca35ab4b0c4738",
+    "first_seen": "2026-12-11T21:51:16.021833+00:00",
+    "last_updated": "2026-12-11T21:51:16.021855+00:00"
+  },
+  "c6ae7c58109f2a0f": {
+    "url": "https://scholarshipstory.com/fully-funded-scholarships-for-international",
+    "title": "10 Best Fully Funded Scholarships for International Students 2026",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not currently enrolled as a student (program requires 'students')"
+    ],
+    "addressable_gaps": [
+      "English language certificate (can obtain MOI or Duolingo test)"
+    ],
+    "reasoning": "The program lists scholarships for 'International students' and 'Students', implying that applicants must currently be enrolled in a degree program. The candidate is a working professional, not a student, which is a hard eligibility criterion. All other criteria (nationality, degree level, age) are met or can be addressed.",
+    "id": "c6ae7c58109f2a0f",
+    "first_seen": "2026-12-11T21:55:56.083190+00:00",
+    "last_updated": "2026-12-11T21:55:56.083208+00:00"
   }
 }
