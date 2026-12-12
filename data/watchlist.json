@@ -1783,7 +1783,8 @@
     "last_known_deadline": "2026-01-16",
     "reason": "closed at discovery; likely annual",
     "id": "3b96c2c8cbd57383",
-    "added": "2026-12-09T18:57:21.974225+00:00"
+    "added": "2026-12-12T20:28:41.165937+00:00",
+    "last_checked": "2026-12-12T20:28:41.164934"
   },
   "b978f6f764dd2af0": {
     "url": "https://www.jobzilla.ng/jobs/commonwealth-distance-learning-master-s-scholarships-2026-2027-for-developing-commonwealth-countries-fully-funded-268907",
@@ -1791,7 +1792,8 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "b978f6f764dd2af0",
-    "added": "2026-12-09T19:04:04.259316+00:00"
+    "added": "2026-12-12T20:28:43.434424+00:00",
+    "last_checked": "2026-12-12T20:28:43.433347"
   },
   "a5737c27f806fa30": {
     "url": "https://mucuruzi.com/czech-government-scholarships-2026-27-fully-funded-masters-phd-for-developing-countries-deadline30-september-2025",
@@ -1799,7 +1801,8 @@
     "last_known_deadline": "2025-09-30",
     "reason": "closed at discovery; likely annual",
     "id": "a5737c27f806fa30",
-    "added": "2026-12-09T19:04:17.288254+00:00"
+    "added": "2026-12-12T20:28:44.655819+00:00",
+    "last_checked": "2026-12-12T20:28:44.654711"
   },
   "baed6bd7e494d724": {
     "url": "https://globalscholarshippoint.com/fully-funded-scholarships-2027",
@@ -1807,16 +1810,8 @@
     "last_known_deadline": null,
     "reason": "monitoring — not confirmed open at scan time",
     "id": "baed6bd7e494d724",
-    "added": "2026-12-09T19:05:13.261960+00:00"
-  },
-  "f9c7b4569fae7645": {
-    "url": "https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027/",
-    "title": "The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize)",
-    "retry_analysis": true,
-    "snippet": "Application Deadline: 13 January 2027. Applications are now open for the 2027 World Press Photo Contest. The annual World Press Photo Contest recognizes and celebrates the best photojournalism and documentary… The post The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize) appeared first on Opportunities For Africans .",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
-    "id": "f9c7b4569fae7645",
-    "added": "2026-12-10T20:52:32.235153+00:00"
+    "added": "2026-12-12T20:28:45.221786+00:00",
+    "last_checked": "2026-12-12T20:28:45.220587"
   },
   "bf2ab3e6d6512a7d": {
     "url": "https://www.opportunitiesforafricans.com/the-unesco-young-voices-anthology-initiative-2027-for-young-writers-and-creators-worldwide/",
@@ -1961,5 +1956,29 @@
     "reason": "legitimacy check returned an unparseable reply; retry on a later run",
     "id": "b56aeb23f61e270a",
     "added": "2026-12-11T21:57:37.935605+00:00"
+  },
+  "cc448e89dcb99a6f": {
+    "url": "https://msmeafricaonline.com/call-for-applications-pibbss-winter-fellowship-program-2026-2027-in-south-africa-3000-monthly-stipend-free-accommodation-flights-and-mentorship",
+    "title": "Call For Applications: PIBBSS Winter Fellowship Program 2026–2027 in - MSME Africa",
+    "last_known_deadline": "2026-08-31",
+    "reason": "closed at discovery; likely annual",
+    "id": "cc448e89dcb99a6f",
+    "added": "2026-12-12T20:42:42.787551+00:00"
+  },
+  "2a95aadcafc10145": {
+    "url": "https://grantedai.com/grants/open-call-for-d-prize-global-competition-d-prize-c6f52ef1",
+    "title": "Open Call for D-Prize Global Competition (2026) | Granted AI",
+    "last_known_deadline": null,
+    "reason": "closed at discovery; likely annual",
+    "id": "2a95aadcafc10145",
+    "added": "2026-12-12T20:43:24.466404+00:00"
+  },
+  "643ebe993d8eef72": {
+    "url": "https://mesamalaria.org/updates/swedish-research-council-call-for-applications-grant-for-recruiting-international-visiting-researchers-to-sweden-2026",
+    "title": "Swedish Research Council Call for Applications: grant for recruiting international visiting researchers to Sweden 2026 - MESA",
+    "last_known_deadline": "2026-11-10",
+    "reason": "closed at discovery; likely annual",
+    "id": "643ebe993d8eef72",
+    "added": "2026-12-12T20:43:43.674844+00:00"
   }
 }

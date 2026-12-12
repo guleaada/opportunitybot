@@ -27706,5 +27706,235 @@
     "id": "c6ae7c58109f2a0f",
     "first_seen": "2026-12-11T21:55:56.083190+00:00",
     "last_updated": "2026-12-11T21:55:56.083208+00:00"
+  },
+  "f9c7b4569fae7645": {
+    "url": "https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027/",
+    "title": "The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Proof of professional photographer status as defined by the contest."
+    ],
+    "blocking_issues": [
+      "No verifiable proof of professional photographer status (press card, proof of publication 2025/2026, union/association membership, or reference letter)."
+    ],
+    "addressable_gaps": [
+      "Candidate could obtain a recent letter of reference from a media outlet, submit a press card, or provide a proof of publication from 2025/2026 to satisfy the professional status requirement."
+    ],
+    "reasoning": "The contest requires entrants to be professional photographers working in photojournalism or documentary photography and to provide verifiable proof of that status (e.g., press card, recent publication, union or association membership, or a reference letter from a media organization). The candidate's profile shows no photography work, no press card, no recent publication, and no membership or reference that satisfies this requirement. No nationality, age, or degree restrictions are stated, so those are not blockers.",
+    "id": "f9c7b4569fae7645",
+    "first_seen": "2026-12-12T20:30:01.886349+00:00",
+    "last_updated": "2026-12-12T20:30:01.886385+00:00"
+  },
+  "55cf07f6a3463ebf": {
+    "url": "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027/",
+    "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Location mismatch: not based/operating in the required West African countries",
+      "Employee count not met or not verifiable (minimum 5 full‑time employees required)"
+    ],
+    "addressable_gaps": [
+      "Candidate could potentially relocate a business to an eligible West African country",
+      "Candidate could hire additional full‑time staff to meet the 5‑employee threshold",
+      "Provide evidence that the enterprise is green‑focused and creates jobs for young rural women/youth"
+    ],
+    "reasoning": "The fellowship explicitly requires applicants to be entrepreneurs *based and operating in West Africa* (Nigeria, Ghana, The Gambia, Sierra Leone, or Liberia). The candidate lives and works in Vientiane, Lao PDR, and runs no disclosed business in any of the eligible West African countries. Additionally, the program mandates a minimum of 5 full‑time employees, which the candidate has not demonstrated. These are hard blockers to eligibility.",
+    "id": "55cf07f6a3463ebf",
+    "first_seen": "2026-12-12T20:31:40.696401+00:00",
+    "last_updated": "2026-12-12T20:31:40.696421+00:00"
+  },
+  "b627e34d946491d9": {
+    "url": "https://opportunitiescorners.com/yenching-global-symposium-2027-in-china/",
+    "title": "Yenching Global Symposium 2027 in China (Fully Funded)",
+    "status": "notified",
+    "score": 5.6,
+    "category": null,
+    "official_url": "https://opportunitiescorners.com/yenching-global-symposium-2027-in-china/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-11",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [
+      "CV",
+      "Online YGS Application Form",
+      "Video Essay (1 minute)",
+      "Short Essay Questions"
+    ],
+    "id": "b627e34d946491d9",
+    "first_seen": "2026-12-12T20:33:57.749432+00:00",
+    "last_updated": "2026-12-12T20:44:09.238414+00:00",
+    "notification_tier": "GOOD",
+    "notified_at": "2026-12-12T20:44:09.214597+00:00"
+  },
+  "e17f578189788cd6": {
+    "url": "https://opportunitiescorners.com/young-economic-forum-2027-in-dubai/",
+    "title": "Young Economic Forum 2027 in Dubai (Fully Funded)",
+    "status": "scam",
+    "credibility_status": "HIGH_RISK",
+    "source_tier": "TIER_3",
+    "reasoning": "The program advertises a fully funded scholarship but explicitly requires applicants to pay an application fee, a classic red flag for scholarship scams. The organizer (CIPES) has no verifiable official website or institutional affiliation, and the contact email is a generic Gmail address, further indicating lack of legitimacy.",
+    "id": "e17f578189788cd6",
+    "first_seen": "2026-12-12T20:34:46.020322+00:00",
+    "last_updated": "2026-12-12T20:34:46.020340+00:00"
+  },
+  "dab665f0b6172707": {
+    "url": "https://www.opportunitiesforafricans.com/the-create-regional-journalist-resilience-training-program-2027/",
+    "title": "The CREATE Regional Journalist Resilience Training Program 2027 for Southern African Journalists (Fully Funded to Johannesburg, South Africa)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not a journalist (does not meet 'actively involved in journalism or media work' requirement)",
+      "Not based in any of the eligible Southern African countries (South Africa, Zimbabwe, Botswana, Namibia, Eswatini)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program requires applicants to be journalists working on or based in South Africa, Zimbabwe, Botswana, Namibia, or Eswatini. The candidate is an Ethiopian national residing in Laos and works as an AI developer/marketing specialist/psychologist, not as a journalist. Therefore the core eligibility criteria are not met.",
+    "id": "dab665f0b6172707",
+    "first_seen": "2026-12-12T20:35:58.912661+00:00",
+    "last_updated": "2026-12-12T20:35:58.912677+00:00"
+  },
+  "52ae4fa80aca97ea": {
+    "url": "https://www.opportunitiesforafricans.com/the-petroleum-authority-of-uganda-pau-internship-programme-2027/",
+    "title": "The Petroleum Authority of Uganda (PAU) Internship Programme 2027 for Ugandan University Students.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality: must be Ugandan (candidate is Ethiopian)",
+      "Student status: must be a currently enrolled university student (candidate is a working professional)",
+      "Degree field: must be in one of the listed eligible fields (candidate's field is Psychology, not listed)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly requires applicants to be Ugandan university students currently enrolled at a recognized institution and to study in a listed relevant field. The candidate is an Ethiopian national, not a Ugandan citizen, is not currently a student, and holds a BSc in Psychology, which is not among the eligible fields.",
+    "id": "52ae4fa80aca97ea",
+    "first_seen": "2026-12-12T20:36:54.111076+00:00",
+    "last_updated": "2026-12-12T20:36:54.111091+00:00"
+  },
+  "460dc68ecb68db51": {
+    "url": "https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/",
+    "title": "The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Countries (Fully Funded to Vienna, Austria)",
+    "status": "analyzed",
+    "score": 4.6,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-11",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [],
+    "id": "460dc68ecb68db51",
+    "first_seen": "2026-12-12T20:39:03.493368+00:00",
+    "last_updated": "2026-12-12T20:39:03.493383+00:00"
+  },
+  "6fb2d42243745670": {
+    "url": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
+    "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Demonstrated active work on land degradation, desertification, or drought (required by program)."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide documented evidence that current AI/tech projects (e.g., SebilAI, JobsAI) directly address land degradation, desertification, or drought mitigation."
+    ],
+    "reasoning": "The candidate meets the age (27) and nationality (Ethiopian, not excluded) requirements, and there is no student status or degree level requirement. However, the program explicitly requires applicants to be actively addressing land degradation, desertification, or drought. The candidate's profile does not provide verifiable evidence of such work, making this a decision‑relevant missing criterion.",
+    "id": "6fb2d42243745670",
+    "first_seen": "2026-12-12T20:40:23.657120+00:00",
+    "last_updated": "2026-12-12T20:40:23.657136+00:00"
+  },
+  "72c41ba8a744d025": {
+    "url": "https://www.opportunitiesforafricans.com/the-olam-agri-graduate-trainee-programme-2027-for-young-nigerian-graduates/",
+    "title": "The Olam Agri Graduate Trainee Programme 2027 for young Nigerian graduates.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality: program limited to Nigerian citizens; candidate is Ethiopian"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly states it is for \"young Nigerian graduates\". The candidate is an Ethiopian national, which does not meet the nationality requirement. All other criteria (age, graduate status, degree) are not disqualifying, but the nationality clause is a hard blocker.",
+    "id": "72c41ba8a744d025",
+    "first_seen": "2026-12-12T20:41:21.963246+00:00",
+    "last_updated": "2026-12-12T20:41:21.963261+00:00"
+  },
+  "628f409b232b796f": {
+    "url": "https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals/",
+    "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing does not mention any application or participation fee, which is a good sign, but it provides only a generic aggregator email ([@opportunitiesforafricans.com]) and no direct link to an official Elevate Africa website, making the program’s provenance difficult to verify.",
+    "id": "628f409b232b796f",
+    "first_seen": "2026-12-12T20:41:59.906140+00:00",
+    "last_updated": "2026-12-12T20:41:59.906158+00:00"
+  },
+  "cc448e89dcb99a6f": {
+    "url": "https://msmeafricaonline.com/call-for-applications-pibbss-winter-fellowship-program-2026-2027-in-south-africa-3000-monthly-stipend-free-accommodation-flights-and-mentorship",
+    "title": "Call For Applications: PIBBSS Winter Fellowship Program 2026–2027 in - MSME Africa",
+    "status": "closed",
+    "deadline": "2026-08-31",
+    "id": "cc448e89dcb99a6f",
+    "first_seen": "2026-12-12T20:42:42.752837+00:00",
+    "last_updated": "2026-12-12T20:42:42.752853+00:00"
+  },
+  "4b66d4627412170a": {
+    "url": "https://www.instagram.com/p/DWObZyzlG2z",
+    "title": "SUSTAINABILITY NEWS AFRICA on Instagram: \"Applications are now open for the 2026 to 2027 Research Development Fellowship Programme from the Af…\"",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The provided source is an Instagram post with no visible text or details about a scholarship or fellowship, making it impossible to evaluate legitimacy. Without information on program name, sponsor, application process, or fee requirements, no assessment can be made.",
+    "id": "4b66d4627412170a",
+    "first_seen": "2026-12-12T20:42:58.080685+00:00",
+    "last_updated": "2026-12-12T20:42:58.080702+00:00"
+  },
+  "2a95aadcafc10145": {
+    "url": "https://grantedai.com/grants/open-call-for-d-prize-global-competition-d-prize-c6f52ef1",
+    "title": "Open Call for D-Prize Global Competition (2026) | Granted AI",
+    "status": "closed",
+    "deadline": null,
+    "id": "2a95aadcafc10145",
+    "first_seen": "2026-12-12T20:43:24.430825+00:00",
+    "last_updated": "2026-12-12T20:43:24.430844+00:00"
+  },
+  "643ebe993d8eef72": {
+    "url": "https://mesamalaria.org/updates/swedish-research-council-call-for-applications-grant-for-recruiting-international-visiting-researchers-to-sweden-2026",
+    "title": "Swedish Research Council Call for Applications: grant for recruiting international visiting researchers to Sweden 2026 - MESA",
+    "status": "closed",
+    "deadline": "2026-11-10",
+    "id": "643ebe993d8eef72",
+    "first_seen": "2026-12-12T20:43:43.640803+00:00",
+    "last_updated": "2026-12-12T20:43:43.640817+00:00"
+  },
+  "b23d63b2b5e2d6eb": {
+    "url": "https://www.opportunitiesforafricans.com/tag/fulbright-visiting-student-researchers-program-2026-2027",
+    "title": "fulbright-visiting-student-researchers-program-2026-2027| Opportunities For Africans",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The page lists a Fulbright Visiting Student Researchers Program and mentions it is fully funded, with no application fee or payment request, which aligns with legitimate Fulbright practices. However, the site provides no direct link to the official Fulbright website, no specific contact email, and no verifiable program details, making it impossible to confirm authenticity.",
+    "id": "b23d63b2b5e2d6eb",
+    "first_seen": "2026-12-12T20:44:07.583510+00:00",
+    "last_updated": "2026-12-12T20:44:07.583526+00:00"
   }
 }
