@@ -27936,5 +27936,275 @@
     "id": "b23d63b2b5e2d6eb",
     "first_seen": "2026-12-12T20:44:07.583510+00:00",
     "last_updated": "2026-12-12T20:44:07.583526+00:00"
+  },
+  "bf2ab3e6d6512a7d": {
+    "url": "https://www.opportunitiesforafricans.com/the-unesco-young-voices-anthology-initiative-2027-for-young-writers-and-creators-worldwide/",
+    "title": "The UNESCO Young Voices Anthology initiative 2027 for young writers and creators worldwide.",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The page does not request any payment and uses no high‑pressure language, which are typical scam indicators. However, it provides no direct link to an official UNESCO website, and the contact emails are generic to the aggregator, making it impossible to verify that UNESCO actually runs this anthology.",
+    "id": "bf2ab3e6d6512a7d",
+    "first_seen": "2026-12-13T19:45:43.493203+00:00",
+    "last_updated": "2026-12-13T19:45:43.493221+00:00"
+  },
+  "f00d0daf3788cdd0": {
+    "url": "https://grantedai.com/grants/grants-the-international-foundation-the-international-foundation-351473bb",
+    "title": "Grants (The International Foundation) (2026)",
+    "status": "filtered_out",
+    "reason": "Application closed, only US 501(c)(3) nonprofits eligible, not an individual scholarship",
+    "id": "f00d0daf3788cdd0",
+    "first_seen": "2026-12-13T19:45:58.425454+00:00",
+    "last_updated": "2026-12-13T19:45:58.425473+00:00"
+  },
+  "4896397ac18eb394": {
+    "url": "https://www.advance-africa.com/IPRA-Foundation-Peace-Research-Grants-to-Individuals.html",
+    "title": "IPRA Foundation Peace Research Grants to Individuals 2020/2021 Grants",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The IPRA Foundation appears to be a real organization, but the listing is on a low‑quality aggregator site with no direct link to an official IPRA page, contains many unrelated spam keywords, and provides only vague details (e.g., an outdated deadline and no contact information). No fee is mentioned, but there is insufficient evidence to confirm legitimacy.",
+    "id": "4896397ac18eb394",
+    "first_seen": "2026-12-13T19:47:12.098791+00:00",
+    "last_updated": "2026-12-13T19:47:12.098809+00:00"
+  },
+  "a848d54e99798032": {
+    "url": "https://ripo.kmutt.ac.th/2026/09/20791",
+    "title": "Three international research grants for 2026 are now open – RIPO KMUTT",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "No PhD (required for NNF‑IAS and IMU‑Simons fellowships)",
+      "Lack of ophthalmology research background and PI status (required for Velux Stiftung grant)",
+      "Not a faculty member or researcher in a university (required for IMU‑Simons fellowship)",
+      "Discipline mismatch for NNF‑IAS (health/sustainability research experience not demonstrated)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The three grants each have explicit eligibility criteria that the candidate does not meet: (1) The Velux Stiftung ophthalmology grant requires a consortium led by an established ophthalmology researcher (R3/R4) and a PI from an LMIC institution; the candidate is a non‑academic professional with no ophthalmology research background. (2) The NNF‑IAS fellowship requires 2‑10 years of post‑PhD experience; the candidate holds only a BSc and has no PhD, so the post‑PhD experience cannot be satisfied. (3) The IMU‑Simons fellowship requires a PhD in Mathematics and a faculty position in a developing‑country university, which the candidate does not have. Consequently, the candidate is blocked by hard eligibility requirements for all three opportunities.",
+    "id": "a848d54e99798032",
+    "first_seen": "2026-12-13T19:48:18.544351+00:00",
+    "last_updated": "2026-12-13T19:48:18.544368+00:00"
+  },
+  "ef26145dd16bd130": {
+    "url": "https://www.advance-africa.com/Call-for-Field-Research-Grants.html",
+    "title": "Call for Field Research Grants 2026/2027 Grants Resources for Research",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality mismatch (must be Ghanaian)",
+      "Must be a currently registered Master or M.Phil student in Ghana",
+      "Degree level insufficient (requires graduate-level enrollment)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly requires applicants to be Ghanaian nationals and to be currently enrolled as Master or M.Phil students at a Ghanaian university. The candidate is Ethiopian, not a Ghanaian citizen, and is a working professional with only a BSc degree, not a graduate student. These are hard blockers.",
+    "id": "ef26145dd16bd130",
+    "first_seen": "2026-12-13T19:50:00.080571+00:00",
+    "last_updated": "2026-12-13T19:50:00.080592+00:00"
+  },
+  "98f62444aaf0981d": {
+    "url": "https://opportunitiesforyouth.org/2026/12/08/un-desa-fellowship-programme-2026-2027-in-italy-apply-for-42-fully-funded-international-fellowship-positions-with-the-united-nations",
+    "title": "UN/DESA Fellowship Programme 2026/2027 in Italy: Apply for 42 Fully Funded International Fellowship Positions with the United Nations - Opportunities for Youth",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Specific list of eligible developing countries to confirm if Ethiopia is included"
+    ],
+    "blocking_issues": [
+      "Advanced university degree required (Master’s or PhD); candidate only holds a BSc"
+    ],
+    "addressable_gaps": [
+      "English proficiency proof (Duolingo English Test, MOI certificate) can be obtained"
+    ],
+    "reasoning": "The UN/DESA Fellowship explicitly requires an advanced university degree (Master’s or PhD). The candidate only holds a BSc, which does not meet the educational requirement. English proficiency is required but the candidate lacks a certified test, though this could be obtained. Nationality eligibility depends on whether Ethiopia is listed among the eligible developing countries, which is not stated in the program text.",
+    "id": "98f62444aaf0981d",
+    "first_seen": "2026-12-13T19:51:51.967549+00:00",
+    "last_updated": "2026-12-13T19:51:51.967568+00:00"
+  },
+  "d593c99020e09b58": {
+    "url": "https://opportunitiescorners.com/european-diplomacy-summit-2027/",
+    "title": "European Diplomacy Summit 2027 in Belgium (Fully Funded)",
+    "status": "scam",
+    "credibility_status": "HIGH_RISK",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing requires applicants to \"Pay the application fee\" despite claiming the summit is fully funded, which is a classic red flag. The organizer (Council for Global Affairs & Development) is not a recognized institution and the only contact email is a generic Gmail address, further indicating a lack of legitimacy.",
+    "id": "d593c99020e09b58",
+    "first_seen": "2026-12-13T19:52:55.739342+00:00",
+    "last_updated": "2026-12-13T19:52:55.739360+00:00"
+  },
+  "e4e9029cb8eb3f8c": {
+    "url": "https://opportunitiescorners.com/desy-summer-student-program-2027/",
+    "title": "DESY Summer Student Program 2027 in Germany (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Work permit documentation (required for non‑EU/EEA applicants)",
+      "Certificate of Enrollment (if the candidate were to become a student)"
+    ],
+    "blocking_issues": [
+      "Not a currently enrolled student (must be final‑year undergraduate or first‑year Master’s student)",
+      "Field of study mismatch (Psychology is not physics, related natural science, or computing)"
+    ],
+    "addressable_gaps": [
+      "Could enroll in a first‑year Master’s program in a qualifying discipline (physics, computing, or related natural science) and obtain a Certificate of Enrollment",
+      "Could obtain the required work permit for non‑EU/EEA nationals"
+    ],
+    "reasoning": "The DESY Summer Student Program requires applicants to be a final‑year undergraduate or a first‑year Master’s student by summer 2027 and to have completed at least three years of undergraduate study in physics, a related natural science, or computing. The candidate is a working professional, not currently enrolled in any degree program, and holds a BSc in Psychology, which does not meet the required field of study. Therefore the candidate does not satisfy the mandatory student‑status and field‑of‑study criteria.",
+    "id": "e4e9029cb8eb3f8c",
+    "first_seen": "2026-12-13T19:54:06.734758+00:00",
+    "last_updated": "2026-12-13T19:54:06.734776+00:00"
+  },
+  "a50004a6e307f1f0": {
+    "url": "https://www.withinnigeria.com/2026/08/04/explainer-how-nigerians-can-apply-for-the-world-banks-2027-africa-fellowship-programme",
+    "title": "EXPLAINER: How Nigerians can apply for the World Bank’s 2027 Africa Fellowship Programme",
+    "status": "closed",
+    "deadline": "2026-08-25",
+    "id": "a50004a6e307f1f0",
+    "first_seen": "2026-12-13T19:54:33.613225+00:00",
+    "last_updated": "2026-12-13T19:54:33.613241+00:00"
+  },
+  "37214aeedd8698be": {
+    "url": "https://opportunitiesfeed.com/2026/06/22/eisenhower-fellowships-2027",
+    "title": "Eisenhower Fellowships 2027: Fully Funded International Leadership Program - Opportunities Feed",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain a recognized English proficiency test result (e.g., Duolingo English Test, IELTS, TOEFL) or a Medium of Instruction certificate to demonstrate high English proficiency."
+    ],
+    "reasoning": "The program targets mid‑career leaders and requires high English proficiency, employer approval, and typically an age range of 32‑45. The candidate is 27, which is below the typical range; while the fellowship states that \"exceptional candidates outside this range may be considered,\" it is unclear whether the candidate will be deemed exceptional, making age a potential exclusion. English proficiency is claimed but no formal test is provided, which is addressable. No nationality restriction is mentioned.",
+    "id": "37214aeedd8698be",
+    "first_seen": "2026-12-13T19:55:39.625104+00:00",
+    "last_updated": "2026-12-13T19:55:39.625122+00:00"
+  },
+  "2eb841b707795cf7": {
+    "url": "https://www.kru.org/article/harvard-lead-fellowship-2026-2027",
+    "title": "Harvard LEAD Fellowship 2026/2027 (Fully Funded) – Apply for a Prestigious Global Health Leadership Program - Kru.org",
+    "status": "closed",
+    "deadline": "2025-11-30",
+    "id": "2eb841b707795cf7",
+    "first_seen": "2026-12-13T19:56:11.400544+00:00",
+    "last_updated": "2026-12-13T19:56:11.400562+00:00"
+  },
+  "06fe2708d6b54031": {
+    "url": "https://www.opportunitiesforafricans.com/the-olam-food-ingredients-ofi-regional-management-trainee-program-2027-for-mba-graduates/",
+    "title": "The Olam Food Ingredients (ofi) Regional Management Trainee Program 2027 for MBA graduates",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "MBA degree required; candidate only has a bachelor's degree"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly requires applicants to have an MBA degree. The candidate holds only a BSc in Psychology and does not possess an MBA, which is a non‑negotiable eligibility criterion. Other requirements (experience, English proficiency) are not sufficient to offset the missing MBA.",
+    "id": "06fe2708d6b54031",
+    "first_seen": "2026-12-13T19:57:09.714311+00:00",
+    "last_updated": "2026-12-13T19:57:09.714330+00:00"
+  },
+  "cd747917c51b20fb": {
+    "url": "https://grantedai.com/grants/skin-care-for-developing-countries-american-academy-of-dermatology-2f6bb9b6",
+    "title": "Skin Care for Developing Countries (2026) | Granted AI",
+    "status": "filtered_out",
+    "reason": "The grant is closed and not accepting applications.",
+    "id": "cd747917c51b20fb",
+    "first_seen": "2026-12-13T19:57:37.551223+00:00",
+    "last_updated": "2026-12-13T19:57:37.551241+00:00"
+  },
+  "29de673e38eb51ad": {
+    "url": "https://nextali.online/opportunities/grants",
+    "title": "Grants for African Founders (2026) | Nextali - Business Growth & Tech Solutions Nigeria",
+    "status": "analyzed",
+    "score": 4.4,
+    "category": "grants",
+    "official_url": "https://nextali.online/opportunities/grants",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "29de673e38eb51ad",
+    "first_seen": "2026-12-13T20:00:39.243615+00:00",
+    "last_updated": "2026-12-13T20:00:39.243633+00:00"
+  },
+  "7fd58f20810a8ea3": {
+    "url": "https://www.icanstudent.com/nyff-development-and-individual-grant-application-2026",
+    "title": "NYFF DEVELOPMENT AND INDIVIDUAL GRANT APPLICATION 2026 || STRATEGIC FUNDING OPPORTUNITY",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality not eligible (Ethiopian)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The NYFF grant is explicitly aimed at youth-led initiatives and community projects *in Nigeria* and is intended for Nigerian youth. The candidate is an Ethiopian national residing in Laos, which does not meet the implied nationality/residency requirement.",
+    "id": "7fd58f20810a8ea3",
+    "first_seen": "2026-12-13T20:01:19.778962+00:00",
+    "last_updated": "2026-12-13T20:01:19.778981+00:00"
+  },
+  "60986ee862863a74": {
+    "url": "https://cluesbook.com/class/international-fellowships-for-global-students",
+    "title": "International Fellowships for International Students 2026",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Explicit nationality eligibility",
+      "Required academic level (e.g., PhD, master's enrollment)",
+      "Student or enrollment status requirement",
+      "Age limit (if any)",
+      "Specific English language proficiency requirement"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (e.g., Duolingo, MOI certificate) if required",
+      "Provide proof of degree level or additional qualifications if the fellowship requires a higher degree"
+    ],
+    "reasoning": "The program listing provides only fellowship titles without explicit eligibility criteria (e.g., nationality, required degree level, student status, age limits, English proficiency). Therefore we cannot verify whether the candidate meets the necessary conditions. Potential issues such as the need for a PhD (common for postdoctoral fellowships) or enrollment as a student are unknown, making the candidate's eligibility indeterminate.",
+    "id": "60986ee862863a74",
+    "first_seen": "2026-12-13T20:01:47.299913+00:00",
+    "last_updated": "2026-12-13T20:01:47.299930+00:00"
+  },
+  "5af84df3671514d5": {
+    "url": "https://www.linkedin.com/posts/ourworkforce_opportunity-elevate-africa-fellowship-2027-activity-7534159972608253952-_s9H",
+    "title": "OPPORTUNITY: Elevate Africa fellowship 2027 – APPLICATIONS OPEN 3 DECEMBER 2026 Are you an African professional with a track record of leadership, professional excellence and commitment to community… | Our Workforce",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The post advertises a free-application fellowship with no payment requests, which aligns with legitimate programs, but there is no verifiable information about the sponsoring organization or an official website beyond a short LinkedIn link, making it impossible to confirm authenticity.",
+    "id": "5af84df3671514d5",
+    "first_seen": "2026-12-13T20:02:53.455236+00:00",
+    "last_updated": "2026-12-13T20:02:53.455255+00:00"
+  },
+  "74b4416c7cb83dc1": {
+    "url": "https://campuslifestyle.org/2026/08/07/world-bank-group-africa-fellowship",
+    "title": "World Bank Group Africa Fellowship Program 2027: Eligibility, Benefits, Application Process and Deadline - Campus lifestyle",
+    "status": "closed",
+    "deadline": "2026-08-25",
+    "id": "74b4416c7cb83dc1",
+    "first_seen": "2026-12-13T20:03:28.076569+00:00",
+    "last_updated": "2026-12-13T20:03:28.076587+00:00"
+  },
+  "54632abd7c71da5b": {
+    "url": "https://greatyop.com/world-bank-group-africa-fellowship",
+    "title": "World Bank Group Africa Fellowship Program, 2026-2027",
+    "status": "closed",
+    "deadline": null,
+    "id": "54632abd7c71da5b",
+    "first_seen": "2026-12-13T20:03:57.826744+00:00",
+    "last_updated": "2026-12-13T20:03:57.826762+00:00"
   }
 }
