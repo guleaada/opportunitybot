@@ -27735,18 +27735,19 @@
     "model_eligibility_status": "PROBABLY_INELIGIBLE",
     "missing_requirements": [],
     "blocking_issues": [
-      "Location mismatch: not based/operating in the required West African countries",
-      "Employee count not met or not verifiable (minimum 5 full‑time employees required)"
+      "Based and operating outside required West African countries (Nigeria, Ghana, The Gambia, Sierra Leone, Liberia)",
+      "Does not have the required minimum of 5 full‑time employees",
+      "Enterprise not demonstrated as green‑focused (required for the fellowship)"
     ],
     "addressable_gaps": [
-      "Candidate could potentially relocate a business to an eligible West African country",
-      "Candidate could hire additional full‑time staff to meet the 5‑employee threshold",
-      "Provide evidence that the enterprise is green‑focused and creates jobs for young rural women/youth"
+      "Relocate the business to a qualifying West African country",
+      "Hire additional full‑time staff to reach the 5‑employee minimum",
+      "Develop or demonstrate a green‑focused product/service that aligns with the fellowship’s climate‑poverty objectives"
     ],
-    "reasoning": "The fellowship explicitly requires applicants to be entrepreneurs *based and operating in West Africa* (Nigeria, Ghana, The Gambia, Sierra Leone, or Liberia). The candidate lives and works in Vientiane, Lao PDR, and runs no disclosed business in any of the eligible West African countries. Additionally, the program mandates a minimum of 5 full‑time employees, which the candidate has not demonstrated. These are hard blockers to eligibility.",
+    "reasoning": "The fellowship requires the applicant to be based and operating in one of the specified West African countries (Nigeria, Ghana, The Gambia, Sierra Leone, Liberia). The candidate lives and works in Vientiane, Lao PDR, which does not meet this location criterion. Additionally, the program mandates a minimum of 5 full‑time employees and a green‑focused enterprise; the candidate’s profile shows a solo founder with AI/tech projects and no evidence of a green business model. These are hard blockers. Other requirements (age, student status, degree) are not disqualifying.",
     "id": "55cf07f6a3463ebf",
     "first_seen": "2026-12-12T20:31:40.696401+00:00",
-    "last_updated": "2026-12-12T20:31:40.696421+00:00"
+    "last_updated": "2026-12-14T22:03:47.787894+00:00"
   },
   "b627e34d946491d9": {
     "url": "https://opportunitiescorners.com/yenching-global-symposium-2027-in-china/",
@@ -27782,27 +27783,30 @@
     "status": "scam",
     "credibility_status": "HIGH_RISK",
     "source_tier": "TIER_3",
-    "reasoning": "The program advertises a fully funded scholarship but explicitly requires applicants to pay an application fee, a classic red flag for scholarship scams. The organizer (CIPES) has no verifiable official website or institutional affiliation, and the contact email is a generic Gmail address, further indicating lack of legitimacy.",
+    "reasoning": "The page requires an application fee for a \"fully funded\" scholarship, uses a generic Gmail address for contact, and provides no official website or verifiable organizer information; such fee requests are classic red flags for scholarship scams.",
     "id": "e17f578189788cd6",
     "first_seen": "2026-12-12T20:34:46.020322+00:00",
-    "last_updated": "2026-12-12T20:34:46.020340+00:00"
+    "last_updated": "2026-12-14T22:04:36.688761+00:00"
   },
   "dab665f0b6172707": {
     "url": "https://www.opportunitiesforafricans.com/the-create-regional-journalist-resilience-training-program-2027/",
     "title": "The CREATE Regional Journalist Resilience Training Program 2027 for Southern African Journalists (Fully Funded to Johannesburg, South Africa)",
     "status": "ineligible",
-    "eligibility_status": "CONFIRMED_INELIGIBLE",
-    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
     "missing_requirements": [],
     "blocking_issues": [
-      "Not a journalist (does not meet 'actively involved in journalism or media work' requirement)",
-      "Not based in any of the eligible Southern African countries (South Africa, Zimbabwe, Botswana, Namibia, Eswatini)"
+      "Not a journalist or media practitioner (hard blocker)",
+      "Not based in any of the eligible Southern African countries (hard blocker)"
     ],
-    "addressable_gaps": [],
-    "reasoning": "The program requires applicants to be journalists working on or based in South Africa, Zimbabwe, Botswana, Namibia, or Eswatini. The candidate is an Ethiopian national residing in Laos and works as an AI developer/marketing specialist/psychologist, not as a journalist. Therefore the core eligibility criteria are not met.",
+    "addressable_gaps": [
+      "Obtain demonstrable journalism experience (e.g., freelance articles, newsroom role)",
+      "Relocate or secure a journalism position in South Africa, Zimbabwe, Botswana, Namibia, or Eswatini"
+    ],
+    "reasoning": "The program explicitly requires applicants to be journalists (or related media practitioners) **working on or based in** South Africa, Zimbabwe, Botswana, Namibia or Eswatini. The candidate is an Ethiopian national living in Vientiane, Laos, working as an AI developer/marketing specialist/psychologist with no evidence of journalism activity. Therefore the core eligibility criteria are not met.",
     "id": "dab665f0b6172707",
     "first_seen": "2026-12-12T20:35:58.912661+00:00",
-    "last_updated": "2026-12-12T20:35:58.912677+00:00"
+    "last_updated": "2026-12-14T22:05:44.946632+00:00"
   },
   "52ae4fa80aca97ea": {
     "url": "https://www.opportunitiesforafricans.com/the-petroleum-authority-of-uganda-pau-internship-programme-2027/",
@@ -27810,22 +27814,28 @@
     "status": "ineligible",
     "eligibility_status": "CONFIRMED_INELIGIBLE",
     "model_eligibility_status": "CONFIRMED_INELIGIBLE",
-    "missing_requirements": [],
-    "blocking_issues": [
-      "Nationality: must be Ugandan (candidate is Ethiopian)",
-      "Student status: must be a currently enrolled university student (candidate is a working professional)",
-      "Degree field: must be in one of the listed eligible fields (candidate's field is Psychology, not listed)"
+    "missing_requirements": [
+      "Ugandan National Identification Card",
+      "Recommendation letter from the applicant’s educational institution"
     ],
-    "addressable_gaps": [],
-    "reasoning": "The programme explicitly requires applicants to be Ugandan university students currently enrolled at a recognized institution and to study in a listed relevant field. The candidate is an Ethiopian national, not a Ugandan citizen, is not currently a student, and holds a BSc in Psychology, which is not among the eligible fields.",
+    "blocking_issues": [
+      "Nationality not Ugandan (must be Ugandan student)",
+      "Not a current university student (must be enrolled)",
+      "Degree field (Psychology) not listed among eligible fields"
+    ],
+    "addressable_gaps": [
+      "Enroll in a Ugandan university as a student",
+      "Pursue a degree/program in an eligible field (e.g., IT/Computer Science)"
+    ],
+    "reasoning": "The programme explicitly requires applicants to be *Ugandan students* enrolled in a recognized university and to study in one of the listed fields (e.g., Engineering, IT/Computer Science, etc.). The candidate is an Ethiopian national, not a Ugandan citizen, is not currently enrolled as a student, and holds a BSc in Psychology, which is not among the eligible fields. These are hard, non‑addressable blockers.",
     "id": "52ae4fa80aca97ea",
     "first_seen": "2026-12-12T20:36:54.111076+00:00",
-    "last_updated": "2026-12-12T20:36:54.111091+00:00"
+    "last_updated": "2026-12-14T22:06:39.525113+00:00"
   },
   "460dc68ecb68db51": {
     "url": "https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/",
     "title": "The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Countries (Fully Funded to Vienna, Austria)",
-    "status": "analyzed",
+    "status": "suspicious",
     "score": 4.6,
     "category": null,
     "official_url": "https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/",
@@ -27835,13 +27845,14 @@
     "reward": "fully_funded",
     "estimated_value": null,
     "eligibility_status": "PROBABLY_ELIGIBLE",
-    "credibility_status": "LIKELY_LEGITIMATE",
+    "credibility_status": "SUSPICIOUS",
     "source_tier": "TIER_3",
     "source_quality": 7,
     "requirements": [],
     "id": "460dc68ecb68db51",
     "first_seen": "2026-12-12T20:39:03.493368+00:00",
-    "last_updated": "2026-12-12T20:39:03.493383+00:00"
+    "last_updated": "2026-12-14T22:07:32.590372+00:00",
+    "reasoning": "The Vienna BioCenter Summer School is known as a short (2‑3 week) program, not a three‑month fully funded placement with a stipend and visa coverage; the page provides no direct link to an official VBC website and uses only generic OFA email addresses, which is inconsistent with a legitimate institutional announcement."
   },
   "6fb2d42243745670": {
     "url": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
@@ -28206,5 +28217,183 @@
     "id": "54632abd7c71da5b",
     "first_seen": "2026-12-13T20:03:57.826744+00:00",
     "last_updated": "2026-12-13T20:03:57.826762+00:00"
+  },
+  "251a71ada871b705": {
+    "url": "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/",
+    "title": "Stipendium Hungaricum Scholarship 2027/28 (Fully Funded)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Confirmation that Ethiopia is an eligible Sending Partner country for Stipendium Hungaricum 2027/28.",
+      "Specific language proficiency thresholds required by the chosen Hungarian university/program.",
+      "Details on the nomination process and any additional documents required by the Sending Partner."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide an English language proficiency proof (e.g., Duolingo English Test or MOI certificate) that meets the host university's requirements.",
+      "Obtain a nomination from the Ethiopian Sending Partner authority."
+    ],
+    "reasoning": "The program requires applicants to be citizens of an eligible Sending Partner country. The page does not list which countries are eligible, so we cannot verify that Ethiopia qualifies. All other stated criteria (degree level, age, student status) appear compatible with the candidate. Language proficiency must be demonstrated, which the candidate can obtain, and a nomination from the Sending Partner authority is required but not confirmed.",
+    "id": "251a71ada871b705",
+    "first_seen": "2026-12-14T22:09:17.093422+00:00",
+    "last_updated": "2026-12-14T22:09:17.093444+00:00"
+  },
+  "36c5f5e21b5556d8": {
+    "url": "https://www.talk2samafrica.com/fully-funded-international-geneva-peace-fellowship-programme-2026-2027-apply-now",
+    "title": "Fully Funded International Geneva Peace Fellowship Programme 2026–2027 | Apply Now",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The page provides no identifiable sponsoring organization, official website URL, or contact details, making it impossible to verify the programme's authenticity. While no explicit fees or payment requests are mentioned, the generic description and lack of verifiable credentials are red flags.",
+    "id": "36c5f5e21b5556d8",
+    "first_seen": "2026-12-14T22:09:44.879395+00:00",
+    "last_updated": "2026-12-14T22:09:44.879416+00:00"
+  },
+  "32e1ae2396321aee": {
+    "url": "https://opportunitiescorners.com/global-change-summit-2027-in-germany/",
+    "title": "Global Change Summit 2027 in Germany | Fully Funded",
+    "status": "scam",
+    "credibility_status": "HIGH_RISK",
+    "source_tier": "TIER_3",
+    "reasoning": "The summit claims to be fully funded yet requires applicants to pay an application fee, and the only contact provided is a generic Gmail address (opportunitiescorners.com@gmail.com). The organizing body (Organization for Global Policy & Dialogue) cannot be independently verified and no official website link is given, which are classic indicators of a fraudulent invitation.",
+    "id": "32e1ae2396321aee",
+    "first_seen": "2026-12-14T22:10:27.867092+00:00",
+    "last_updated": "2026-12-14T22:10:27.867114+00:00"
+  },
+  "11b3f13685e30779": {
+    "url": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+    "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality: not a Commonwealth citizen (Ethiopian) – hard blocker"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly requires applicants to be Commonwealth citizens aged 15–29 on 31 Jan 2027. The candidate is an Ethiopian national, and Ethiopia is not a member of the Commonwealth, creating a hard nationality blocker. Age and other criteria are met or addressable, but nationality alone disqualifies the candidate.",
+    "id": "11b3f13685e30779",
+    "first_seen": "2026-12-14T22:11:33.831045+00:00",
+    "last_updated": "2026-12-14T22:11:33.831061+00:00"
+  },
+  "d71d2fc08e29a58b": {
+    "url": "https://www.globalsouthopportunities.com/2026/02/25/ohchr-4",
+    "title": "Apply for the Fully Funded OHCHR Humanitarian Funds Fellowship 2026–2027 - Global South Opportunities",
+    "status": "closed",
+    "deadline": "2026-04-15",
+    "id": "d71d2fc08e29a58b",
+    "first_seen": "2026-12-14T22:12:13.926285+00:00",
+    "last_updated": "2026-12-14T22:12:13.926296+00:00"
+  },
+  "1b46f4a080074b81": {
+    "url": "https://note.com/artintelligence/n/n23caea4f1c23?hl=en",
+    "title": "15 International Open Calls for Digital Art/Media Art: Challenging the World Through Prize Money, Production Grants, and Overseas Exhibitions｜Art Intelligence",
+    "status": "closed",
+    "deadline": "2026-11-20",
+    "id": "1b46f4a080074b81",
+    "first_seen": "2026-12-14T22:12:57.262197+00:00",
+    "last_updated": "2026-12-14T22:12:57.262206+00:00"
+  },
+  "83828d6d23677d4f": {
+    "url": "https://www.careershelpdesk.com/kwi-international-fellowships-2026-2027-in-germany-fully-funded-e3000-monthly",
+    "title": "KWI International Fellowships 2026–2027 in Germany (Fully Funded, €3,000 Monthly)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "PhD required (candidate only holds a BSc)",
+      "No post‑doctoral experience (requires PhD completion)",
+      "PhD completion date not applicable"
+    ],
+    "addressable_gaps": [
+      "Obtain a PhD in a humanities or social science discipline (long‑term)",
+      "Gain post‑doctoral research experience after PhD"
+    ],
+    "reasoning": "The KWI International Fellowship explicitly requires applicants to hold a completed PhD in the humanities or social sciences (earned in 2021 or later) and to have up to six years of post‑doctoral experience. The candidate only has a BSc in Psychology and no doctoral degree, so the core academic eligibility criterion is not met. All other stated criteria (nationality, language, age) are satisfied, but the missing PhD is a hard blocker.",
+    "id": "83828d6d23677d4f",
+    "first_seen": "2026-12-14T22:14:24.354983+00:00",
+    "last_updated": "2026-12-14T22:14:24.354999+00:00"
+  },
+  "6ba76ee7055540f3": {
+    "url": "https://knownigeria.ng/fully-funded-scholarships-for-international-students-undergraduate",
+    "title": "Fully Funded Scholarships For International Students Undergraduate 2026 -",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Specific GPA or academic performance criteria",
+      "Official academic transcripts",
+      "Personal statement / purpose essay",
+      "Letters of recommendation",
+      "Proof of financial need (if applicable)",
+      "Application deadlines and country‑specific eligibility details"
+    ],
+    "blocking_issues": [
+      "Degree level mismatch: program is for undergraduate study only; candidate already has a bachelor's degree.",
+      "Current status: candidate is not a student and is not applying for an undergraduate program."
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (e.g., Duolingo English Test or MOI certificate) to satisfy the English evidence requirement."
+    ],
+    "reasoning": "The program explicitly targets fully funded scholarships for international **undergraduate** students. The candidate already holds a BSc (graduated 2021) and is a working professional, not currently enrolled in an undergraduate program. This degree‑level and enrollment requirement is a hard blocker. Nationality is acceptable (open to all international students). English proficiency is required but the candidate currently lacks a recognized certificate, though this could be obtained.",
+    "id": "6ba76ee7055540f3",
+    "first_seen": "2026-12-14T22:15:54.973794+00:00",
+    "last_updated": "2026-12-14T22:15:54.973813+00:00"
+  },
+  "22b79ee9df851ab3": {
+    "url": "https://applyindex.com/financial-aid/fully-funded-scholarships",
+    "title": "Fully Funded Scholarships 2026 | For International Students",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_4",
+    "reasoning": "The page is an aggregator that asks users to purchase a membership package and provide emails of other applicants to access scholarship information, which is a fee for accessing listings—a common red flag for scholarship scams. While it references legitimate scholarships, the requirement to pay for access and the vague 'Buy Package' call‑to‑action suggest the service may be exploiting applicants rather than offering a genuine scholarship program.",
+    "id": "22b79ee9df851ab3",
+    "first_seen": "2026-12-14T22:17:00.186598+00:00",
+    "last_updated": "2026-12-14T22:17:00.186614+00:00"
+  },
+  "7ae4868d002e3360": {
+    "url": "https://www.scholarshipbob.com/fully-funded/1",
+    "title": "Fully Funded Scholarships for International Students 2026 - 2027 | ScholarshipBob",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Explicit statement of whether applicants must be currently enrolled or admitted to a degree program",
+      "Specific degree level requirement (master's, PhD, etc.) for each listed scholarship",
+      "Age limits for individual scholarships",
+      "Field‑of‑study restrictions (e.g., engineering, humanities)",
+      "Any nationality‑specific eligibility clauses"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (e.g., Duolingo English Test or MOI certificate) to satisfy language requirements that many scholarships impose."
+    ],
+    "reasoning": "The program page lists a broad collection of fully‑funded scholarships without stating concrete eligibility criteria. It does not explicitly require Ethiopian nationality, a specific age range, or a current student status, so no hard blocker is evident. However, because many scholarships typically require applicants to be enrolled or accepted into a master's/PhD program and to meet language proficiency thresholds, and these requirements are not disclosed on the page, we cannot confirm that the candidate meets all necessary conditions.",
+    "id": "7ae4868d002e3360",
+    "first_seen": "2026-12-14T22:18:59.786714+00:00",
+    "last_updated": "2026-12-14T22:18:59.786736+00:00"
+  },
+  "f4e1ab8413b8cdd6": {
+    "url": "https://blog.yourhealthfile.net/study-in-the-uk-2026-2027-scholarships",
+    "title": "Study in the UK – 2026/2027 Scholarships for International Students (Fully Funded) – Gateway Travels",
+    "status": "analyzed",
+    "score": 3.5,
+    "category": "scholarships",
+    "official_url": "https://blog.yourhealthfile.net/study-in-the-uk-2026-2027-scholarships",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "f4e1ab8413b8cdd6",
+    "first_seen": "2026-12-14T22:22:01.792730+00:00",
+    "last_updated": "2026-12-14T22:22:01.792754+00:00"
   }
 }
