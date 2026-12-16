@@ -28643,5 +28643,256 @@
     "id": "a15fa70a76ff58e9",
     "first_seen": "2026-12-16T01:14:46.964743+00:00",
     "last_updated": "2026-12-16T01:14:46.964761+00:00"
+  },
+  "b56aeb23f61e270a": {
+    "url": "https://scholarships.whiskailabs.net/fully-funded-scholarships-for-international-students",
+    "title": "Fully funded scholarships for international students 2026 - Fully Funded Scholarships",
+    "status": "analyzed",
+    "score": 3.6,
+    "category": null,
+    "official_url": "https://scholarships.whiskailabs.net/fully-funded-scholarships-for-international-students",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "unknown",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [
+      "recommendation letters",
+      "statement of purpose or motivation letter",
+      "curriculum vitae (CV)",
+      "certified academic transcripts",
+      "valid passport",
+      "health certificate (occasionally required)",
+      "admission offer (if required by the specific scholarship)"
+    ],
+    "id": "b56aeb23f61e270a",
+    "first_seen": "2026-12-16T15:53:22.592085+00:00",
+    "last_updated": "2026-12-16T15:53:22.592100+00:00"
+  },
+  "e6e9db760c829607": {
+    "url": "https://opportunitiescorners.com/world-press-institute-fellowship-2027/",
+    "title": "World Press Institute Fellowship 2027 in USA (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not a professional journalist (required role)",
+      "Does not have the required minimum of five years full‑time journalism experience"
+    ],
+    "addressable_gaps": [
+      "English fluency proof (can obtain Duolingo or MOI certificate)"
+    ],
+    "reasoning": "The World Press Institute Fellowship requires applicants to be professional journalists with at least five years of full‑time journalism experience. The candidate is an AI developer/marketing specialist/psychologist with no stated journalism background and only a few years of post‑graduate work, which does not satisfy the core professional requirement. While the candidate meets the nationality and English‑language criteria (can obtain proof), the lack of qualifying journalism experience is a hard blocker.",
+    "id": "e6e9db760c829607",
+    "first_seen": "2026-12-16T15:55:50.165455+00:00",
+    "last_updated": "2026-12-16T15:55:50.165469+00:00"
+  },
+  "402677c2e9e66916": {
+    "url": "https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists/",
+    "title": "The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Degree level mismatch: only a BSc, no Master's degree (required minimum).",
+      "Field relevance: no demonstrated experience/excellence in genomics, diagnostics, biotechnology, or vaccine development."
+    ],
+    "addressable_gaps": [
+      "English language proof: can obtain Duolingo English Test or MOI certificate."
+    ],
+    "reasoning": "The fellowship requires a minimum Master's degree (or one to be awarded by July 2027) and demonstrated excellence in genomics, diagnostics, biotechnology or vaccine development. The candidate only holds a BSc and has a professional background in AI, psychology, and digital marketing, with no evidence of work in the specified scientific fields. These are hard blockers. The candidate does meet the age limit, African nationality, and can likely provide English proficiency evidence, but the degree and field requirements are not satisfied.",
+    "id": "402677c2e9e66916",
+    "first_seen": "2026-12-16T15:56:50.847141+00:00",
+    "last_updated": "2026-12-16T15:56:50.847159+00:00"
+  },
+  "bca869a61d9731cf": {
+    "url": "https://opportunitiescorners.com/aalto-university-excellence-scholarship/",
+    "title": "Aalto University Excellence Scholarship 2027 (Study in Finland)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Verification that the candidate's Psychology bachelor's degree is considered relevant to the chosen master’s programme.",
+      "Official English language proficiency proof accepted by Aalto University.",
+      "GRE/GMAT scores (if applicable to the selected programme)."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an accepted English language proficiency test score (e.g., Duolingo English Test, IELTS, TOEFL, or MOI certificate).",
+      "If applying to a Business & Economics programme, submit GRE or GMAT scores if required."
+    ],
+    "reasoning": "The scholarship is open to applicants from all countries, so nationality is not a blocker. There is no age limit and the candidate meets the degree level (bachelor's). The candidate holds a BSc in Psychology, but the program requires a *relevant* bachelor’s degree for one of its three fields (Art & Design, Business & Economics, Technology & Engineering). It is unclear whether Psychology is considered relevant, making this a decision‑relevant but unverifiable criterion. English proficiency is required; the candidate currently lacks an accepted test score but can obtain a Duolingo or MOI certificate, which is addressable. GRE/GMAT may be required for Business programmes, also addressable.",
+    "id": "bca869a61d9731cf",
+    "first_seen": "2026-12-16T15:58:03.848635+00:00",
+    "last_updated": "2026-12-16T15:58:03.848655+00:00"
+  },
+  "54dd06a3432454bd": {
+    "url": "https://www.facebook.com/skolar.edu/videos/top-10-fully-funded-scholarships-for-international-students-202627-want-to-study/2332189290858671",
+    "title": "Skolar Info on Facebook: \"🌍 TOP 10 FULLY FUNDED SCHOLARSHIPS FOR INTERNATIONAL STUDENTS — 2026/27 🎓 Want to study abroad witho…\"",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The post only lists well‑known government scholarships and does not request any payment, which is a positive sign. However, it is published on a Facebook page and asks users to comment for a \"detailed list with official application links,\" a common lead‑generation tactic that could later funnel users to paid services, so there is insufficient evidence to label it definitively legitimate.",
+    "id": "54dd06a3432454bd",
+    "first_seen": "2026-12-16T15:58:34.468650+00:00",
+    "last_updated": "2026-12-16T15:58:34.468670+00:00"
+  },
+  "0282f8bb0e645b2c": {
+    "url": "https://opportunitiesforyoungkenyans.co.ke/2026/02/23/commonwealth-distance-learning-masters-scholarships-2026-2027-for-developing-commonwealth-countries-fully-funded",
+    "title": "Commonwealth Distance Learning Master’s Scholarships 2026/2027 for developing Commonwealth countries (Fully Funded) - Opportunities for Young Kenyans",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Proof of financial need (not provided)",
+      "Evidence of degree classification (2:1) – candidate's exact classification not stated"
+    ],
+    "blocking_issues": [
+      "Nationality not from an eligible Commonwealth country",
+      "Residency not in a developing Commonwealth country"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The scholarship requires the applicant to be a citizen of, or have refugee status from, an eligible Commonwealth country, and to be permanently resident in a developing Commonwealth country. The candidate is an Ethiopian national (Ethiopia is not a Commonwealth member) and resides in Laos, which is also not a Commonwealth country. These are hard, non‑addressable blockers.",
+    "id": "0282f8bb0e645b2c",
+    "first_seen": "2026-12-16T15:59:08.769022+00:00",
+    "last_updated": "2026-12-16T15:59:08.769043+00:00"
+  },
+  "b8f334968b689f80": {
+    "url": "https://www.scholarshipbob.com/masters/fully-funded",
+    "title": "Fully Funded Masters Scholarships for International Students 2026 - 2027 | ScholarshipBob",
+    "status": "analyzed",
+    "score": 4.9,
+    "category": "scholarships",
+    "official_url": "https://www.scholarshipbob.com/masters/fully-funded",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "b8f334968b689f80",
+    "first_seen": "2026-12-16T16:02:08.836515+00:00",
+    "last_updated": "2026-12-16T16:02:08.836535+00:00"
+  },
+  "bf725058ce4c019a": {
+    "url": "https://unilag.edu.ng/call-for-applications-africa-fellows-in-education-program-2026-2027",
+    "title": "Call for Applications: Africa Fellows in Education Program 2026/2027 - University Of Lagos",
+    "status": "closed",
+    "deadline": "2026-06-30",
+    "id": "bf725058ce4c019a",
+    "first_seen": "2026-12-16T16:02:41.502467+00:00",
+    "last_updated": "2026-12-16T16:02:41.502488+00:00"
+  },
+  "97987accc3019242": {
+    "url": "https://opportunityforafrica.org/education/the-bridge-founder-residency-2026-2027-250000-pre-seed-funding-for-non-us-startup-founders",
+    "title": "The Bridge Founder Residency 2026–2027: $250,000 Pre-Seed Funding For Non-US Startup Founders - Opportunity For Africa",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The program mentions reputable partner Entrepreneurs First, but there is no official source link, contact details, or clear application deadline, and the description is vague about equity terms and selection criteria. Absence of fees is positive, yet the lack of verifiable official information prevents a confident legitimacy judgment.",
+    "id": "97987accc3019242",
+    "first_seen": "2026-12-16T16:03:03.859549+00:00",
+    "last_updated": "2026-12-16T16:03:03.859562+00:00"
+  },
+  "05ecc244f80c6389": {
+    "url": "https://tabi02.github.io/idea-stage-funding-hub",
+    "title": "Idea-Stage Startup Funding: 129 Grants, Accelerators & Pre-Seed Programs Open to Founders With Only an Idea",
+    "status": "notified",
+    "score": 5.9,
+    "category": "startup_funding",
+    "official_url": "https://tabi02.github.io/idea-stage-funding-hub",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "05ecc244f80c6389",
+    "first_seen": "2026-12-16T16:06:31.846658+00:00",
+    "last_updated": "2026-12-16T16:14:06.078838+00:00",
+    "notification_tier": "WATCHLIST",
+    "notified_at": "2026-12-16T16:14:06.056488+00:00"
+  },
+  "5b5b7ea3e70908d2": {
+    "url": "https://zeroraised.com/blog/startup-grants-for-bootstrapped-founders",
+    "title": "Startup Grants for Bootstrapped Founders (No Equity, 2026)",
+    "status": "analyzed",
+    "score": 3.2,
+    "category": "startup_funding",
+    "official_url": "https://zeroraised.com/blog/startup-grants-for-bootstrapped-founders",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "5b5b7ea3e70908d2",
+    "first_seen": "2026-12-16T16:10:06.186182+00:00",
+    "last_updated": "2026-12-16T16:10:06.186198+00:00"
+  },
+  "8904b6e98539aa25": {
+    "url": "https://blog.mean.ceo/startup-grant-of-the-month-news-december-2026",
+    "title": "Startup Grant of the Month News | December, 2026 (STARTUP EDITION)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Eligibility criteria for Sky’s the Limit Entrepreneur Grants (membership details, residency).",
+      "Eligibility criteria for Freed Fellowship (any nationality or residency restrictions).",
+      "Eligibility criteria for Awesome Foundation chapters (local chapter rules).",
+      "Confirmation of the candidate’s gender and ownership percentage of a business."
+    ],
+    "blocking_issues": [
+      "Location requirement: must operate in the United States or Canada for Amber Grant and WomensNet Startup Grant (hard blocker).",
+      "Gender/ownership requirement not verified (must be a woman owning ≥50% of the business)."
+    ],
+    "addressable_gaps": [
+      "Can register as a member entrepreneur for Sky’s the Limit (if membership criteria are met).",
+      "Can apply to local Awesome Foundation chapters (if they accept non‑US founders).",
+      "Can provide proof of business ownership and gender if required."
+    ],
+    "reasoning": "The article lists several grant programs. The flagship Amber Grant and WomensNet Startup Grant explicitly require the applicant to own at least 50% of a women‑owned business *and* operate in the United States or Canada. The candidate is an Ethiopian national residing in Laos, so she does not meet the location requirement – a hard blocker for those grants. Other listed grants (e.g., Sky’s the Limit, Freed Fellowship, Awesome Foundation) have vague or unspecified eligibility; without explicit statements we cannot confirm she meets them. Therefore the candidate is probably ineligible for the primary grants described.",
+    "id": "8904b6e98539aa25",
+    "first_seen": "2026-12-16T16:12:00.603813+00:00",
+    "last_updated": "2026-12-16T16:12:00.603832+00:00"
+  },
+  "01b9e4287039efd7": {
+    "url": "https://thegrantindex.com/g/nc-idea-micro-grant",
+    "title": "NC IDEA MICRO Grant — $10K grant (2026) | TheGrantIndex",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Company must be incorporated (candidate has no incorporated entity)",
+      "Company must be headquartered in North Carolina, USA (candidate is based in Laos and has no US presence)",
+      "Geography requirement: United States/North Carolina (candidate does not meet)"
+    ],
+    "addressable_gaps": [
+      "Incorporate a startup in North Carolina and establish headquarters/operations there",
+      "Relocate or have at least one full‑time founder residing in North Carolina"
+    ],
+    "reasoning": "The NC IDEA MICRO Grant explicitly requires the applicant's company to be incorporated and headquartered in North Carolina, United States, with the majority of operations in the state. The candidate is an Ethiopian national residing in Laos, does not have a US‑based incorporated company, and has no North Carolina headquarters or operations. These are hard, non‑addressable eligibility criteria as stated.",
+    "id": "01b9e4287039efd7",
+    "first_seen": "2026-12-16T16:13:03.557250+00:00",
+    "last_updated": "2026-12-16T16:13:03.557268+00:00"
   }
 }
