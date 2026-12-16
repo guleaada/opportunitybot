@@ -27857,8 +27857,8 @@
   "6fb2d42243745670": {
     "url": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
     "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
-    "status": "unknown",
-    "eligibility_status": "UNCERTAIN",
+    "status": "analyzed",
+    "eligibility_status": "PROBABLY_ELIGIBLE",
     "model_eligibility_status": "UNCERTAIN",
     "missing_requirements": [
       "Demonstrated active work on land degradation, desertification, or drought (required by program)."
@@ -27870,12 +27870,29 @@
     "reasoning": "The candidate meets the age (27) and nationality (Ethiopian, not excluded) requirements, and there is no student status or degree level requirement. However, the program explicitly requires applicants to be actively addressing land degradation, desertification, or drought. The candidate's profile does not provide verifiable evidence of such work, making this a decision‑relevant missing criterion.",
     "id": "6fb2d42243745670",
     "first_seen": "2026-12-12T20:40:23.657120+00:00",
-    "last_updated": "2026-12-12T20:40:23.657136+00:00"
+    "last_updated": "2026-12-16T00:58:21.758566+00:00",
+    "score": 3.5,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-15",
+    "reward": "partial",
+    "estimated_value": null,
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [
+      "Completed application form",
+      "Photos (optional)",
+      "Short video (optional)",
+      "Supporting materials (optional)"
+    ]
   },
   "72c41ba8a744d025": {
     "url": "https://www.opportunitiesforafricans.com/the-olam-agri-graduate-trainee-programme-2027-for-young-nigerian-graduates/",
     "title": "The Olam Agri Graduate Trainee Programme 2027 for young Nigerian graduates.",
-    "status": "ineligible",
+    "status": "legitimacy_unknown",
     "eligibility_status": "CONFIRMED_INELIGIBLE",
     "model_eligibility_status": "CONFIRMED_INELIGIBLE",
     "missing_requirements": [],
@@ -27883,21 +27900,23 @@
       "Nationality: program limited to Nigerian citizens; candidate is Ethiopian"
     ],
     "addressable_gaps": [],
-    "reasoning": "The programme explicitly states it is for \"young Nigerian graduates\". The candidate is an Ethiopian national, which does not meet the nationality requirement. All other criteria (age, graduate status, degree) are not disqualifying, but the nationality clause is a hard blocker.",
+    "reasoning": "The page describes Olam's graduate trainee programme but provides no direct link to an official Olam website, no application deadline, and only uses the aggregator's contact emails, making verification difficult. No fees or payment requests are mentioned, so there are no clear scam indicators, but the lack of official sourcing prevents confirming legitimacy.",
     "id": "72c41ba8a744d025",
     "first_seen": "2026-12-12T20:41:21.963246+00:00",
-    "last_updated": "2026-12-12T20:41:21.963261+00:00"
+    "last_updated": "2026-12-16T00:59:03.698375+00:00",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3"
   },
   "628f409b232b796f": {
     "url": "https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals/",
     "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
-    "status": "suspicious",
-    "credibility_status": "SUSPICIOUS",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
     "source_tier": "TIER_3",
-    "reasoning": "The listing does not mention any application or participation fee, which is a good sign, but it provides only a generic aggregator email ([@opportunitiesforafricans.com]) and no direct link to an official Elevate Africa website, making the program’s provenance difficult to verify.",
+    "reasoning": "The page does not mention any application fee, but it provides only a generic contact email and no direct link to an official Elevate Africa website, which makes it difficult to verify the sponsor. While the description resembles a legitimate private fellowship, the lack of verifiable institutional backing or clear official source prevents a confident classification.",
     "id": "628f409b232b796f",
     "first_seen": "2026-12-12T20:41:59.906140+00:00",
-    "last_updated": "2026-12-12T20:41:59.906158+00:00"
+    "last_updated": "2026-12-16T00:59:44.341952+00:00"
   },
   "cc448e89dcb99a6f": {
     "url": "https://msmeafricaonline.com/call-for-applications-pibbss-winter-fellowship-program-2026-2027-in-south-africa-3000-monthly-stipend-free-accommodation-flights-and-mentorship",
@@ -27914,10 +27933,10 @@
     "status": "legitimacy_unknown",
     "credibility_status": "NEEDS_VERIFICATION",
     "source_tier": "TIER_4",
-    "reasoning": "The provided source is an Instagram post with no visible text or details about a scholarship or fellowship, making it impossible to evaluate legitimacy. Without information on program name, sponsor, application process, or fee requirements, no assessment can be made.",
+    "reasoning": "The provided source is an Instagram post with no visible text or details about a scholarship or fellowship, making it impossible to verify any program details, fees, or official contacts. Without substantive information, no assessment of legitimacy can be made.",
     "id": "4b66d4627412170a",
     "first_seen": "2026-12-12T20:42:58.080685+00:00",
-    "last_updated": "2026-12-12T20:42:58.080702+00:00"
+    "last_updated": "2026-12-16T01:00:01.408547+00:00"
   },
   "2a95aadcafc10145": {
     "url": "https://grantedai.com/grants/open-call-for-d-prize-global-competition-d-prize-c6f52ef1",
@@ -28395,5 +28414,234 @@
     "id": "f4e1ab8413b8cdd6",
     "first_seen": "2026-12-14T22:22:01.792730+00:00",
     "last_updated": "2026-12-14T22:22:01.792754+00:00"
+  },
+  "01d02c1bd804accc": {
+    "url": "https://pforphd.com/fully-funded-scholarships-2026-2027-for-international-students",
+    "title": "Fully Funded Scholarships 2026–2027 for International Students",
+    "status": "analyzed",
+    "score": 6.4,
+    "category": null,
+    "official_url": "https://pforphd.com/fully-funded-scholarships-2026-2027-for-international-students",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [
+      "Academic transcripts",
+      "Statement of Purpose (SOP)",
+      "Recommendation Letters (LOR)",
+      "Valid passport",
+      "Updated CV/Resume",
+      "English proficiency proof"
+    ],
+    "id": "01d02c1bd804accc",
+    "first_seen": "2026-12-16T01:01:53.982222+00:00",
+    "last_updated": "2026-12-16T01:01:53.982237+00:00"
+  },
+  "86c3d7d4f93eb5b0": {
+    "url": "https://opportunitiescorners.com/m3-fellowship-2027/",
+    "title": "M3 Fellowship 2027 in London, UK (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The page offers a fully funded fellowship but provides only a generic Gmail address for contact and no direct link to an official AISB website or application portal, which are typical red flags for scams. Additionally, the host organization (AISB) is not known to run such a fellowship, and the description lacks verifiable details (e.g., program brochure, official announcement).",
+    "id": "86c3d7d4f93eb5b0",
+    "first_seen": "2026-12-16T01:03:19.391313+00:00",
+    "last_updated": "2026-12-16T01:03:19.391331+00:00"
+  },
+  "bbf3b16e5976693d": {
+    "url": "https://www.opportunitiesforafricans.com/the-university-of-global-health-equity-ughe-mastercard-foundation-scholars-program-2028/",
+    "title": "The University of Global Health Equity (UGHE) Mastercard Foundation Scholars Program 2028 for African healthcare professionals (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Proof of English proficiency (e.g., IELTS/TOEFL/Duolingo score)",
+      "Equivalence Certificate for foreign degree"
+    ],
+    "blocking_issues": [
+      "Residency requirement not met (candidate resides outside Africa)"
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (e.g., Duolingo English Test or MOI certificate)",
+      "Apply for and obtain the Rwanda Higher Education Council Equivalence Certificate for the Ethiopian BSc"
+    ],
+    "reasoning": "The program requires applicants to be both residents and citizens of an African country. Gulilat is an Ethiopian citizen but currently resides in Laos, which does not satisfy the residency clause and constitutes a hard blocker. She meets the age (27 < 35) and degree (BSc) requirements, but lacks a documented proof of English proficiency and will need an Equivalence Certificate for her Ethiopian degree—both addressable gaps.",
+    "id": "bbf3b16e5976693d",
+    "first_seen": "2026-12-16T01:04:26.569321+00:00",
+    "last_updated": "2026-12-16T01:04:26.569339+00:00"
+  },
+  "28e7ba35f1684014": {
+    "url": "https://www.careershelpdesk.com/clide-international-master-erasmus-mundus-scholarship",
+    "title": "CLIDE International Master 2026–2027 (Fully Funded) | Erasmus Mundus Leadership Scholarship in Europe",
+    "status": "closed",
+    "deadline": "2026-04-15",
+    "id": "28e7ba35f1684014",
+    "first_seen": "2026-12-16T01:05:05.362167+00:00",
+    "last_updated": "2026-12-16T01:05:05.362183+00:00"
+  },
+  "4fb04750592c1d33": {
+    "url": "https://www.opportunitiesforafricans.com/the-digital-opportunity-trust-dot-rwanda-youth-leadership-program-2027-2028/",
+    "title": "The Digital Opportunity Trust (DOT) Rwanda Youth Leadership Program 2027/2028 for young Rwandans",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not a Rwandan citizen/resident (program targets young Rwandans)",
+      "Currently employed (fails NEET requirement)",
+      "No Kinyarwanda proficiency"
+    ],
+    "addressable_gaps": [
+      "English proficiency can be demonstrated with a Duolingo or MOI certificate"
+    ],
+    "reasoning": "The program requires applicants to be young Rwandans (resident of specified Rwandan districts) and to be currently Not in Education, Employment, or Training (NEET). The candidate is an Ethiopian national living in Laos and is employed as a professional, which violates both the residency/nationality and NEET requirements. Additionally, proficiency in Kinyarwanda is required, which the candidate does not possess.",
+    "id": "4fb04750592c1d33",
+    "first_seen": "2026-12-16T01:06:37.008619+00:00",
+    "last_updated": "2026-12-16T01:06:37.008637+00:00"
+  },
+  "3aa21560bca24252": {
+    "url": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+    "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+    "status": "notified",
+    "score": 5.7,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-03-17",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [],
+    "id": "3aa21560bca24252",
+    "first_seen": "2026-12-16T01:08:19.408268+00:00",
+    "last_updated": "2026-12-16T01:15:03.685942+00:00",
+    "notification_tier": "GOOD",
+    "notified_at": "2026-12-16T01:15:03.661649+00:00"
+  },
+  "24f07ca81f63e170": {
+    "url": "https://grantedai.com/grants/2026-2027-joint-who-afro-tdr-impact-grants-for-implementation-research-f-who-regional-office-for-africa-afro-and--a9b8549c",
+    "title": "2026-2027 Joint WHO AFRO/TDR Impact Grants for Implementation Research for Regional Priorities (2026) | Granted AI",
+    "status": "closed",
+    "deadline": null,
+    "id": "24f07ca81f63e170",
+    "first_seen": "2026-12-16T01:09:08.813208+00:00",
+    "last_updated": "2026-12-16T01:09:08.813225+00:00"
+  },
+  "9a9b110c188a136c": {
+    "url": "https://grantmeridian.com/opportunities/compiled-carnegie-mellon-university-africa-business-incubation-program-2026-2027-50-000-seed-fund",
+    "title": "Carnegie Mellon University Africa Business Incubation Program 2026-2027 ($50,000 seed funding) | Grant Meridian",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The listing provides only a brief description and no direct link to an official Carnegie Mellon University page, nor any contact details or application instructions, making it impossible to verify the program's existence. While no fees or payment requests are mentioned, the lack of concrete evidence and official sourcing raises uncertainty about legitimacy.",
+    "id": "9a9b110c188a136c",
+    "first_seen": "2026-12-16T01:09:27.546644+00:00",
+    "last_updated": "2026-12-16T01:09:27.546662+00:00"
+  },
+  "de0098ce5e1ecca8": {
+    "url": "https://grantshaven.com/funding-opportunities-closing-this-october",
+    "title": "Funding Opportunities Closing This October 2026: Grants & Resources for East African NGOs and Businesses - Grants Haven",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Legal status of the candidate's venture (registered company, NGO, or informal project).",
+      "Geographic scope of the venture’s operations (whether it is based or active in Sub‑Saharan Africa).",
+      "Specific sector alignment for agribusiness‑focused grants."
+    ],
+    "blocking_issues": [
+      "Most listed grants require a registered NGO, nonprofit, or business entity (UHAI EASHRI OBSAA Fund, Commonwealth Foundation Grants, Aidsfonds ActHIVate Fund, Global EbA Fund, Van Doorn Foundation). The candidate is an individual professional without such an entity."
+    ],
+    "addressable_gaps": [
+      "Register a legal business or NGO in an eligible East African country (e.g., Ethiopia, Kenya).",
+      "Demonstrate that the existing AI/tech venture operates in Sub‑Saharan Africa (for Halcyon Africa Accelerator).",
+      "If applying to the Agribusiness Growth Challenge, meet the agripreneur criteria and complete the required e‑Academy courses."
+    ],
+    "reasoning": "The page lists multiple funding opportunities, each with its own eligibility criteria. The candidate is an Ethiopian national (eligible for some Ethiopia‑specific calls) but is a working professional, not an NGO or registered business. Many opportunities (UHAI EASHRI OBSAA Fund, Commonwealth Foundation Grants, Aidsfonds ActHIVate Fund, Global EbA Fund, Van Doorn Foundation) require a registered organisation or are limited to other countries, which the candidate does not meet (hard blockers). The Halcyon Africa Accelerator and Agribusiness Growth Challenge could potentially accept an individual founder, but they require the venture to be operating in Sub‑Saharan Africa and to have a legal entity or agribusiness focus – information not provided for the candidate, making the eligibility for those specific calls unverifiable. Because a decision‑relevant criterion (business location/legal status) is missing, the overall eligibility cannot be confirmed nor ruled out.",
+    "id": "de0098ce5e1ecca8",
+    "first_seen": "2026-12-16T01:11:09.261994+00:00",
+    "last_updated": "2026-12-16T01:11:09.262011+00:00"
+  },
+  "81ccd7c9339146ac": {
+    "url": "https://grantedai.com/grants/science-for-africa-foundation-event-scholarships-2027-apply-for-funding--science-for-africa-foundation-bf230352",
+    "title": "Science for Africa Foundation Event Scholarships 2027: Apply for Funding to Attend the Global Mental Health in Africa Conference (GMHAC2027) (2026)",
+    "status": "closed",
+    "deadline": null,
+    "id": "81ccd7c9339146ac",
+    "first_seen": "2026-12-16T01:11:49.403738+00:00",
+    "last_updated": "2026-12-16T01:11:49.403754+00:00"
+  },
+  "b357c8338d93f48b": {
+    "url": "https://www.mastere.tn/en/world-bank-group-africa-fellowship-program",
+    "title": "World Bank Group Africa Fellowship Program 2027",
+    "status": "closed",
+    "deadline": "2026-08-25",
+    "id": "b357c8338d93f48b",
+    "first_seen": "2026-12-16T01:12:03.794093+00:00",
+    "last_updated": "2026-12-16T01:12:03.794111+00:00"
+  },
+  "c8fed26c62ae3fcd": {
+    "url": "https://www.scholardigger.com/post/princeton-in-africa-nexus-fellowship-program-2026-2027",
+    "title": "Princeton in Africa Nexus Fellowship Program 2026–2027",
+    "status": "notified",
+    "score": 6.3,
+    "category": "fellowships",
+    "official_url": "https://www.scholardigger.com/post/princeton-in-africa-nexus-fellowship-program-2026-2027",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "c8fed26c62ae3fcd",
+    "first_seen": "2026-12-16T01:13:16.878133+00:00",
+    "last_updated": "2026-12-16T01:15:03.627702+00:00",
+    "notification_tier": "WATCHLIST",
+    "notified_at": "2026-12-16T01:15:03.604536+00:00"
+  },
+  "eb3a5b3b8cbb9d7e": {
+    "url": "https://opportunityforafrica.org/education/education-collaborative-research-fellows-program-2026-27-apply-for-a-nine-month-african-higher-education-research-fellowship",
+    "title": "Education Collaborative Research Fellows Program 2026/27: Apply For A Nine-Month African Higher Education Research Fellowship - Opportunity For Africa",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The listing does not request any application or participation fees, which is a positive sign, but there is no verifiable official source, contact details, or clear information about the sponsoring organization beyond a generic \"Education Collaborative\" name, making it impossible to confirm legitimacy.",
+    "id": "eb3a5b3b8cbb9d7e",
+    "first_seen": "2026-12-16T01:13:35.170995+00:00",
+    "last_updated": "2026-12-16T01:13:35.171012+00:00"
+  },
+  "cfecf39ef5da79a5": {
+    "url": "https://scholarshipexpo.com/international-leadership-program-italy-2026-2027",
+    "title": "Fully Funded International Leadership Program in Italy 2026–2027",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_4",
+    "reasoning": "The page lists a vague \"International Leadership Program\" as the host with no verifiable university, government, or reputable organization, provides no official website URL or contact email, and relies on generic marketing language typical of scam listings. While no fee is mentioned, the lack of concrete sponsor information and the aggregator-only presentation raise concerns.",
+    "id": "cfecf39ef5da79a5",
+    "first_seen": "2026-12-16T01:14:33.945338+00:00",
+    "last_updated": "2026-12-16T01:14:33.945353+00:00"
+  },
+  "a15fa70a76ff58e9": {
+    "url": "https://www.scholarshipair.com/scholarships/korea-international-cooperation-agency-koica-youth-leaders-program-2026-2027",
+    "title": "Korea International Cooperation Agency (KOICA) Youth Leaders Program 2026/2027 | ScholarshipAir",
+    "status": "closed",
+    "deadline": "2026-06-17",
+    "id": "a15fa70a76ff58e9",
+    "first_seen": "2026-12-16T01:14:46.964743+00:00",
+    "last_updated": "2026-12-16T01:14:46.964761+00:00"
   }
 }
