@@ -28894,5 +28894,251 @@
     "id": "01b9e4287039efd7",
     "first_seen": "2026-12-16T16:13:03.557250+00:00",
     "last_updated": "2026-12-16T16:13:03.557268+00:00"
+  },
+  "69eebc3d46b44549": {
+    "url": "https://opportunitiescorners.com/techleaders-exchange-program-2027/",
+    "title": "TechLeaders Exchange Program 2027 in the USA (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Three written essays (motivation, professional development, follow‑on project)",
+      "One video essay on leadership",
+      "Professional reference letter",
+      "Signed Participant Terms and Conditions Agreement",
+      "Signed American Councils Informed Consent Agreement"
+    ],
+    "blocking_issues": [
+      "Citizenship not in the list of 16 eligible countries (Ethiopia excluded)"
+    ],
+    "addressable_gaps": [
+      "English proficiency proof – can obtain Duolingo or MOI certificate",
+      "Explicit confirmation that current employment falls under one of the five eligible technology sectors (e.g., Super Intelligence AI work)"
+    ],
+    "reasoning": "The program restricts applicants to citizens and residents of 16 specific countries. Ethiopia is not on the list, so the candidate's nationality/residency is a hard blocker. All other criteria (age, professional experience, availability, English proficiency) are potentially met or can be addressed, but the citizenship issue alone makes the candidate unlikely to be eligible.",
+    "id": "69eebc3d46b44549",
+    "first_seen": "2026-12-17T11:31:44.041371+00:00",
+    "last_updated": "2026-12-17T11:31:44.041390+00:00"
+  },
+  "39638ec7d1785ac9": {
+    "url": "https://www.developmentaid.org/grants/view/1632998/open-call-for-international-grant-program-2026",
+    "title": "Closed grant — Open Call for International Grant Program 2026 — for Afghanistan, Bangladesh, Bhutan, Brunei, Cambodia, China, India, Indonesia, Iran, Japan, Laos, Malaysia, Maldives, Mongolia, Myanmar, Nepal, North Korea, Pakistan, Philippines, Singapore, South Korea, Sri Lanka, Taiwan, Thailand, Vietnam by NPO in Research & Innovation sector —  DevelopmentAid",
+    "status": "closed",
+    "deadline": null,
+    "id": "39638ec7d1785ac9",
+    "first_seen": "2026-12-17T11:32:11.437243+00:00",
+    "last_updated": "2026-12-17T11:32:11.437260+00:00"
+  },
+  "317eb03b056469c1": {
+    "url": "https://msmeafricaonline.com/call-for-applications-leap-africa-nyff-development-grant-2026-up-to-10000-funding-for-nigerians",
+    "title": "Call For Applications: LEAP Africa NYFF Development Grant 2026 (Up to - MSME Africa",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Confirmation that the project will be implemented in Nigeria"
+    ],
+    "blocking_issues": [
+      "Nationality not Nigerian (must be Nigerian)",
+      "Project location not in Nigeria (unspecified and likely not applicable)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The grant explicitly states it is open only to 'Young Nigerians (individual changemakers)' and to youth-led organizations operating in Nigeria. The candidate is an Ethiopian national residing in Laos, not a Nigerian citizen nor a resident, and there is no indication the project will be implemented in Nigeria. This violates a hard eligibility criterion.",
+    "id": "317eb03b056469c1",
+    "first_seen": "2026-12-17T11:32:57.234431+00:00",
+    "last_updated": "2026-12-17T11:32:57.234449+00:00"
+  },
+  "7d36b9f10632b782": {
+    "url": "https://www.afrikanyouth.com/jsps-international-fellowships-2026-2027",
+    "title": "The Fully Funded JSPS International Fellowships 2026-2027",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Confirmed Japanese host researcher agreement",
+      "Research proposal and detailed CV",
+      "Recommendation letters"
+    ],
+    "blocking_issues": [
+      "Degree level mismatch: candidate holds only a bachelor's degree, while the fellowship requires a PhD or pending PhD."
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test (Duolingo, MOI) if later required."
+    ],
+    "reasoning": "The JSPS Postdoctoral Fellowship explicitly requires applicants to hold a PhD (or be expected to obtain one before the fellowship starts). The candidate only has a BSc in Psychology, which does not meet the degree‑level requirement. This is a hard blocker. Other criteria such as nationality (Ethiopia has diplomatic relations with Japan) and age are not disqualifying. English proficiency is not stated as a requirement, and the candidate could obtain a test if needed, but the missing PhD makes the candidate ineligible.",
+    "id": "7d36b9f10632b782",
+    "first_seen": "2026-12-17T11:34:35.063365+00:00",
+    "last_updated": "2026-12-17T11:34:35.063383+00:00"
+  },
+  "432f7593362f8a2d": {
+    "url": "https://scholarships365.info/hubert-humphrey-fellowship-program",
+    "title": "Hubert Humphrey Fellowship Program 2026-2027 in USA | Fully Funded",
+    "status": "notified",
+    "score": 5.7,
+    "category": "fellowships",
+    "official_url": "https://scholarships365.info/hubert-humphrey-fellowship-program",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [
+      "Degree certificate",
+      "Academic transcripts",
+      "Reference letters"
+    ],
+    "id": "432f7593362f8a2d",
+    "first_seen": "2026-12-17T11:37:06.274618+00:00",
+    "last_updated": "2026-12-17T11:49:06.431145+00:00",
+    "notification_tier": "WATCHLIST",
+    "notified_at": "2026-12-17T11:49:06.406766+00:00"
+  },
+  "832b9b46903ee8c4": {
+    "url": "https://www.successtonicsblog.com/2026/07/apply-now-world-bank-africa-fellowship-program-2027-fully-funded",
+    "title": "Apply Now: World Bank Africa Fellowship Program 2027 (Fully Funded) | Success Tonics Blog",
+    "status": "closed",
+    "deadline": "2026-08-25",
+    "id": "832b9b46903ee8c4",
+    "first_seen": "2026-12-17T11:37:39.479471+00:00",
+    "last_updated": "2026-12-17T11:37:39.479487+00:00"
+  },
+  "d9b0df164e033a02": {
+    "url": "https://www.all-about-photo.com/photo-contests/photo-contest/5459/photometria-awards-open-call-2026",
+    "title": "Photometria Awards Open Call 2026",
+    "status": "closed",
+    "deadline": null,
+    "id": "d9b0df164e033a02",
+    "first_seen": "2026-12-17T11:38:26.697384+00:00",
+    "last_updated": "2026-12-17T11:38:26.697400+00:00"
+  },
+  "de26741ad4cc7bb0": {
+    "url": "https://www.onlyforartists.com/event-details/free-entry-a-design-award-competition-srl-2026-2027-open-call",
+    "title": "FREE ENTRY / A' Design Award & Competition SRL - 2026-2027 Open Call | Only for Artists",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_4",
+    "reasoning": "A’ Design Award & Competition is a real, fee‑based contest, yet this listing advertises \"Free entry\" and only offers \"Promotional Services\" as a prize, which deviates from the usual paid‑entry model. The page provides no official contact details or direct link to the competition’s own website, making verification difficult.",
+    "id": "de26741ad4cc7bb0",
+    "first_seen": "2026-12-17T11:38:49.971725+00:00",
+    "last_updated": "2026-12-17T11:38:49.971741+00:00"
+  },
+  "913d293e6931e4a9": {
+    "url": "https://www.opportunitiesforafricans.com/the-vital-voices-vv-visionaries-program-2027-for-emerging-women-leaders/",
+    "title": "The Vital Voices (VV) Visionaries Program 2027 for Women Social Impact Leaders Worldwide.",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Explicit confirmation of founder/co‑founder role in a social sector organization or social enterprise."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide documentation proving founder or co‑founder status of a social sector organization or social enterprise (e.g., registration documents, website, mission statement).",
+      "If a formal English proficiency proof is required, obtain a Duolingo English Test or MOI certificate."
+    ],
+    "reasoning": "The program requires the applicant to be a woman, be at least 18 by April 2027, be proficient in English, and be the founder or co‑founder of a social sector organization or social enterprise. Gulilat meets the gender, age, and self‑declared English proficiency criteria. However, the candidate’s profile does not explicitly state that she is a founder/co‑founder of a qualifying social sector organization or social enterprise, which is a decision‑relevant requirement. This gap makes it unclear whether she satisfies the core eligibility condition.",
+    "id": "913d293e6931e4a9",
+    "first_seen": "2026-12-17T11:40:03.735019+00:00",
+    "last_updated": "2026-12-17T11:40:03.735036+00:00"
+  },
+  "cfc07e99a559f64a": {
+    "url": "https://www.opportunitiesforafricans.com/the-ellen-johnson-sirleaf-ejs-center-amujae-initiative-2027-for-emerging-african-women-public-leaders/",
+    "title": "The Ellen Johnson Sirleaf (EJS) Center Amujae Initiative 2027 for Emerging African Women Public Leaders.",
+    "status": "notified",
+    "score": 5.8,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/the-ellen-johnson-sirleaf-ejs-center-amujae-initiative-2027-for-emerging-african-women-public-leaders/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-15",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [
+      "CV (PDF, max 3 pages)",
+      "Short bio (PDF, max 200 words)",
+      "References (PDF, 3 references, at least 2 professional)"
+    ],
+    "id": "cfc07e99a559f64a",
+    "first_seen": "2026-12-17T11:41:58.031044+00:00",
+    "last_updated": "2026-12-17T11:49:06.372288+00:00",
+    "notification_tier": "GOOD",
+    "notified_at": "2026-12-17T11:49:06.348888+00:00"
+  },
+  "c8f8098d1e982aa8": {
+    "url": "https://www.globalsouthopportunities.com/2026/10/13/iki-3",
+    "title": "IKI Medium Grants 2026: New Climate and Biodiversity Funding Call — Apply by 12 January 2027 - Global South Opportunities",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Specific legal status of the applying entity (registered NGO, company, etc.).",
+      "Proof of eligibility of the organisation under IKI guidelines (e.g., registration documents, partnership agreements)."
+    ],
+    "blocking_issues": [
+      "Hard blocker: candidate is not an implementing organisation (individual applicant)."
+    ],
+    "addressable_gaps": [
+      "Can establish or partner with a legally recognised implementing organisation (e.g., NGO, social enterprise) to meet the organisational eligibility requirement."
+    ],
+    "reasoning": "The IKI Medium Grants are explicitly targeted at \"eligible implementing organisations\" rather than individuals. The candidate is a single professional and does not appear to represent or operate an eligible legal entity (NGO, company, research institute, etc.). Without an organisational structure, the core eligibility criterion cannot be satisfied. Ethiopia is a developing country, so citizenship is not a blocker, but the organisational requirement is.",
+    "id": "c8f8098d1e982aa8",
+    "first_seen": "2026-12-17T11:43:37.618456+00:00",
+    "last_updated": "2026-12-17T11:43:37.618471+00:00"
+  },
+  "1087d9956c4dd5f0": {
+    "url": "https://fundradar.africa/en/funding/education",
+    "title": "Grants and funding for education (2026) · FundRadar",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Explicit eligibility criteria (nationality restrictions, student enrollment requirement, age limit, degree level) are not provided on the page."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [],
+    "reasoning": "The FundRadar page lists many grant and fellowship opportunities but does not specify any concrete eligibility criteria (e.g., nationality restrictions, student status, age caps, degree level). Because we cannot verify whether the candidate meets the required criteria for any of the listed opportunities, we cannot confirm eligibility nor rule it out.",
+    "id": "1087d9956c4dd5f0",
+    "first_seen": "2026-12-17T11:44:55.698057+00:00",
+    "last_updated": "2026-12-17T11:44:55.698074+00:00"
+  },
+  "8564162bcbbf190c": {
+    "url": "https://www.advance-africa.com/Grants-for-NGOs-in-Micronesia.html",
+    "title": "Grants for NGOs in Micronesia - Funding Opportunities for Micronesia",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The page only lists a generic collection of grant titles without any identifiable sponsoring organization, official contact information, or links to a legitimate Micronesian government or foundation. Because there is no verifiable source for a specific \"Grants for NGOs in Micronesia\" program, the legitimacy cannot be confirmed.",
+    "id": "8564162bcbbf190c",
+    "first_seen": "2026-12-17T11:46:03.978200+00:00",
+    "last_updated": "2026-12-17T11:46:03.978215+00:00"
+  },
+  "dd6c2e8ac12a0543": {
+    "url": "https://www.tolbertinnovationhub.org/grants?category=business",
+    "title": "Grants & Funding Opportunities for Africa and Liberia | Tolbert Innovation Hub",
+    "status": "analyzed",
+    "score": 3.5,
+    "category": "grants",
+    "official_url": "https://www.tolbertinnovationhub.org/grants?category=business",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "dd6c2e8ac12a0543",
+    "first_seen": "2026-12-17T11:49:02.155130+00:00",
+    "last_updated": "2026-12-17T11:49:02.155145+00:00"
   }
 }

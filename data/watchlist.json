@@ -1855,7 +1855,8 @@
     "last_known_deadline": "2025-11-30",
     "reason": "closed at discovery; likely annual",
     "id": "2eb841b707795cf7",
-    "added": "2026-12-13T19:56:11.435664+00:00"
+    "added": "2026-12-17T11:29:32.452026+00:00",
+    "last_checked": "2026-12-17T11:29:32.451004"
   },
   "74b4416c7cb83dc1": {
     "url": "https://campuslifestyle.org/2026/08/07/world-bank-group-africa-fellowship",
@@ -1863,7 +1864,8 @@
     "last_known_deadline": "2026-08-25",
     "reason": "closed at discovery; likely annual",
     "id": "74b4416c7cb83dc1",
-    "added": "2026-12-13T20:03:28.111796+00:00"
+    "added": "2026-12-17T11:29:33.851499+00:00",
+    "last_checked": "2026-12-17T11:29:33.850413"
   },
   "54632abd7c71da5b": {
     "url": "https://greatyop.com/world-bank-group-africa-fellowship",
@@ -1871,7 +1873,8 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "54632abd7c71da5b",
-    "added": "2026-12-13T20:03:57.861590+00:00"
+    "added": "2026-12-17T11:29:42.544173+00:00",
+    "last_checked": "2026-12-17T11:29:42.543111"
   },
   "d71d2fc08e29a58b": {
     "url": "https://www.globalsouthopportunities.com/2026/02/25/ohchr-4",
@@ -1879,7 +1882,8 @@
     "last_known_deadline": "2026-04-15",
     "reason": "closed at discovery; likely annual",
     "id": "d71d2fc08e29a58b",
-    "added": "2026-12-14T22:12:13.947072+00:00"
+    "added": "2026-12-17T11:29:44.259643+00:00",
+    "last_checked": "2026-12-17T11:29:44.258585"
   },
   "1b46f4a080074b81": {
     "url": "https://note.com/artintelligence/n/n23caea4f1c23?hl=en",
@@ -1887,7 +1891,8 @@
     "last_known_deadline": "2026-11-20",
     "reason": "closed at discovery; likely annual",
     "id": "1b46f4a080074b81",
-    "added": "2026-12-14T22:12:57.283290+00:00"
+    "added": "2026-12-17T11:29:46.004339+00:00",
+    "last_checked": "2026-12-17T11:29:46.003243"
   },
   "0282f8bb0e645b2c": {
     "url": "https://opportunitiesforyoungkenyans.co.ke/2026/02/23/commonwealth-distance-learning-masters-scholarships-2026-2027-for-developing-commonwealth-countries-fully-funded",
@@ -1997,5 +2002,37 @@
     "reason": "monitoring — not confirmed open at scan time",
     "id": "05ecc244f80c6389",
     "added": "2026-12-16T16:14:03.491370+00:00"
+  },
+  "39638ec7d1785ac9": {
+    "url": "https://www.developmentaid.org/grants/view/1632998/open-call-for-international-grant-program-2026",
+    "title": "Closed grant — Open Call for International Grant Program 2026 — for Afghanistan, Bangladesh, Bhutan, Brunei, Cambodia, China, India, Indonesia, Iran, Japan, Laos, Malaysia, Maldives, Mongolia, Myanmar, Nepal, North Korea, Pakistan, Philippines, Singapore, South Korea, Sri Lanka, Taiwan, Thailand, Vietnam by NPO in Research & Innovation sector —  DevelopmentAid",
+    "last_known_deadline": null,
+    "reason": "closed at discovery; likely annual",
+    "id": "39638ec7d1785ac9",
+    "added": "2026-12-17T11:32:11.472777+00:00"
+  },
+  "832b9b46903ee8c4": {
+    "url": "https://www.successtonicsblog.com/2026/07/apply-now-world-bank-africa-fellowship-program-2027-fully-funded",
+    "title": "Apply Now: World Bank Africa Fellowship Program 2027 (Fully Funded) | Success Tonics Blog",
+    "last_known_deadline": "2026-08-25",
+    "reason": "closed at discovery; likely annual",
+    "id": "832b9b46903ee8c4",
+    "added": "2026-12-17T11:37:39.515561+00:00"
+  },
+  "d9b0df164e033a02": {
+    "url": "https://www.all-about-photo.com/photo-contests/photo-contest/5459/photometria-awards-open-call-2026",
+    "title": "Photometria Awards Open Call 2026",
+    "last_known_deadline": null,
+    "reason": "closed at discovery; likely annual",
+    "id": "d9b0df164e033a02",
+    "added": "2026-12-17T11:38:26.731319+00:00"
+  },
+  "432f7593362f8a2d": {
+    "url": "https://scholarships365.info/hubert-humphrey-fellowship-program",
+    "title": "Hubert Humphrey Fellowship Program 2026-2027 in USA | Fully Funded",
+    "last_known_deadline": null,
+    "reason": "monitoring — not confirmed open at scan time",
+    "id": "432f7593362f8a2d",
+    "added": "2026-12-17T11:49:02.192394+00:00"
   }
 }
