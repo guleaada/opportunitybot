@@ -28750,25 +28750,25 @@
     "eligibility_status": "CONFIRMED_INELIGIBLE",
     "model_eligibility_status": "CONFIRMED_INELIGIBLE",
     "missing_requirements": [
-      "Proof of financial need (not provided)",
-      "Evidence of degree classification (2:1) – candidate's exact classification not stated"
+      "Degree classification (must be at least upper second class 2:1 or equivalent).",
+      "Proof of financial need (unable to afford study without scholarship)."
     ],
     "blocking_issues": [
-      "Nationality not from an eligible Commonwealth country",
-      "Residency not in a developing Commonwealth country"
+      "Nationality: Ethiopian (non‑Commonwealth) – does not meet 'citizen of an eligible Commonwealth country' requirement.",
+      "Residency: Permanent residence in Lao PDR (non‑Commonwealth) – does not meet 'permanently resident in a developing Commonwealth country' requirement."
     ],
     "addressable_gaps": [],
-    "reasoning": "The scholarship requires the applicant to be a citizen of, or have refugee status from, an eligible Commonwealth country, and to be permanently resident in a developing Commonwealth country. The candidate is an Ethiopian national (Ethiopia is not a Commonwealth member) and resides in Laos, which is also not a Commonwealth country. These are hard, non‑addressable blockers.",
+    "reasoning": "The program requires applicants to be a citizen of (or refugee status in) an eligible Commonwealth country or a British Protected Person, and to be permanently resident in a developing Commonwealth country. The candidate is an Ethiopian national residing in Lao PDR, neither of which are Commonwealth jurisdictions, creating a hard eligibility blocker. Additionally, the candidate's degree classification (2:1 or equivalent) is not provided, but the nationality/ residency issue alone makes the candidate ineligible.",
     "id": "0282f8bb0e645b2c",
     "first_seen": "2026-12-16T15:59:08.769022+00:00",
-    "last_updated": "2026-12-16T15:59:08.769043+00:00"
+    "last_updated": "2026-12-18T10:58:38.288228+00:00"
   },
   "b8f334968b689f80": {
     "url": "https://www.scholarshipbob.com/masters/fully-funded",
     "title": "Fully Funded Masters Scholarships for International Students 2026 - 2027 | ScholarshipBob",
     "status": "analyzed",
     "score": 4.9,
-    "category": "scholarships",
+    "category": null,
     "official_url": "https://www.scholarshipbob.com/masters/fully-funded",
     "location": null,
     "remote": null,
@@ -28778,11 +28778,17 @@
     "eligibility_status": "PROBABLY_ELIGIBLE",
     "credibility_status": "LIKELY_LEGITIMATE",
     "source_tier": "TIER_4",
-    "source_quality": 0,
-    "requirements": [],
+    "source_quality": null,
+    "requirements": [
+      "online application form",
+      "academic transcripts",
+      "recommendation letters",
+      "personal statement",
+      "proof of language proficiency"
+    ],
     "id": "b8f334968b689f80",
     "first_seen": "2026-12-16T16:02:08.836515+00:00",
-    "last_updated": "2026-12-16T16:02:08.836535+00:00"
+    "last_updated": "2026-12-18T11:01:42.045473+00:00"
   },
   "bf725058ce4c019a": {
     "url": "https://unilag.edu.ng/call-for-applications-africa-fellows-in-education-program-2026-2027",
@@ -29140,5 +29146,121 @@
     "id": "dd6c2e8ac12a0543",
     "first_seen": "2026-12-17T11:49:02.155130+00:00",
     "last_updated": "2026-12-17T11:49:02.155145+00:00"
+  },
+  "66296c7ddb80d83c": {
+    "url": "https://www.facebook.com/ahmad.m.danyaro/posts/grants1-africa-fundraising-incubator-afi-2026funder-new-africa-fundfunding-capac/10239256303697683",
+    "title": "Ahmad Muhammad Danyaro on Facebook: \"GRANTS 1. Africa Fundraising Incubator (AFI) 2026 Funder: New Africa Fund. Funding: Capacity-buildin…\"",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The grant listing appears on a personal Facebook post with no direct link to an official New Africa Fund website or verifiable documentation, making it difficult to confirm legitimacy. No application fees or payment requests are mentioned, but the lack of institutional backing or clear contact details is a concern.",
+    "id": "66296c7ddb80d83c",
+    "first_seen": "2026-12-18T11:02:07.971202+00:00",
+    "last_updated": "2026-12-18T11:02:07.971220+00:00"
+  },
+  "c3922329033fcad6": {
+    "url": "https://www.opportunitiesforafricans.com/the-atlantic-fellows-for-racial-equity-afre-programme-2027-for-young-changemakers/",
+    "title": "The Atlantic Fellows for Racial Equity (AFRE) Programme 2027 for young Changemakers ($10,000 in Funding plus Fully Funded in-person convening in Accra, Ghana, and a two-week residency in South Africa)e",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Less than 5 years of professional experience in racial equity or related field",
+      "Current residence in Lao PDR (Southeast Asia) not within allowed regions for virtual programming"
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (e.g., Duolingo, IELTS) to demonstrate 'highly proficient' English"
+    ],
+    "reasoning": "The program requires a minimum of 5 years of professional experience in racial equity or a related field, and the candidate has only ~2-3 years of experience since graduating in 2021, with no clear focus on racial equity. Additionally, the candidate is currently residing in Vientiane, Lao PDR, which is in Southeast Asia and not among the allowed regions (Africa, the Americas, the Caribbean, Europe, or Southwest Asia) for virtual programming. These are hard blockers. English proficiency is required but not documented; this could be addressed with a test.",
+    "id": "c3922329033fcad6",
+    "first_seen": "2026-12-18T11:04:34.529835+00:00",
+    "last_updated": "2026-12-18T11:04:34.529855+00:00"
+  },
+  "6f3c6f213392c718": {
+    "url": "https://opportunitiescorners.com/university-of-rochester-summer-program-2027/",
+    "title": "University of Rochester Summer Program 2027 USA (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing provides no direct link to an official University of Rochester website and uses a generic Gmail address (opportunitiescorners.com@gmail.com) for contact, which is atypical for a university-run program. The description promises full funding, travel stipend, and visa assistance without an application fee, but offers no verifiable official source, suggesting possible misrepresentation.",
+    "id": "6f3c6f213392c718",
+    "first_seen": "2026-12-18T11:05:22.145298+00:00",
+    "last_updated": "2026-12-18T11:05:22.145318+00:00"
+  },
+  "d84be8c63cedf016": {
+    "url": "https://opportunitiesforyouth.org/2026/10/30/fund-for-innovation-in-development-fid-open-call-for-proposals-2026-development-grants-for-innovative-solutions-in-12-countries",
+    "title": "Fund for Innovation in Development (FID) Open Call for Proposals 2026: Development Grants for Innovative Solutions in 12 Countries - Opportunities for Youth",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "nationality not in eligible locations"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program specifies eligible locations as Algeria, Egypt, Iraq, Jordan, Lebanon, Libya, Morocco, Palestine, Sudan, Syria, Tunisia, and Yemen. The candidate is an Ethiopian national based in Lao PDR, a country not listed among the eligible locations, which explicitly excludes the candidate.",
+    "id": "d84be8c63cedf016",
+    "first_seen": "2026-12-18T11:06:05.917866+00:00",
+    "last_updated": "2026-12-18T11:06:05.917886+00:00"
+  },
+  "3a56fbd2de94f615": {
+    "url": "https://commonwealthfoundation.com/wp-content/uploads/2026/10/Guidelines-Collective-Action-Grants-26-27.pdf",
+    "title": "OPEN CALL GRANTS 2026–2027 APPLICATION GUIDELINES AND ASSESSMENT CRITERIA",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The PDF is heavily corrupted and contains unreadable text, offering no clear details about the program, fees, or organizer, so there is insufficient evidence to determine legitimacy.",
+    "id": "3a56fbd2de94f615",
+    "first_seen": "2026-12-18T11:06:45.409573+00:00",
+    "last_updated": "2026-12-18T11:06:45.409594+00:00"
+  },
+  "c9615d3ee44e588b": {
+    "url": "https://opportunitiesforyouth.org/2026/02/17/apply-for-the-africa-leadership-accelerator?amp=1",
+    "title": "Africa Leadership Accelerator 2026–2027: Fully Funded Public Health Leadership Fellowship for Malawi, Rwanda, Uganda, and Zambia - Opportunities for Youth",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality/country restriction: fellowship limited to Malawi, Rwanda, Uganda, and Zambia; candidate is Ethiopian and based in Lao PDR"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program is explicitly restricted to early- to mid-career public health professionals working across Malawi, Rwanda, Uganda, and Zambia. The candidate is an Ethiopian national based in Vientiane, Lao PDR, so nationality and country of work/residence fall outside the eligible set. This is an explicit exclusion stated on the page, not an addressable gap.",
+    "id": "c9615d3ee44e588b",
+    "first_seen": "2026-12-18T11:12:20.698985+00:00",
+    "last_updated": "2026-12-18T11:12:20.699004+00:00"
+  },
+  "13b2b9a6318a4d2e": {
+    "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/top-10-fully-funded-opportunities-for-international-students",
+    "title": "Top 10 Fully Funded Opportunities for International Students - OYA Opportunities | OYA Opportunities",
+    "status": "analyzed",
+    "score": 4.3,
+    "category": "fellowships",
+    "official_url": "https://oyaop.com/opportunity/scholarships-and-fellowships/top-10-fully-funded-opportunities-for-international-students",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "13b2b9a6318a4d2e",
+    "first_seen": "2026-12-18T11:21:03.993420+00:00",
+    "last_updated": "2026-12-18T11:21:03.993439+00:00"
+  },
+  "1ff0579b8b2c8318": {
+    "url": "https://unitednationsrecruit.com/oecd-paid-internship-programme-2026-2027",
+    "title": "OECD Paid Internship Programme 2026–2027 in France: Paid International Internship for Bachelor's, Master's & PhD Students - United Nations Recruit",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_4",
+    "reasoning": "The program description mimics a legitimate OECD internship but is hosted on unitednationsrecruit.com, a non-OECD domain, and includes a WhatsApp channel link and unrelated spam content, indicating a third‑party aggregator rather than the official site. No application fees are requested, but the lack of a direct link to the official OECD portal and the presence of dubious promotional elements raise suspicion.",
+    "id": "1ff0579b8b2c8318",
+    "first_seen": "2026-12-18T11:22:31.987021+00:00",
+    "last_updated": "2026-12-18T11:22:31.987040+00:00"
   }
 }
