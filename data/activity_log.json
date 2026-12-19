@@ -1,184 +1,5 @@
 [
   {
-    "at": "2026-11-21T13:16:40.659792+00:00",
-    "kind": "scan_start",
-    "message": "daily scan started"
-  },
-  {
-    "at": "2026-11-21T13:21:34.816326+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
-  },
-  {
-    "at": "2026-11-21T13:21:35.013544+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/groups/1205429363520214/posts/2210701296326344: 400"
-  },
-  {
-    "at": "2026-11-21T13:25:13.418238+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.thebritishacademy.ac.uk/funding/schemes/international-fellowships: 403"
-  },
-  {
-    "at": "2026-11-21T13:28:19.716854+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/MrBasharGulumbe/posts/18-funded-visiting-scholar-and-visiting-research-fellowship-opportunities-curren/122250622238053141: 400"
-  },
-  {
-    "at": "2026-11-21T13:28:58.129221+00:00",
-    "kind": "scan_complete",
-    "message": "daily scan finished",
-    "matches": 0,
-    "stats": {
-      "discovered": 277,
-      "already_seen": 108,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 1,
-      "scam": 2,
-      "legit_unknown": 3,
-      "ineligible": 8,
-      "closed": 0,
-      "deep_analyzed": 0,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 3,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 56
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 286,
-          "after_dedupe": 277
-        }
-      },
-      "signal_rescued": 5,
-      "deduped": 0
-    }
-  },
-  {
-    "at": "2026-11-21T13:28:58.132232+00:00",
-    "kind": "run",
-    "mode": "scan",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 277,
-      "already_seen": 108,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 1,
-      "scam": 2,
-      "legit_unknown": 3,
-      "ineligible": 8,
-      "closed": 0,
-      "deep_analyzed": 0,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 3,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 56
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 286,
-          "after_dedupe": 277
-        }
-      },
-      "signal_rescued": 5,
-      "deduped": 0,
-      "matches": 0
-    }
-  },
-  {
-    "at": "2026-11-22T13:08:44.758534+00:00",
-    "kind": "run",
-    "mode": "watchlist",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 0,
-      "already_seen": 0,
-      "known_scam": 0,
-      "fetch_failed": 0,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 0,
-      "ineligible": 1,
-      "closed": 1,
-      "deep_analyzed": 0,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 0,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "signal_rescued": 1,
-      "reopened": 2,
-      "matches": 0
-    }
-  },
-  {
-    "at": "2026-11-22T13:08:45.026412+00:00",
-    "kind": "scan_start",
-    "message": "daily scan started"
-  },
-  {
     "at": "2026-11-22T13:11:30.328545+00:00",
     "kind": "error",
     "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
@@ -4555,6 +4376,184 @@
       "analysis_unavailable": 3,
       "deduped": 0,
       "matches": 0
+    }
+  },
+  {
+    "at": "2026-12-19T10:30:35.378246+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.scholardigger.com/post/princeton-in-africa-nexus-fellowship-program-2026-2027: 404"
+  },
+  {
+    "at": "2026-12-19T10:30:40.363940+00:00",
+    "kind": "run",
+    "mode": "watchlist",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 0,
+      "already_seen": 0,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 0,
+      "legit_unknown": 0,
+      "ineligible": 0,
+      "closed": 0,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 0,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "reopened": 1,
+      "matches": 0
+    }
+  },
+  {
+    "at": "2026-12-19T10:30:40.572453+00:00",
+    "kind": "scan_start",
+    "message": "daily scan started"
+  },
+  {
+    "at": "2026-12-19T10:31:51.628117+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www2.fundsforngos.org/individuals/call-for-applications-gerda-henkel-fellowship-programme-2026-2027: 403"
+  },
+  {
+    "at": "2026-12-19T10:35:42.042627+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+    "at": "2026-12-19T10:35:42.088663+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://ukscholarships.uk/fellowship/fully-funded: 403"
+  },
+  {
+    "at": "2026-12-19T10:37:11.870658+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://scholarsroad.org/belgium-government-scholarships-2026-2027-fully-funded-master-mind-scholarship-for-international-students-apply-now: HTTPSConnectionPool(host='scholarsroad.org', port=443): Max retries exceeded with url: /belgium-government-scholarships-2026-2027-fully-funded-master-mind-scholarship-for-international-students-apply-now (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'scholarsroad.org'. (_ssl.c:1018)\")))"
+  },
+  {
+    "at": "2026-12-19T10:42:09.418849+00:00",
+    "kind": "scan_complete",
+    "message": "daily scan finished",
+    "matches": 1,
+    "stats": {
+      "discovered": 279,
+      "already_seen": 77,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 1,
+      "legit_unknown": 1,
+      "ineligible": 4,
+      "closed": 7,
+      "deep_analyzed": 1,
+      "scored_high": 1,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 3,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 53
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 283,
+          "after_dedupe": 279
+        }
+      },
+      "signal_rescued": 4,
+      "deduped": 0
+    }
+  },
+  {
+    "at": "2026-12-19T10:42:09.421909+00:00",
+    "kind": "run",
+    "mode": "scan",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 279,
+      "already_seen": 77,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 1,
+      "legit_unknown": 1,
+      "ineligible": 4,
+      "closed": 7,
+      "deep_analyzed": 1,
+      "scored_high": 1,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 3,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 53
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 283,
+          "after_dedupe": 279
+        }
+      },
+      "signal_rescued": 4,
+      "deduped": 0,
+      "matches": 1
     }
   }
 ]
