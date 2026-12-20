@@ -28813,9 +28813,9 @@
   "05ecc244f80c6389": {
     "url": "https://tabi02.github.io/idea-stage-funding-hub",
     "title": "Idea-Stage Startup Funding: 129 Grants, Accelerators & Pre-Seed Programs Open to Founders With Only an Idea",
-    "status": "notified",
-    "score": 5.9,
-    "category": "startup_funding",
+    "status": "analyzed",
+    "score": 5.8,
+    "category": null,
     "official_url": "https://tabi02.github.io/idea-stage-funding-hub",
     "location": null,
     "remote": null,
@@ -28825,11 +28825,11 @@
     "eligibility_status": "PROBABLY_ELIGIBLE",
     "credibility_status": "LIKELY_LEGITIMATE",
     "source_tier": "TIER_4",
-    "source_quality": 0,
+    "source_quality": null,
     "requirements": [],
     "id": "05ecc244f80c6389",
     "first_seen": "2026-12-16T16:06:31.846658+00:00",
-    "last_updated": "2026-12-16T16:14:06.078838+00:00",
+    "last_updated": "2026-12-20T10:44:12.491553+00:00",
     "notification_tier": "WATCHLIST",
     "notified_at": "2026-12-16T16:14:06.056488+00:00"
   },
@@ -29455,5 +29455,55 @@
     "id": "dfbb3fc420bed693",
     "first_seen": "2026-12-19T10:42:07.739679+00:00",
     "last_updated": "2026-12-19T10:42:07.739695+00:00"
+  },
+  "b2b0b8b03a6467fe": {
+    "url": "https://americangrantassociation.org/atomic-grants-eligibility-process-benefits-apply-link-2026",
+    "title": "Atomic Grant 2026: $1,500 Micro-Grant Guide (Apply Link)",
+    "status": "closed",
+    "deadline": null,
+    "id": "b2b0b8b03a6467fe",
+    "first_seen": "2026-12-20T10:37:46.978136+00:00",
+    "last_updated": "2026-12-20T10:37:46.978162+00:00"
+  },
+  "200df9ae37ca01e5": {
+    "url": "https://mohacafrica.org/business-grants-for-women-in-africa",
+    "title": "Business Grants For Women In Africa: Strategies To Access Grants | MOHAC AFRICA",
+    "status": "analyzed",
+    "score": 5.0,
+    "category": null,
+    "official_url": "https://mohacafrica.org/business-grants-for-women-in-africa",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [],
+    "id": "200df9ae37ca01e5",
+    "first_seen": "2026-12-20T10:40:43.556170+00:00",
+    "last_updated": "2026-12-20T10:40:43.556182+00:00"
+  },
+  "73ab28f474525cbf": {
+    "url": "https://commonwealthfoundation.com/wp-content/uploads/2026/09/Application-Questions-Individual-Organisation-Grants.pdf",
+    "title": "OPEN CALL GRANTS 2026–2027 APPLICATION FORM QUESTIONS",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The provided PDF is heavily garbled and contains no readable program details, trust signals, or red‑flag phrases, making it impossible to assess legitimacy.",
+    "id": "73ab28f474525cbf",
+    "first_seen": "2026-12-20T10:47:16.195514+00:00",
+    "last_updated": "2026-12-20T10:47:16.195528+00:00"
+  },
+  "306f851d9b70392d": {
+    "url": "https://www.tijcef.org/grants/opportunities/who-opens-2026-2027-impact-grants-of-up-to-15000-for-african-researchers-and-institutions",
+    "title": "WHO Opens 2026–2027 Impact Grants of Up to $15,000 for African Researchers and Institutions | TIJCEF",
+    "status": "closed",
+    "deadline": "2026-09-15",
+    "id": "306f851d9b70392d",
+    "first_seen": "2026-12-20T10:53:49.436863+00:00",
+    "last_updated": "2026-12-20T10:53:49.436878+00:00"
   }
 }
