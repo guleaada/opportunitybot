@@ -1,57 +1,5 @@
 [
   {
-    "at": "2026-11-23T15:45:10.039081+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://remotive.com/remote-jobs/sales/business-development-representative-2091075: 404"
-  },
-  {
-    "at": "2026-11-23T15:45:12.023549+00:00",
-    "kind": "run",
-    "mode": "watchlist",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 0,
-      "already_seen": 0,
-      "known_scam": 0,
-      "fetch_failed": 2,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 1,
-      "ineligible": 1,
-      "closed": 0,
-      "deep_analyzed": 0,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 0,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "reopened": 4,
-      "matches": 0
-    }
-  },
-  {
-    "at": "2026-11-23T15:45:12.346258+00:00",
-    "kind": "scan_start",
-    "message": "daily scan started"
-  },
-  {
-    "at": "2026-11-23T15:47:06.438987+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
-  },
-  {
-    "at": "2026-11-23T15:53:39.043902+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www2.fundsforngos.org/community-development-2/strategic-projects-funding-window-2026-27-now-open-for-south-african-ngos: 403"
-  },
-  {
-    "at": "2026-11-23T15:55:48.809334+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.glassdoor.com/Job/remote-net-developer-visa-sponsorship-jobs-SRCH_IL.0,6_IS11047_KO7,37.htm: 403"
-  },
-  {
     "at": "2026-11-23T15:56:01.042841+00:00",
     "kind": "error",
     "message": "Fetch failed for https://blog.cubed.run/how-to-crack-remote-developer-jobs-that-pay-in-dollars-in-2026-e44a2987f222: 403"
@@ -4572,6 +4520,169 @@
         "total": {
           "raw": 284,
           "after_dedupe": 280
+        }
+      },
+      "analysis_unavailable": 2,
+      "deduped": 0,
+      "matches": 0
+    }
+  },
+  {
+    "at": "2026-12-21T12:43:27.288835+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://scholarships365.info/hubert-humphrey-fellowship-program: 403"
+  },
+  {
+    "at": "2026-12-21T12:46:33.948793+00:00",
+    "kind": "run",
+    "mode": "watchlist",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 0,
+      "already_seen": 0,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 0,
+      "legit_unknown": 0,
+      "ineligible": 2,
+      "closed": 1,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 0,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "reopened": 4,
+      "matches": 0
+    }
+  },
+  {
+    "at": "2026-12-21T12:46:34.214990+00:00",
+    "kind": "scan_start",
+    "message": "daily scan started"
+  },
+  {
+    "at": "2026-12-21T12:51:47.232385+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+    "at": "2026-12-21T13:11:18.222405+00:00",
+    "kind": "scan_complete",
+    "message": "daily scan finished",
+    "matches": 0,
+    "stats": {
+      "discovered": 273,
+      "already_seen": 81,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 1,
+      "scam": 0,
+      "legit_unknown": 0,
+      "ineligible": 1,
+      "closed": 1,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 0,
+      "legit_unparseable": 9,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 53
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 283,
+          "after_dedupe": 273
+        }
+      },
+      "analysis_unavailable": 2,
+      "deduped": 0
+    }
+  },
+  {
+    "at": "2026-12-21T13:11:18.227511+00:00",
+    "kind": "run",
+    "mode": "scan",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 273,
+      "already_seen": 81,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 1,
+      "scam": 0,
+      "legit_unknown": 0,
+      "ineligible": 1,
+      "closed": 1,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 0,
+      "legit_unparseable": 9,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 53
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 283,
+          "after_dedupe": 273
         }
       },
       "analysis_unavailable": 2,

@@ -29431,11 +29431,29 @@
   "d774b390e6337f8a": {
     "url": "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/",
     "title": "The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize)",
-    "status": "closed",
+    "status": "ineligible",
     "deadline": null,
     "id": "d774b390e6337f8a",
     "first_seen": "2026-12-19T10:40:47.656957+00:00",
-    "last_updated": "2026-12-19T10:40:47.656979+00:00"
+    "last_updated": "2026-12-21T12:46:31.935350+00:00",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Company registration in an African country",
+      "Proof of revenue or traction",
+      "Live AI product or pilot",
+      "African-based operations",
+      "Leadership team African composition"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Company legally registered in an African country",
+      "Evidence of revenue or documented user traction",
+      "AI product with a live MVP or active pilot",
+      "Operations based mainly on the African continent",
+      "Leadership team composition with ≥50% African members or based in Africa"
+    ],
+    "reasoning": "The prize requires an AI company legally registered in an African country, with a live product or pilot, documented revenue or traction, operations based mainly in Africa, and at least 50% African leadership. The candidate does not currently have a registered company or evidence of revenue/traction, and these core criteria are not verifiable from the profile. Language and nationality are acceptable, and there are no hard blockers (age, student status, degree level)."
   },
   "dfbb3fc420bed693": {
     "url": "https://applyen.com/young-leaders-in-research-2027",
@@ -29505,5 +29523,76 @@
     "id": "306f851d9b70392d",
     "first_seen": "2026-12-20T10:53:49.436863+00:00",
     "last_updated": "2026-12-20T10:53:49.436878+00:00"
+  },
+  "a33f6022edbaa1ef": {
+    "url": "https://www.linkedin.com/posts/opportunitiesforafricans_commonwealth-foundation-grants-programme-activity-7508540589676601344-bpyM",
+    "title": "Commonwealth Foundation Grants Programme 2026/2027 for Civil Society | OpportunitiesForAfricans posted on the topic | LinkedIn",
+    "status": "closed",
+    "deadline": "2026-10-26",
+    "id": "a33f6022edbaa1ef",
+    "first_seen": "2026-12-21T12:43:40.140956+00:00",
+    "last_updated": "2026-12-21T12:43:40.140970+00:00"
+  },
+  "506db255163bbf80": {
+    "url": "https://scholarshipbob.com/fully-funded/3",
+    "title": "Fully Funded Scholarships for International Students 2026 - 2027 - Page 3 - Page 3 | ScholarshipBob",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "List of eligible countries for each listed scholarship (e.g., TechLeaders, Erasmus Mundus, etc.).",
+      "Explicit statement on whether applicants must be currently enrolled students or can be prospective students.",
+      "Specific language test acceptance criteria for each opportunity (whether Duolingo or MOI certificates are accepted).",
+      "Field‑of‑study restrictions for scholarships that target particular disciplines."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an accepted English proficiency test score (e.g., Duolingo, IELTS, TOEFL) if required by a specific scholarship.",
+      "Provide proof of admission or enrollment (or a letter of acceptance) for master’s programs where current student status is required."
+    ],
+    "reasoning": "The page lists many separate scholarship/fellowship opportunities, each with its own eligibility rules. No single set of requirements is provided. Some programs (e.g., TechLeaders) specify an age range (25‑40) that the candidate meets, but they also require the applicant to be from one of 16 eligible countries – the list is not disclosed, so we cannot verify if Ethiopia is included. Several scholarships target current or incoming master’s students; the candidate is a working professional and not presently enrolled, which may be acceptable for prospective enrollment but is not confirmed. English proficiency requirements (IELTS/TOEFL) are common, and the candidate currently lacks a recognized test score, though they can obtain a Duolingo or MOI certificate. Because key decision‑relevant criteria (eligible nationality for each program, required student status, specific language test acceptance) are missing or unverifiable, we cannot definitively state eligibility.",
+    "id": "506db255163bbf80",
+    "first_seen": "2026-12-21T12:45:14.510684+00:00",
+    "last_updated": "2026-12-21T12:45:14.510700+00:00"
+  },
+  "58362131d1bbefc8": {
+    "url": "https://opportunitiescorners.com/ohchr-minorities-fellowship-2027/",
+    "title": "OHCHR Minorities Fellowship 2027 in Switzerland (Fully Funded)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Candidate's membership in a national, ethnic, linguistic, or religious minority group",
+      "Nomination letter from a minority organization/community",
+      "Confirmation of commitment to return to NGO/community",
+      "English language proficiency requirement (not stated on page)"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Secure nomination by a minority organization/community (if the candidate qualifies as a minority member)",
+      "Obtain English proficiency certificate (Duolingo or MOI) if required for the English language group"
+    ],
+    "reasoning": "The page explicitly states the fellowship is open to all nationals, so the candidate's Ethiopian nationality is not a mismatch. It imposes no requirement to be currently enrolled as a student, no age cap, and states formal education is not a barrier if relevant experience is demonstrated, so the candidate's age (27), working-professional status, and BSc do not block eligibility. However, the page requires candidates to belong to a national, ethnic, linguistic, or religious minority group and to be nominated by a minority organization/community, with an obligation to return to their NGO. The candidate profile does not state minority affiliation or nomination, and these are decision-relevant criteria that could exclude the candidate. English testing is not stated on the page, but the candidate can obtain Duolingo or MOI if needed.",
+    "id": "58362131d1bbefc8",
+    "first_seen": "2026-12-21T12:51:22.087436+00:00",
+    "last_updated": "2026-12-21T12:51:22.087456+00:00"
+  },
+  "fa00a0ca1c8a2ea0": {
+    "url": "https://advisingblog.ece.uw.edu/2026/01/06/ofa-2026-27-graduate-school-international-research-fellowships-apply-by-2-23",
+    "title": "OFA: 2026-27 Graduate School International Research Fellowships – apply by 2/23 | ECE Advising Blog",
+    "status": "closed",
+    "deadline": null,
+    "id": "fa00a0ca1c8a2ea0",
+    "first_seen": "2026-12-21T13:08:06.227761+00:00",
+    "last_updated": "2026-12-21T13:08:06.227779+00:00"
+  },
+  "69336f95abb2647b": {
+    "url": "https://researchmatics.com/fundings/research-fellowship-program-2027",
+    "title": "Research Fellowship Program 2027",
+    "status": "filtered_out",
+    "reason": "Application is closed.",
+    "id": "69336f95abb2647b",
+    "first_seen": "2026-12-21T13:09:12.174944+00:00",
+    "last_updated": "2026-12-21T13:09:12.174961+00:00"
   }
 }
