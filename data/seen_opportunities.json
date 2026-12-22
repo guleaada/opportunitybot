@@ -29594,5 +29594,320 @@
     "id": "69336f95abb2647b",
     "first_seen": "2026-12-21T13:09:12.174944+00:00",
     "last_updated": "2026-12-21T13:09:12.174961+00:00"
+  },
+  "72f9b13fbee61bae": {
+    "url": "https://www.tolbertinnovationhub.org/grants",
+    "title": "Grants & Funding Opportunities for Africa and Liberia | Tolbert Innovation Hub",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not a conservationist (field mismatch)",
+      "Not working in own country (based in Laos, not Ethiopia)",
+      "Not an eligible organization (individual applicant)",
+      "Likely not mid‑career for Whitley Awards"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The Whitley Awards require mid‑career conservationists working in their own country. The candidate is an AI developer/psychologist, not a conservationist, and is currently based in Laos, not Ethiopia, so does not meet the field or location criteria. The Conservation, Food & Health Project Grants are only for eligible NGOs, community or academic organizations, not individual applicants. Therefore the candidate is explicitly excluded.",
+    "id": "72f9b13fbee61bae",
+    "first_seen": "2026-12-22T12:28:07.487319+00:00",
+    "last_updated": "2026-12-22T12:28:07.487336+00:00"
+  },
+  "b9a2104bb6de3333": {
+    "url": "https://thegrantindex.com/guides/startup-grants-africa",
+    "title": "Startup Grants in Africa: What Is Open Now (2026)",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Company registration status and country of registration",
+      "Sector alignment of the startup with each grant’s focus",
+      "Length of time the startup has been operating",
+      "Availability of matching funds or EU partner where required",
+      "Specific project location (must be in the eligible African country for most grants)"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Register the startup in an eligible African country (e.g., Ethiopia) if not already done",
+      "Demonstrate that the venture operates in a sector targeted by a specific grant (clean energy, AI‑for‑financial‑health, Earth Observation, circular plastics/e‑waste)",
+      "Provide evidence of at least the required years of operation (e.g., ≥3 years for JIF)",
+      "Secure the required matching‑fund contribution (e.g., 25% for GSMA, equal investment for develoPPP)",
+      "Identify and partner with an EU‑registered company if applying to JIF Circularity Call"
+    ],
+    "reasoning": "The guide lists multiple grant programmes, each with its own specific eligibility criteria. The candidate is an Ethiopian national (citizenship matches several programmes) and is a working professional (student status not required). However, key criteria such as having a registered African‑based startup, the sector focus of the grant (clean energy, AI for financial health, Earth Observation, circular plastics/e‑waste), years of operation (e.g., JIF requires ≥3 years), a matching‑fund contribution (GSMA, develoPPP) or an EU partner (JIF) are not provided in the profile. Without verification of these programme‑specific requirements, we cannot confirm eligibility, but there are no explicit hard blockers.",
+    "id": "b9a2104bb6de3333",
+    "first_seen": "2026-12-22T12:29:30.938604+00:00",
+    "last_updated": "2026-12-22T12:29:30.938619+00:00"
+  },
+  "1b92a8350c73f5ad": {
+    "url": "https://thegrantindex.com/guides/startup-grants-for-students",
+    "title": "Startup grants and free credits for student founders (2026)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not a current student (must have verified student status for most listed grants)",
+      "Age exceeds limit for Thiel Fellowship (22) and other age‑restricted student programs",
+      "Holds a bachelor's degree, disqualifying for programs that require no degree (e.g., Thiel Fellowship)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly targets \"students\" (e.g., GitHub Student Developer Pack, Azure for Students, Thiel Fellowship, EXIST, etc.) and requires current enrollment or student status. The candidate is a working professional and is not currently a student, which directly violates the core eligibility criterion. Additionally, the Thiel Fellowship, a highlighted opportunity, is limited to ages 22 or under and requires no university degree, both of which the candidate does not meet (age 27, holds a BSc). Therefore the candidate is ineligible.",
+    "id": "1b92a8350c73f5ad",
+    "first_seen": "2026-12-22T12:31:22.119955+00:00",
+    "last_updated": "2026-12-22T12:31:22.119973+00:00"
+  },
+  "04786b0b08defbe0": {
+    "url": "https://primstudyabroad.com/hansen-leadership-institute-2027",
+    "title": "Hansen Leadership Institute 2027 | Fully Funded USA Program",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The listing mentions a fully funded program hosted by the University of San Diego and funded by the Fred J. Hansen Foundation, but provides no direct link to an official university or foundation page, nor contact details that can be verified. No payment or fee is requested, which reduces scam likelihood, yet the absence of verifiable sources makes the legitimacy uncertain.",
+    "id": "04786b0b08defbe0",
+    "first_seen": "2026-12-22T12:31:46.326673+00:00",
+    "last_updated": "2026-12-22T12:31:46.326693+00:00"
+  },
+  "aa6abd6269729e01": {
+    "url": "https://opportunitiescorners.com/international-volunteer-fellowship-azerbaijan/",
+    "title": "International Volunteer Fellowship Azerbaijan 2027 | Fully Funded",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The fellowship is listed on an aggregator with no clear sponsoring organization, uses a generic Gmail address for contact, and requires an $18 application fee, which are common red flags for scams. The lack of official government or institutional backing and the vague description further undermine credibility.",
+    "id": "aa6abd6269729e01",
+    "first_seen": "2026-12-22T12:33:25.580113+00:00",
+    "last_updated": "2026-12-22T12:33:25.580134+00:00"
+  },
+  "b73657efb0cad819": {
+    "url": "https://opportunitiescorners.com/mats-summer-2027-fellowship/",
+    "title": "MATS Summer 2027 Fellowship in USA (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing provides no official institutional email or domain for MATS, only a generic Gmail address for the aggregator, and lacks a direct link to an official application portal. The unusually high stipend and research budget, combined with vague host details (no university affiliation) are typical red‑flag characteristics of fraudulent fellowship offers.",
+    "id": "b73657efb0cad819",
+    "first_seen": "2026-12-22T12:34:20.873969+00:00",
+    "last_updated": "2026-12-22T12:34:20.873986+00:00"
+  },
+  "131919a8bb171f5a": {
+    "url": "https://opportunitiescorners.com/19th-apng-camp-2027-in-malaysia/",
+    "title": "19th APNG Camp 2027 in Malaysia (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Citizenship not in Asia-Pacific region (Ethiopia)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly requires applicants to be from the Asia-Pacific region. The candidate is an Ethiopian national, which is not part of the Asia-Pacific region, creating a hard blocker. All other criteria (age 27, professional status, interest in AI/digital fields) are met, but the citizenship requirement alone disqualifies the candidate.",
+    "id": "131919a8bb171f5a",
+    "first_seen": "2026-12-22T12:35:26.380657+00:00",
+    "last_updated": "2026-12-22T12:35:26.380674+00:00"
+  },
+  "32d9e26533fe097a": {
+    "url": "https://www.opportunitiesforafricans.com/digital-opportunity-trust-mastercard-foundation-going-beyond-youth-leadership-programme-2027/",
+    "title": "Digital Opportunity Trust/Mastercard Foundation Going Beyond Youth Leadership Programme 2027 for Young Malawian Graduates",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Must be Malawian national or legal resident of Malawi",
+      "Must currently reside in Zomba District"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly requires applicants to be Malawian nationals or legal residents of Malawi and to currently reside in Zomba District. The candidate is an Ethiopian national residing in Vientiane, Lao PDR, which does not satisfy either of these nationality/residency criteria. These are hard blockers that cannot be addressed by the candidate.",
+    "id": "32d9e26533fe097a",
+    "first_seen": "2026-12-22T12:36:23.230930+00:00",
+    "last_updated": "2026-12-22T12:36:23.230948+00:00"
+  },
+  "5a03ccdb7ae15828": {
+    "url": "https://www.opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12/",
+    "title": "The Africa Centre for Energy Policy (ACEP) Next Generation Resource Governance Leaders Program Cohort 12 for young Africans (Fully Funded to Accra)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Residency requirement: must be residing in Africa, candidate currently resides in Lao PDR"
+    ],
+    "addressable_gaps": [
+      "Candidate could relocate to an African country before the application deadline to meet the residency condition"
+    ],
+    "reasoning": "The program explicitly requires applicants to be a young African *residing in Africa*. The candidate is an Ethiopian national (eligible nationality) and is under the age limit, but currently lives in Vientiane, Lao PDR, which does not satisfy the residency condition. All other criteria (age, degree level, language) are either met or not specified as mandatory.",
+    "id": "5a03ccdb7ae15828",
+    "first_seen": "2026-12-22T12:37:43.048524+00:00",
+    "last_updated": "2026-12-22T12:37:43.048539+00:00"
+  },
+  "26049b58ea30fcd2": {
+    "url": "https://www.opportunitiesforafricans.com/the-2026-2027-unesco-kalinga-prize-for-the-popularization-of-science/",
+    "title": "The 2026/2027 UNESCO Kalinga Prize for the Popularization of Science (US$40,000 monetary award)",
+    "status": "analyzed",
+    "score": 4.4,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/the-2026-2027-unesco-kalinga-prize-for-the-popularization-of-science/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-31",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [
+      "Review of how the submitted actions and work have contributed to the Prize’s objective",
+      "Nomination letter addressed to the UNESCO Director‑General from an authorized body (government, National Commission for UNESCO, or partner NGO)",
+      "Description of the candidate’s background and achievements",
+      "Summary of the actions and/or results of the work on the popularisation of science, including publications and other supporting documents of major importance"
+    ],
+    "id": "26049b58ea30fcd2",
+    "first_seen": "2026-12-22T12:39:45.275244+00:00",
+    "last_updated": "2026-12-22T12:39:45.275261+00:00"
+  },
+  "21e1215dd6b2d37f": {
+    "url": "https://www.grantoraglobal.com/post/grants-for-african-ngos",
+    "title": "Grants for African NGOs: 8 Open Calls | Grantora Global",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Applicant is an individual, not an African NGO or registered community organization (hard blocker)."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly states that only African NGOs, community groups, or youth‑led organisations can apply. It does not fund individuals. Gulilat is a working professional and not the legal entity of an NGO, so she does not meet the core eligibility criterion.",
+    "id": "21e1215dd6b2d37f",
+    "first_seen": "2026-12-22T12:41:04.422276+00:00",
+    "last_updated": "2026-12-22T12:41:04.422294+00:00"
+  },
+  "ae005f70868036e1": {
+    "url": "https://opportunities247.org/unesco-fellowship-2026-2027-fully-funded",
+    "title": "UNESCO Fellowship 2026–2027 Fully Funded Global Research + Stipend. Apply Now!",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The page contains no request for payment, personal email addresses, or pressure tactics, which are common scam indicators. However, it provides only generic information, lacks a direct link to an official UNESCO call, and uses a third‑party email (admin@opportunities247.org), making it impossible to verify that a specific UNESCO Fellowship 2026‑2027 exists as described.",
+    "id": "ae005f70868036e1",
+    "first_seen": "2026-12-22T12:42:03.449602+00:00",
+    "last_updated": "2026-12-22T12:42:03.449618+00:00"
+  },
+  "14ffefd65bdf6ac9": {
+    "url": "https://opportunitiescorners.com/nig-summer-internship-2027/",
+    "title": "NIG Summer Internship 2027 in Japan (Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Must be a current student in a pre‑final year of a bachelor's or master's program (candidate is a graduate professional).",
+      "Must show interest in genetics and related life‑science fields (not demonstrated)."
+    ],
+    "addressable_gaps": [
+      "Candidate could enroll in a degree program to meet the student status requirement.",
+      "Candidate could provide a statement of interest in genetics/life sciences."
+    ],
+    "reasoning": "The program explicitly requires applicants to be in a pre-final year of a bachelor's or master's degree program and to be interested in genetics/life sciences. The candidate is a working professional who graduated with a BSc in 2021 and is not currently enrolled in any degree program, nor is there evidence of interest in genetics. These are hard blockers.",
+    "id": "14ffefd65bdf6ac9",
+    "first_seen": "2026-12-22T12:43:16.212753+00:00",
+    "last_updated": "2026-12-22T12:43:16.212771+00:00"
+  },
+  "f5fc64683f90d331": {
+    "url": "https://www.opportunitiesforafricans.com/the-2027-unesco-prize-for-global-citizenship-education/",
+    "title": "The 2027 UNESCO Prize for Global Citizenship Education (50,000 USD)",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The page lists a UNESCO prize that is not documented on UNESCO’s official website, and provides only a generic aggregator email without a direct link to an official UNESCO announcement. No application fee is mentioned, but the lack of verifiable official sources makes the legitimacy indeterminate.",
+    "id": "f5fc64683f90d331",
+    "first_seen": "2026-12-22T12:43:54.447454+00:00",
+    "last_updated": "2026-12-22T12:43:54.447472+00:00"
+  },
+  "b83809d0a65ae608": {
+    "url": "https://www.opportunitiesforafricans.com/the-unidir-women-in-ai-bootcamp-2027/",
+    "title": "The UNIDIR Women in AI Bootcamp 2027: Nairobi edition for women diplomats and government representatives.",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Verification of diplomatic or government representative status",
+      "Official proof of English proficiency (certificate not required but may be requested)",
+      "Two recommendation letters, including one from a national government or diplomatic representation"
+    ],
+    "blocking_issues": [
+      "Not a diplomat or government representative (required applicant category)",
+      "Unable to provide a recommendation letter from a national government or diplomatic representation (required supporting document)"
+    ],
+    "addressable_gaps": [
+      "Obtain an official English proficiency proof (e.g., Duolingo or MOI certificate) if needed for the 'strong command of English' criterion",
+      "Secure recommendation letters (one from government) if she could become a government representative"
+    ],
+    "reasoning": "The bootcamp explicitly requires applicants to be women diplomats or government representatives. Gulilat is a working professional with no diplomatic or government role, so she does not meet this core eligibility criterion. Other requirements (UN member state nationality, age, English proficiency) are likely satisfied or addressable, but the role requirement is a hard blocker.",
+    "id": "b83809d0a65ae608",
+    "first_seen": "2026-12-22T12:44:53.448331+00:00",
+    "last_updated": "2026-12-22T12:44:53.448346+00:00"
+  },
+  "0a53e604860f09d3": {
+    "url": "https://www.opportunitiesforafricans.com/the-iom-cmarn-naman-africa-climate-mobility-academy-2027-for-early-career-african-researchers-moshi-tanzania/",
+    "title": "The IOM/CMARN-NAMAN Africa Climate Mobility Academy 2027 for Early-Career African Researchers (Moshi, Tanzania)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Degree level mismatch – program requires a completed Master's or PhD, candidate only has a BSc.",
+      "No affiliation with an African educational or research institution – candidate is a working professional."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program requires applicants to be either (a) postgraduate researchers who have completed a Master's or PhD within the last three years, or (b) early‑career researchers affiliated with a research institute or think‑tank who have completed a PhD. The candidate only holds a BSc and is currently a working professional with no affiliation to an African educational or research institution. Therefore the core eligibility criteria are not met. English proficiency is acceptable and citizenship is not a blocker (Ethiopia is a non‑OECD/DAC country).",
+    "id": "0a53e604860f09d3",
+    "first_seen": "2026-12-22T12:46:20.268587+00:00",
+    "last_updated": "2026-12-22T12:46:20.268605+00:00"
+  },
+  "f7c4538b3c95b053": {
+    "url": "https://opportunitytracker.ug?p=19123",
+    "title": "FULLY REMOTE : Apply for the Refugees International Fellowship Program 2026–2027  | Opportunity Tracker",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Specific citizenship eligibility for each listed program",
+      "Requirement to be currently enrolled as a student (many master scholarships require enrollment)",
+      "Age limits for each opportunity",
+      "Degree level requirements (some fellowships require a master's or PhD)",
+      "Specific academic field or research focus criteria"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (Duolingo, TOEFL, IELTS) or a Medium of Instruction certificate to satisfy language requirements that many programs impose."
+    ],
+    "reasoning": "The page lists multiple scholarships, fellowships, and programs but does not provide specific eligibility criteria for any single opportunity. Without explicit requirements (e.g., citizenship restrictions, student status, age limits, degree level), we cannot confirm whether the candidate meets them. Therefore a decision‑relevant criterion could potentially exclude the candidate, making the eligibility uncertain.",
+    "id": "f7c4538b3c95b053",
+    "first_seen": "2026-12-22T12:46:51.925993+00:00",
+    "last_updated": "2026-12-22T12:46:51.926011+00:00"
+  },
+  "f4203e7b3c08c5c0": {
+    "url": "https://protax.co.in/grants/parivartan-startup-grants-incubator-rfp-fy-2026-27-hdfc-bank-csr",
+    "title": "HDFC Bank Parivartan Startup Grants 2026, 27, Incubator RFP",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not a startup incubation centre or CSR‑eligible entity (hard blocker)",
+      "Not an Indian legal entity; lacks 12A, 80G, CSR‑Form‑1, NGO Darpan registrations (hard blocker)",
+      "No audited financial statements for three years (hard blocker)",
+      "No government agency affiliation required by the program (hard blocker)"
+    ],
+    "addressable_gaps": [
+      "Could potentially establish an Indian-incorporated incubator and obtain the required registrations, but this is beyond the current profile"
+    ],
+    "reasoning": "The program explicitly requires applicants to be a startup incubation centre or CSR‑eligible entity under Schedule VII of the Indian Companies Act, recognised by a government agency, and to hold Indian statutory registrations (12A, 80G, CSR‑Form‑1, NGO Darpan) plus audited financials. The candidate is an individual Ethiopian professional, not an Indian-incorporated incubator or CSR‑eligible entity, and does not possess any of the required registrations or financial documents.",
+    "id": "f4203e7b3c08c5c0",
+    "first_seen": "2026-12-22T12:48:34.949534+00:00",
+    "last_updated": "2026-12-22T12:48:34.949550+00:00"
   }
 }
