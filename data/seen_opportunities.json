@@ -29909,5 +29909,245 @@
     "id": "f4203e7b3c08c5c0",
     "first_seen": "2026-12-22T12:48:34.949534+00:00",
     "last_updated": "2026-12-22T12:48:34.949550+00:00"
+  },
+  "8e5c3dda328ac96a": {
+    "url": "https://worldscholarship.net/rotary-peace-fellowship-2026-2027-fully-funded-global-leadership-program",
+    "title": "Rotary Peace Fellowship 2026–2027 | Fully Funded - World Scholarship",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Explicit English language proficiency requirement.",
+      "Requirement for nomination by a Rotary club or sponsor.",
+      "Age limit specification.",
+      "Citizenship or residency restrictions, if any.",
+      "Specific degree level requirement (e.g., must hold a bachelor's degree)."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (e.g., IELTS, TOEFL, Duolingo) if required.",
+      "Secure a nomination from a Rotary club, if the fellowship requires it."
+    ],
+    "reasoning": "The program description does not list explicit eligibility criteria such as required English proficiency scores, nomination by a Rotary club, age limits, or citizenship restrictions. While the candidate meets likely implicit criteria (bachelor's degree, professional experience, age 27), these cannot be confirmed from the provided text, creating uncertainty.",
+    "id": "8e5c3dda328ac96a",
+    "first_seen": "2026-12-23T12:04:27.965915+00:00",
+    "last_updated": "2026-12-23T12:04:27.965932+00:00"
+  },
+  "0ab894c3a1631bc3": {
+    "url": "https://opportunitiescorners.com/dubai-business-associates-program-2027/",
+    "title": "Dubai Business Associates Program 2027 (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The page provides no official program website or verifiable sponsor information; the only contact is a generic Gmail address and the claimed patronage of Sheikh Mohammed bin Rashid cannot be confirmed. While no fees are mentioned, the lack of institutional backing and official links raises doubts about authenticity.",
+    "id": "0ab894c3a1631bc3",
+    "first_seen": "2026-12-23T12:04:43.120918+00:00",
+    "last_updated": "2026-12-23T12:04:43.120933+00:00"
+  },
+  "2dd28d9631dc1475": {
+    "url": "https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/",
+    "title": "The National Treasury Graduate Internship Programme 2027 for Young South African graduates (24 months)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Citizenship requirement: only South African citizens are eligible (candidate is Ethiopian).",
+      "Field of study requirement: Psychology is not listed among the eligible disciplines."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly states that only South African citizens may apply. The candidate is an Ethiopian national, which is a hard blocker. Additionally, eligible fields of study are listed (e.g., Accounting, Economics, IT, Law, etc.) and Psychology is not among them, creating another hard blocker. Therefore the candidate does not meet the core eligibility criteria.",
+    "id": "2dd28d9631dc1475",
+    "first_seen": "2026-12-23T12:05:44.357399+00:00",
+    "last_updated": "2026-12-23T12:05:44.357417+00:00"
+  },
+  "678e6c04a1aafc04": {
+    "url": "https://www.opportunitiesforafricans.com/the-uac-chemical-and-allied-products-plc-cap-management-trainee-programme-2027-for-young-nigerian-graduates/",
+    "title": "The UAC Chemical and Allied Products PLC (CAP) Management Trainee Programme 2027 for young Nigerian graduates.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Degree classification (Second Class Upper) not verified"
+    ],
+    "blocking_issues": [
+      "Nationality not Nigerian",
+      "Age exceeds limit (27 > 26)",
+      "NYSC requirement not met (non‑Nigerian)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly states it is for \"young Nigerian graduates\" and requires applicants to be not older than 26 years as of April 2027 and to have completed NYSC. The candidate is Ethiopian, 27 years old, and has no NYSC experience, which are hard blockers.",
+    "id": "678e6c04a1aafc04",
+    "first_seen": "2026-12-23T12:06:34.501556+00:00",
+    "last_updated": "2026-12-23T12:06:34.501573+00:00"
+  },
+  "f237f816c771bbf9": {
+    "url": "https://www.opportunitiesforafricans.com/the-sasol-women-in-mining-incubator-programme-2027-for-south-african-entrepreneurs/",
+    "title": "The Sasol Women In Mining Incubator Programme 2027 for South African Entrepreneurs",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Evidence of a registered company operating ≥6 months with R250K revenue",
+      "Proof of tax compliance",
+      "Confirmation of majority female ownership and active leadership"
+    ],
+    "blocking_issues": [
+      "Not a South African citizen (required by programme)",
+      "No registered mining company based in South Africa (required by programme)",
+      "Business sector and location not verified as mining in South Africa"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly requires individual applicants to be South African citizens and to own a mining business that is registered and operating in South Africa. The candidate is an Ethiopian national residing in Laos with no indication of South African citizenship or a South African mining company.",
+    "id": "f237f816c771bbf9",
+    "first_seen": "2026-12-23T12:07:34.928016+00:00",
+    "last_updated": "2026-12-23T12:07:34.928034+00:00"
+  },
+  "c0679d038bd30ff0": {
+    "url": "https://msmeafricaonline.com/call-for-applications-iki-small-grants-2027-up-to-e200000-in-grants",
+    "title": "Call for Applications: IKI Small Grants 2027 ( Up to €200,000 in Grants) - MSME Africa",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Must be a legally registered organisation; individuals are excluded"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The IKI Small Grants programme explicitly states that \"Government institutions, individuals and consortia are not eligible to apply\" and that only registered nonprofit, NGOs, civil society, community‑based organisations or private companies implementing nonprofit projects may apply. The candidate is an individual professional and does not represent a legally registered organisation, nor meets the organisational criteria (registration, three‑year operation, revenue range, accounting capacity). Therefore the candidate is ineligible.",
+    "id": "c0679d038bd30ff0",
+    "first_seen": "2026-12-23T12:08:38.037613+00:00",
+    "last_updated": "2026-12-23T12:08:38.037628+00:00"
+  },
+  "f160f3148d552a58": {
+    "url": "https://www.opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027/",
+    "title": "The Access Bank Entry-Level Graduate Trainee Program (ELTP Retail) 2027 for young Nigerian graduates.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Degree classification (Second-Class Lower Division) not stated"
+    ],
+    "blocking_issues": [
+      "Must reside in or be eligible to work in Nigeria",
+      "Must have completed NYSC"
+    ],
+    "addressable_gaps": [
+      "Provide proof of meeting the Second-Class Lower Division degree requirement",
+      "Confirm access to a personal laptop and reliable internet"
+    ],
+    "reasoning": "The program explicitly requires applicants to reside in or be eligible to work in Nigeria and to have completed the Nigerian National Youth Service Corps (NYSC). The candidate is an Ethiopian national residing in Laos and has no indication of Nigerian residency or NYSC completion, which are hard blockers. Additionally, the required degree classification (Second-Class Lower Division) is not verified, but the nationality and NYSC requirements alone make the candidate ineligible.",
+    "id": "f160f3148d552a58",
+    "first_seen": "2026-12-23T12:09:29.230138+00:00",
+    "last_updated": "2026-12-23T12:09:29.230157+00:00"
+  },
+  "820924e9068937aa": {
+    "url": "https://www.africaeuropeinnovation.net/funding-opportunity/international-climate-initiative-iki-large-grants-2026",
+    "title": "International Climate Initiative (IKI) Large Grants 2026 – Africa-Europe Innovation Platform",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Specific eligible countries (not yet published)",
+      "Consortium composition rules",
+      "Detailed project eligibility criteria"
+    ],
+    "blocking_issues": [
+      "Applicant must be an organisation; candidate is an individual"
+    ],
+    "addressable_gaps": [
+      "Candidate could establish or join an eligible organisation/consortium to apply"
+    ],
+    "reasoning": "The IKI Large Grants call explicitly states that \"organisations\" are the intended applicants. The candidate is an individual working professional, not an organisation, which is a hard eligibility blocker. While the candidate’s nationality (Ethiopian) and residence in a developing country likely meet geographic criteria, the lack of organisational status prevents eligibility. Detailed eligibility criteria (e.g., specific eligible countries, consortium rules) are not yet published, but the primary requirement of being an organisation is already unmet.",
+    "id": "820924e9068937aa",
+    "first_seen": "2026-12-23T12:10:18.691433+00:00",
+    "last_updated": "2026-12-23T12:10:18.691453+00:00"
+  },
+  "9ebdb7cacb47f194": {
+    "url": "https://www.facebook.com/grokacademy/posts/-calling-all-young-programmers-the-2026-wisetech-global-programming-competition-/1638924798237572",
+    "title": "Grok Academy - 📣 Calling All Young Programmers! 📣 The...",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The post does not request any payment or personal financial information, which reduces scam likelihood, but there is no verifiable link to an official WiseTech Global competition page or clear evidence of partnership, making legitimacy uncertain.",
+    "id": "9ebdb7cacb47f194",
+    "first_seen": "2026-12-23T12:10:32.712957+00:00",
+    "last_updated": "2026-12-23T12:10:32.712975+00:00"
+  },
+  "21dd3e34e1635346": {
+    "url": "https://www.for9a.com/en/opportunity/fully-funded-global-leadership-program-by-the-asia-foundation-2026",
+    "title": "Fully Funded Global Leadership Program by The Asia…",
+    "status": "closed",
+    "deadline": null,
+    "id": "21dd3e34e1635346",
+    "first_seen": "2026-12-23T12:10:43.027020+00:00",
+    "last_updated": "2026-12-23T12:10:43.027035+00:00"
+  },
+  "d0d34aa4fb6c92cf": {
+    "url": "https://msmeafricaonline.com/call-for-applications-aspire-leaders-program-2026-cohort-4-fully-funded-global-leadership-fellowship",
+    "title": "Call for Applications: Aspire Leaders Program 2026 (Cohort 4) – Fully - MSME Africa",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Verification of limited‑income background or first‑generation university attendance"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide documentation proving limited‑income background or first‑generation university status",
+      "Optional: obtain an English proficiency certificate (e.g., Duolingo, MOI) to strengthen the application"
+    ],
+    "reasoning": "The candidate meets the age (27) and degree (BSc graduate) requirements, and there is no nationality restriction. However, the program requires applicants to be either from a limited‑income background or be a first‑generation university student. The candidate’s profile does not provide evidence for either condition, so we cannot confirm this essential eligibility criterion.",
+    "id": "d0d34aa4fb6c92cf",
+    "first_seen": "2026-12-23T12:11:40.019276+00:00",
+    "last_updated": "2026-12-23T12:11:40.019296+00:00"
+  },
+  "6a620345ed53f1c8": {
+    "url": "https://opportunitiesforyouth.org/2026/05/13/call-for-applications-fully-sponsored-mcgill-university-online-graduate-certificate-in-health-data-analytics-for-ghanaian-students-and-professionals-2026-2027",
+    "title": "Call for Applications: Fully Sponsored McGill University Online Graduate Certificate in Health Data Analytics for Ghanaian Students and Professionals (2026–2027) - Opportunities for Youth",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Field relevance: program prefers background in quantitative or science-related fields (candidate's degree is Psychology, not listed)",
+      "English proficiency proof (no IELTS/TOEFL, but could obtain Duolingo or MOI certificate)"
+    ],
+    "blocking_issues": [
+      "Hard blocker: Must be a resident of Ghana (candidate is Ethiopian, residing in Laos)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly states that applicants must be residents of Ghana. The candidate is an Ethiopian national residing in Laos, which does not meet this nationality/residency requirement. Therefore the candidate is ineligible regardless of other qualifications.",
+    "id": "6a620345ed53f1c8",
+    "first_seen": "2026-12-23T12:13:01.365990+00:00",
+    "last_updated": "2026-12-23T12:13:01.366008+00:00"
+  },
+  "391466d2485f804e": {
+    "url": "https://www.undp.org/turkmenistan/press-releases/undp-and-winrock-international-launch-digital-skills-and-entrepreneurship-programme-turkmenistan",
+    "title": "UNDP and Winrock International Launch Digital Skills and Entrepreneurship Programme in Turkmenistan | United Nations Development Programme",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Nationality eligibility (whether Turkmen citizens or other nationals are allowed)",
+      "Age limit (if any)",
+      "Student status requirement (must be currently enrolled or not)",
+      "Minimum education level or degree requirement",
+      "English language proficiency requirement"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [],
+    "reasoning": "The programme description provides no explicit eligibility criteria (e.g., nationality, age limit, student status, degree level, English proficiency). Because we cannot verify whether the candidate meets any required but unstated conditions, we cannot confirm eligibility nor identify a definite blocker.",
+    "id": "391466d2485f804e",
+    "first_seen": "2026-12-23T12:13:28.427351+00:00",
+    "last_updated": "2026-12-23T12:13:28.427374+00:00"
+  },
+  "7597df4c18c8d48a": {
+    "url": "https://www.kemi.se/en/international-cooperation/support-for-chemicals-control/international-training-programme-itp",
+    "title": "International Training Programme (ITP) - Kemikalieinspektionen",
+    "status": "closed",
+    "deadline": "2026-11-15",
+    "id": "7597df4c18c8d48a",
+    "first_seen": "2026-12-23T12:13:54.836198+00:00",
+    "last_updated": "2026-12-23T12:13:54.836214+00:00"
   }
 }

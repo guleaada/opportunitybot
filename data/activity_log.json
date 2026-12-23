@@ -1,189 +1,5 @@
 [
   {
-    "at": "2026-11-24T15:55:20.649783+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
-  },
-  {
-    "at": "2026-11-24T15:58:07.533452+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.eastwestcenter.org/apply/east-west-center-graduate-degree-fellowship-apply-now: 403"
-  },
-  {
-    "at": "2026-11-24T16:00:37.542670+00:00",
-    "kind": "scan_complete",
-    "message": "daily scan finished",
-    "matches": 0,
-    "stats": {
-      "discovered": 277,
-      "already_seen": 91,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 1,
-      "ineligible": 12,
-      "closed": 1,
-      "deep_analyzed": 0,
-      "scored_high": 0,
-      "eligibility_demoted": 1,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 1,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 55
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 285,
-          "after_dedupe": 277
-        }
-      },
-      "signal_rescued": 3,
-      "deduped": 0
-    }
-  },
-  {
-    "at": "2026-11-24T16:00:37.545907+00:00",
-    "kind": "run",
-    "mode": "scan",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 277,
-      "already_seen": 91,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 1,
-      "ineligible": 12,
-      "closed": 1,
-      "deep_analyzed": 0,
-      "scored_high": 0,
-      "eligibility_demoted": 1,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 1,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 55
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 285,
-          "after_dedupe": 277
-        }
-      },
-      "signal_rescued": 3,
-      "deduped": 0,
-      "matches": 0
-    }
-  },
-  {
-    "at": "2026-11-25T15:21:50.134310+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://opportunitiesforyouth.org/2026/08/19/getty-conservation-guest-scholars-program-2026-fully-funded-three-month-research-opportunity-for-cultural-heritage-conservation-professionals/: 403"
-  },
-  {
-    "at": "2026-11-25T15:22:22.629115+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://opportunitiesforyouth.org/2026/08/19/2027-mohamed-ali-foundation-fellowship-at-durham-university/: 403"
-  },
-  {
-    "at": "2026-11-25T15:22:24.389555+00:00",
-    "kind": "run",
-    "mode": "watchlist",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 0,
-      "already_seen": 0,
-      "known_scam": 0,
-      "fetch_failed": 2,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 0,
-      "ineligible": 1,
-      "closed": 1,
-      "deep_analyzed": 0,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 0,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "signal_rescued": 1,
-      "reopened": 4,
-      "matches": 0
-    }
-  },
-  {
-    "at": "2026-11-25T15:22:24.588660+00:00",
-    "kind": "scan_start",
-    "message": "daily scan started"
-  },
-  {
-    "at": "2026-11-25T15:29:37.936647+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
-  },
-  {
-    "at": "2026-11-25T15:35:58.751161+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/scholarcorner/posts/5-fully-funded-leadership-programs-in-the-usa-2027-no-application-feewant-to-tra/1623115629856038: 400"
-  },
-  {
     "at": "2026-11-25T15:39:47.421968+00:00",
     "kind": "scan_complete",
     "message": "daily scan finished",
@@ -4684,6 +4500,171 @@
         }
       },
       "signal_rescued": 3,
+      "deduped": 0,
+      "matches": 0
+    }
+  },
+  {
+    "at": "2026-12-23T12:02:18.728983+00:00",
+    "kind": "run",
+    "mode": "watchlist",
+    "environment": "github_actions",
+    "stats": {
+      "reopened": 0
+    }
+  },
+  {
+    "at": "2026-12-23T12:02:18.929209+00:00",
+    "kind": "scan_start",
+    "message": "daily scan started"
+  },
+  {
+    "at": "2026-12-23T12:04:25.147242+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://worldscholarship.net/rotary-peace-fellowship-2026-2027-fully-funded-global-leadership-program: HTTPSConnectionPool(host='worldscholarship.net', port=443): Max retries exceeded with url: /rotary-peace-fellowship-2026-2027-fully-funded-global-leadership-program (Caused by NewConnectionError(\"HTTPSConnection(host='worldscholarship.net', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  },
+  {
+    "at": "2026-12-23T12:08:00.025838+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+    "at": "2026-12-23T12:10:18.904619+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.facebook.com/grokacademy/posts/-calling-all-young-programmers-the-2026-wisetech-global-programming-competition-/1638924798237572: 400"
+  },
+  {
+    "at": "2026-12-23T12:10:32.816282+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.for9a.com/en/opportunity/fully-funded-global-leadership-program-by-the-asia-foundation-2026: 403"
+  },
+  {
+    "at": "2026-12-23T12:13:01.462120+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.undp.org/turkmenistan/press-releases/undp-and-winrock-international-launch-digital-skills-and-entrepreneurship-programme-turkmenistan: 403"
+  },
+  {
+    "at": "2026-12-23T12:13:53.833213+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.kemi.se/en/international-cooperation/support-for-chemicals-control/international-training-programme-itp: HTTPSConnectionPool(host='www.kemi.se', port=443): Max retries exceeded with url: /en/international-cooperation/support-for-chemicals-control/international-training-programme-itp (Caused by NewConnectionError(\"HTTPSConnection(host='www.kemi.se', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  },
+  {
+    "at": "2026-12-23T12:13:56.674237+00:00",
+    "kind": "scan_complete",
+    "message": "daily scan finished",
+    "matches": 0,
+    "stats": {
+      "discovered": 275,
+      "already_seen": 70,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 1,
+      "legit_unknown": 1,
+      "ineligible": 10,
+      "closed": 2,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 5,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 52
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 282,
+          "after_dedupe": 275
+        }
+      },
+      "signal_rescued": 9,
+      "deduped": 0
+    }
+  },
+  {
+    "at": "2026-12-23T12:13:56.677774+00:00",
+    "kind": "run",
+    "mode": "scan",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 275,
+      "already_seen": 70,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 1,
+      "legit_unknown": 1,
+      "ineligible": 10,
+      "closed": 2,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 5,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 52
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 282,
+          "after_dedupe": 275
+        }
+      },
+      "signal_rescued": 9,
       "deduped": 0,
       "matches": 0
     }

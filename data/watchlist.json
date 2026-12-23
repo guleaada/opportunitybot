@@ -2030,7 +2030,8 @@
     "last_known_deadline": "2026-09-21",
     "reason": "closed at discovery; likely annual",
     "id": "549089c028ba67d1",
-    "added": "2026-12-19T10:36:06.899937+00:00"
+    "added": "2026-12-23T12:01:46.562833+00:00",
+    "last_checked": "2026-12-23T12:01:46.562017"
   },
   "48964220065044fc": {
     "url": "https://artswestchester.org/artist-opportunities/2027-alexander-rutsch-award-for-painting-open-call-for-submissions",
@@ -2038,7 +2039,8 @@
     "last_known_deadline": "2026-12-13",
     "reason": "closed at discovery; likely annual",
     "id": "48964220065044fc",
-    "added": "2026-12-19T10:36:27.828978+00:00"
+    "added": "2026-12-23T12:01:48.249563+00:00",
+    "last_checked": "2026-12-23T12:01:48.248746"
   },
   "b7a4746ff16dd8aa": {
     "url": "https://www.careershelpdesk.com/oecd-research-fellowship-2027",
@@ -2046,7 +2048,8 @@
     "last_known_deadline": "2026-09-10",
     "reason": "closed at discovery; likely annual",
     "id": "b7a4746ff16dd8aa",
-    "added": "2026-12-19T10:37:11.725648+00:00"
+    "added": "2026-12-23T12:01:50.569174+00:00",
+    "last_checked": "2026-12-23T12:01:50.568352"
   },
   "3251f796e9cf66ab": {
     "url": "https://scholarwaka.com/kaad-scholarships-in-germany",
@@ -2054,7 +2057,8 @@
     "last_known_deadline": "2026-06-30",
     "reason": "closed at discovery; likely annual",
     "id": "3251f796e9cf66ab",
-    "added": "2026-12-19T10:39:45.909539+00:00"
+    "added": "2026-12-23T12:01:52.943505+00:00",
+    "last_checked": "2026-12-23T12:01:52.942549"
   },
   "f2a03f503a7e0ca3": {
     "url": "https://www.afterschoolafrica.com/51618/220-fully-funded-ares-masters-and-training-scholarships-in-belgium-2021-2022-for-developing-countries",
@@ -2062,7 +2066,8 @@
     "last_known_deadline": "2026-09-18",
     "reason": "closed at discovery; likely annual",
     "id": "f2a03f503a7e0ca3",
-    "added": "2026-12-19T10:40:11.956176+00:00"
+    "added": "2026-12-23T12:01:53.981294+00:00",
+    "last_checked": "2026-12-23T12:01:53.980381"
   },
   "21e1215dd6b2d37f": {
     "url": "https://www.grantoraglobal.com/post/grants-for-african-ngos",
@@ -2140,9 +2145,10 @@
     "title": "Fully Funded Global Leadership Program by The Asia…",
     "retry_analysis": true,
     "snippet": "# Fully Funded Global Leadership Program by The Asia Foundation 2026\n## Applications for this opportunity are closed\n- Global UGRAD Cultural Exchange Programme with Travel and Accommodation Costs Covered Global UGRADDeadline: 11 January 2027\n- Fully Funded Cultural Exchange Opportunity in the USA Hansen Leadership InstituteDeadline: 15 January 2027\n- Fully Funded Cultural Exchange Opportunity in the United States Hansen Leadership InstituteDeadline: 15 December 2026 [...] \n- Fully Funded Travel Opportunity to the United States with a USD 15,000 Cash Prize Villa AlbertineDeadline: 21 January 2027\n- Cultural Exchange Opportunity in the United States for Libyan Teachers U.S. Embassy LibyaDeadline: 27 December 2026\n- Fully Funded Hansen Leadership Institute 2027 Program in the United States Hansen Leadership InstituteDeadline: 15 January 2027\nBrowse all open opportunities in this category",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "reason": "closed at discovery; likely annual",
     "id": "21dd3e34e1635346",
-    "added": "2026-12-20T10:56:15.562540+00:00"
+    "added": "2026-12-23T12:10:43.053901+00:00",
+    "last_known_deadline": null
   },
   "0137dc01c619f0e8": {
     "url": "https://opportunity-universe.com/en/type/training",
@@ -2223,5 +2229,13 @@
     "reason": "legitimacy check returned an unparseable reply; retry on a later run",
     "id": "43cd7a5597d397e0",
     "added": "2026-12-21T13:11:16.465617+00:00"
+  },
+  "7597df4c18c8d48a": {
+    "url": "https://www.kemi.se/en/international-cooperation/support-for-chemicals-control/international-training-programme-itp",
+    "title": "International Training Programme (ITP) - Kemikalieinspektionen",
+    "last_known_deadline": "2026-11-15",
+    "reason": "closed at discovery; likely annual",
+    "id": "7597df4c18c8d48a",
+    "added": "2026-12-23T12:13:54.863722+00:00"
   }
 }
