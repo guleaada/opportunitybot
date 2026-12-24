@@ -29776,24 +29776,26 @@
     "model_eligibility_status": "CONFIRMED_INELIGIBLE",
     "missing_requirements": [],
     "blocking_issues": [
-      "Applicant is an individual, not an African NGO or registered community organization (hard blocker)."
+      "Hard blocker: applicant is not an African NGO (individual applicant)."
     ],
-    "addressable_gaps": [],
-    "reasoning": "The program explicitly states that only African NGOs, community groups, or youth‑led organisations can apply. It does not fund individuals. Gulilat is a working professional and not the legal entity of an NGO, so she does not meet the core eligibility criterion.",
+    "addressable_gaps": [
+      "Candidate could potentially establish a registered NGO, but that is beyond the scope of the current application."
+    ],
+    "reasoning": "The program explicitly states that only African NGOs (registered organisations) can apply. The candidate is an individual professional, not an NGO, and the eligibility criteria do not include individuals. Therefore the candidate cannot meet the core requirement.",
     "id": "21e1215dd6b2d37f",
     "first_seen": "2026-12-22T12:41:04.422276+00:00",
-    "last_updated": "2026-12-22T12:41:04.422294+00:00"
+    "last_updated": "2026-12-24T12:11:35.100165+00:00"
   },
   "ae005f70868036e1": {
     "url": "https://opportunities247.org/unesco-fellowship-2026-2027-fully-funded",
     "title": "UNESCO Fellowship 2026–2027 Fully Funded Global Research + Stipend. Apply Now!",
-    "status": "legitimacy_unknown",
-    "credibility_status": "NEEDS_VERIFICATION",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
     "source_tier": "TIER_4",
-    "reasoning": "The page contains no request for payment, personal email addresses, or pressure tactics, which are common scam indicators. However, it provides only generic information, lacks a direct link to an official UNESCO call, and uses a third‑party email (admin@opportunities247.org), making it impossible to verify that a specific UNESCO Fellowship 2026‑2027 exists as described.",
+    "reasoning": "The page uses generic, marketing‑heavy language, provides only a non‑official contact (admin@opportunities247.org) and no direct UNESCO website link, which makes it hard to verify the program’s existence. While no fee is mentioned, the lack of official UNESCO branding or concrete application details raises doubts about legitimacy.",
     "id": "ae005f70868036e1",
     "first_seen": "2026-12-22T12:42:03.449602+00:00",
-    "last_updated": "2026-12-22T12:42:03.449618+00:00"
+    "last_updated": "2026-12-24T12:12:39.528734+00:00"
   },
   "14ffefd65bdf6ac9": {
     "url": "https://opportunitiescorners.com/nig-summer-internship-2027/",
@@ -29803,17 +29805,14 @@
     "model_eligibility_status": "CONFIRMED_INELIGIBLE",
     "missing_requirements": [],
     "blocking_issues": [
-      "Must be a current student in a pre‑final year of a bachelor's or master's program (candidate is a graduate professional).",
-      "Must show interest in genetics and related life‑science fields (not demonstrated)."
+      "Must be enrolled in a pre-final year of a degree program (candidate is not a student)",
+      "Must show interest in genetics/life sciences (not demonstrated)"
     ],
-    "addressable_gaps": [
-      "Candidate could enroll in a degree program to meet the student status requirement.",
-      "Candidate could provide a statement of interest in genetics/life sciences."
-    ],
-    "reasoning": "The program explicitly requires applicants to be in a pre-final year of a bachelor's or master's degree program and to be interested in genetics/life sciences. The candidate is a working professional who graduated with a BSc in 2021 and is not currently enrolled in any degree program, nor is there evidence of interest in genetics. These are hard blockers.",
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly requires applicants to be in a pre-final year of a bachelor's or master's degree program. Gulilat is a working professional who graduated with a BSc in 2021 and is not currently enrolled in any degree program, which directly violates this requirement. Additionally, the program asks for demonstrated interest in genetics and life sciences, which is not evidenced in the candidate profile.",
     "id": "14ffefd65bdf6ac9",
     "first_seen": "2026-12-22T12:43:16.212753+00:00",
-    "last_updated": "2026-12-22T12:43:16.212771+00:00"
+    "last_updated": "2026-12-24T12:19:40.374537+00:00"
   },
   "f5fc64683f90d331": {
     "url": "https://www.opportunitiesforafricans.com/the-2027-unesco-prize-for-global-citizenship-education/",
@@ -30149,5 +30148,205 @@
     "id": "7597df4c18c8d48a",
     "first_seen": "2026-12-23T12:13:54.836198+00:00",
     "last_updated": "2026-12-23T12:13:54.836214+00:00"
+  },
+  "f76960fc85d2661c": {
+    "url": "https://scholarshipbob.com/fully-funded",
+    "title": "Fully Funded Scholarships for International Students 2026 - 2027 | ScholarshipBob",
+    "status": "analyzed",
+    "score": 4.7,
+    "category": null,
+    "official_url": "https://scholarshipbob.com/fully-funded",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [],
+    "id": "f76960fc85d2661c",
+    "first_seen": "2026-12-24T12:15:41.170193+00:00",
+    "last_updated": "2026-12-24T12:15:41.170207+00:00"
+  },
+  "9fc41ec157838e4a": {
+    "url": "https://www.globalsouthopportunities.com/2026/12/01/global-198",
+    "title": "Fully Funded Robertson Foundation for Government (RFG) Global Governance Leadership Lab 2027: Apply for the 16-Week Virtual International Leadership Programme - Global South Opportunities",
+    "status": "analyzed",
+    "score": 5.4,
+    "category": null,
+    "official_url": "https://www.globalsouthopportunities.com/2026/12/01/global-198",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-08",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [
+      "Online application form",
+      "Personal and professional background information",
+      "Details of relevant professional experience",
+      "Short written responses",
+      "Statement of interest (motivation for joining)",
+      "Availability and commitment confirmation"
+    ],
+    "id": "9fc41ec157838e4a",
+    "first_seen": "2026-12-24T12:18:26.409893+00:00",
+    "last_updated": "2026-12-24T12:18:26.409908+00:00"
+  },
+  "f35d75372e6a6b7b": {
+    "url": "https://opportunitiescorners.com/global-peace-summit-london-2027/",
+    "title": "Global Peace Summit London 2027 (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing uses a free Gmail address for official contact and provides no verifiable domain for the host organization (Global Peace Chain). The page lacks a direct link to an official summit website and relies on generic aggregator branding, which are common traits of fraudulent fully‑funded summit scams.",
+    "id": "f35d75372e6a6b7b",
+    "first_seen": "2026-12-24T12:21:01.925172+00:00",
+    "last_updated": "2026-12-24T12:21:01.925187+00:00"
+  },
+  "4df96b454a058b1a": {
+    "url": "https://opportunitiescorners.com/tigp-taiwan-international-internship-program-2027/",
+    "title": "TIGP Taiwan International Internship Program 2027 (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing uses a free Gmail address for contact and provides no direct link to an official Academia Sinica or government domain, and the program name (TIGP) is normally associated with a PhD graduate program, not a short‑term internship, suggesting possible misrepresentation.",
+    "id": "4df96b454a058b1a",
+    "first_seen": "2026-12-24T12:21:38.420173+00:00",
+    "last_updated": "2026-12-24T12:21:38.420186+00:00"
+  },
+  "64117d1a5c1de7cb": {
+    "url": "https://artswestchester.org/press-releases/2027-alexander-rutsch-award-for-painting-open-call-for-submissions",
+    "title": "2027 Alexander Rutsch Award For Painting: Open Call For Submissions | ArtsWestchester",
+    "status": "closed",
+    "deadline": "2026-12-13",
+    "id": "64117d1a5c1de7cb",
+    "first_seen": "2026-12-24T12:22:06.867422+00:00",
+    "last_updated": "2026-12-24T12:22:06.867435+00:00"
+  },
+  "fc175d2bf987cc5d": {
+    "url": "https://www.opportunitiesforafricans.com/the-paradigm-initiative-pin20-essay-competition-for-young-africans/",
+    "title": "The Paradigm Initiative PIN@20 Essay Competition for young Africans.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Age outside required 13-18 range",
+      "Nationality/residence not among eligible countries"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The competition explicitly requires entrants to be between 13 and 18 years old and to reside in one of the listed African countries (Nigeria, Senegal, Cameroon, Kenya, Zambia, Zimbabwe). The candidate is 27 years old and is an Ethiopian national living in Laos, which does not meet either the age or the residency/citizenship criteria.",
+    "id": "fc175d2bf987cc5d",
+    "first_seen": "2026-12-24T12:23:00.478171+00:00",
+    "last_updated": "2026-12-24T12:23:00.478187+00:00"
+  },
+  "7a64f33e8f5d656f": {
+    "url": "https://www.linkedin.com/posts/dr-berniceyramdanu_call-for-proposalsafrica-ifi-grant-2026-activity-7447362402108510209-lwlB",
+    "title": "Call for Proposals:Africa IFI Grant 2026:Funding up to £1,500 for Community Projects Opportunity Summary The Africa IFI Grant 2026, offered by the Africa Impact Finance Initiative, is now open for… | Bernice Yram Danu (Ph.D)",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The post describes a small £1,500 grant from the Africa Impact Finance Initiative with clear eligibility criteria and no explicit fee or payment request, which are positive signs. However, the sponsoring organization is not widely recognized, and the application link is a LinkedIn short URL that cannot be verified here, leaving uncertainty about the program’s authenticity.",
+    "id": "7a64f33e8f5d656f",
+    "first_seen": "2026-12-24T12:24:05.362053+00:00",
+    "last_updated": "2026-12-24T12:24:05.362069+00:00"
+  },
+  "614c684fe2402901": {
+    "url": "https://blog.techdella.com/finding-startup-grants-in-africa",
+    "title": "Finding Startup Grants in Africa: A Step-by-Step Guide | TechDella",
+    "status": "closed",
+    "deadline": null,
+    "id": "614c684fe2402901",
+    "first_seen": "2026-12-24T12:24:16.403926+00:00",
+    "last_updated": "2026-12-24T12:24:16.403941+00:00"
+  },
+  "f863960cf3c60c6d": {
+    "url": "https://grantpilot.com.ng",
+    "title": "Grant Pilot — Grants, loans & investors for African entrepreneurs, verified daily",
+    "status": "analyzed",
+    "score": 2.7,
+    "category": "startup_competitions",
+    "official_url": "https://grantpilot.com.ng",
+    "location": null,
+    "remote": null,
+    "deadline": "2026-12-24",
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "f863960cf3c60c6d",
+    "first_seen": "2026-12-24T12:27:48.984131+00:00",
+    "last_updated": "2026-12-24T12:27:48.984147+00:00"
+  },
+  "d52121afc1ccdb81": {
+    "url": "https://www.facebook.com/africaelbowroom/posts/call-for-applications-africa-startup-congress-asc-pitch-competition-20262027afri/1127885013523757",
+    "title": "Africa Elbowroom on Facebook: \"Call For Applications: Africa Startup Congress (ASC) Pitch Competition 2026–2027 African startups ca…\"",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The post is only a Facebook announcement with no link to an official website, sponsor details, or application process, making it impossible to verify the organizer's legitimacy. No fee or payment request is mentioned, but the lack of verifiable information is a red flag.",
+    "id": "d52121afc1ccdb81",
+    "first_seen": "2026-12-24T12:28:08.193225+00:00",
+    "last_updated": "2026-12-24T12:28:08.193240+00:00"
+  },
+  "5b987719c2c740a3": {
+    "url": "https://adigitalboom.com/news/sharjah-sef-pitch-competition-aed-200000-grants",
+    "title": "SEF 2027 Pitch Competition: AED 200,000 Grants, How to Apply",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Startup not registered in the UAE",
+      "Founder not based in the UAE to pitch in person"
+    ],
+    "addressable_gaps": [
+      "Candidate could establish a UAE‑registered company and relocate or appoint a UAE‑based co‑founder to meet the registration and presence requirement"
+    ],
+    "reasoning": "The SEF 2027 Pitch Competition requires the applicant startup to be registered and operating in the UAE, with a founder, co‑founder or senior team member able to pitch in person. The candidate is a working professional based in Vientiane, Laos, with no indication of a UAE‑registered company or presence in the UAE. This directly violates a mandatory eligibility condition.",
+    "id": "5b987719c2c740a3",
+    "first_seen": "2026-12-24T12:29:09.997605+00:00",
+    "last_updated": "2026-12-24T12:29:09.997620+00:00"
+  },
+  "cd528c8c199d38a1": {
+    "url": "https://thegrantindex.com/g/sef-27-pitch-competition-sharjah-entrepreneurship-festival",
+    "title": "SEF 27 Pitch Competition… — grant | TheGrantIndex",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Startup not incorporated in the UAE",
+      "Startup not operating in the UAE",
+      "Candidate not residing in the UAE (required for in‑person pitch)"
+    ],
+    "addressable_gaps": [
+      "Can incorporate a company in the UAE and establish operations there",
+      "Can relocate or arrange to be present in Sharjah for the pitch"
+    ],
+    "reasoning": "The SEF 27 Pitch Competition requires the applicant's startup to be registered and operating in the United Arab Emirates, and the founder must pitch in person in Sharjah. The candidate is based in Vientiane, Laos, and there is no indication of a UAE‑registered company. Therefore the candidate does not meet the location and incorporation requirements, which are hard blockers.",
+    "id": "cd528c8c199d38a1",
+    "first_seen": "2026-12-24T12:30:07.618607+00:00",
+    "last_updated": "2026-12-24T12:30:07.618623+00:00"
+  },
+  "32012aea8d0d24dd": {
+    "url": "https://o3schools.com/franklin-institute-bower-award-prize-for-achievement-in-science",
+    "title": "Franklin Institute Bower Award & Prize For Achievement In Science 2026/2027",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_4",
+    "reasoning": "The page is hosted on a third‑party blog (o3schools.com) and provides a generic email address rather than linking to the official Franklin Institute site; the description mixes scholarship language with a prestigious award, mentions self‑nominations and an application deadline that do not match the real Bower Award process, indicating misinformation.",
+    "id": "32012aea8d0d24dd",
+    "first_seen": "2026-12-24T12:30:48.697592+00:00",
+    "last_updated": "2026-12-24T12:30:48.697608+00:00"
   }
 }
