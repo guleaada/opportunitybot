@@ -30080,13 +30080,13 @@
     "deadline": null,
     "id": "21dd3e34e1635346",
     "first_seen": "2026-12-23T12:10:43.027020+00:00",
-    "last_updated": "2026-12-23T12:10:43.027035+00:00"
+    "last_updated": "2026-12-25T12:00:42.888539+00:00"
   },
   "d0d34aa4fb6c92cf": {
     "url": "https://msmeafricaonline.com/call-for-applications-aspire-leaders-program-2026-cohort-4-fully-funded-global-leadership-fellowship",
     "title": "Call for Applications: Aspire Leaders Program 2026 (Cohort 4) – Fully - MSME Africa",
-    "status": "unknown",
-    "eligibility_status": "UNCERTAIN",
+    "status": "analyzed",
+    "eligibility_status": "PROBABLY_ELIGIBLE",
     "model_eligibility_status": "UNCERTAIN",
     "missing_requirements": [
       "Verification of limited‑income background or first‑generation university attendance"
@@ -30099,7 +30099,19 @@
     "reasoning": "The candidate meets the age (27) and degree (BSc graduate) requirements, and there is no nationality restriction. However, the program requires applicants to be either from a limited‑income background or be a first‑generation university student. The candidate’s profile does not provide evidence for either condition, so we cannot confirm this essential eligibility criterion.",
     "id": "d0d34aa4fb6c92cf",
     "first_seen": "2026-12-23T12:11:40.019276+00:00",
-    "last_updated": "2026-12-23T12:11:40.019296+00:00"
+    "last_updated": "2026-12-25T12:00:31.627889+00:00",
+    "score": 6.7,
+    "category": null,
+    "official_url": "https://msmeafricaonline.com/call-for-applications-aspire-leaders-program-2026-cohort-4-fully-funded-global-leadership-fellowship",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-01-10",
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": []
   },
   "6a620345ed53f1c8": {
     "url": "https://opportunitiesforyouth.org/2026/05/13/call-for-applications-fully-sponsored-mcgill-university-online-graduate-certificate-in-health-data-analytics-for-ghanaian-students-and-professionals-2026-2027",
@@ -30348,5 +30360,217 @@
     "id": "32012aea8d0d24dd",
     "first_seen": "2026-12-24T12:30:48.697592+00:00",
     "last_updated": "2026-12-24T12:30:48.697608+00:00"
+  },
+  "6a3d91cb41b3778c": {
+    "url": "https://www.facebook.com/scholarshipsedge/videos/google-internships-2026-paid-internship-opportunities-for-students-worldwideread/2042360726317391",
+    "title": "Google Internships 2026: Paid Internship Opportunities for Students Worldwide\nRead Details & Apply: https://scholarshipsedge.com/google-internships-program/\nLocation: Multiple locations (USA, Europe, Asia, Remote options)\nHost Organization: Google\nFunding/Benefits: Competitive stipend, housing or relocation support, travel assistance (in some roles), mentorship, real-world projects, networking opportunities, potential full-time offer\nEligibility Criteria: Open to undergraduate, master’s, and PhD students, with a relevant academic background, strong technical or professional skills, English proficiency, and work authorization for the selected location\nApplication Deadline: Varies by role | Scholarships Edge",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The posting links to a third‑party site (scholarshipsedge.com) rather than Google's official careers page, and no fee is mentioned, but there is no direct verification that this is an official Google internship program.",
+    "id": "6a3d91cb41b3778c",
+    "first_seen": "2026-12-25T11:59:01.209186+00:00",
+    "last_updated": "2026-12-25T11:59:01.209198+00:00"
+  },
+  "0137dc01c619f0e8": {
+    "url": "https://opportunity-universe.com/en/type/training",
+    "title": "Training Programmes 2026/2027: 967 Open Training Programmes for International Students · Opportunity Universe",
+    "status": "analyzed",
+    "score": 4.5,
+    "category": null,
+    "official_url": "https://opportunity-universe.com/en/type/training",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "unknown",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [],
+    "id": "0137dc01c619f0e8",
+    "first_seen": "2026-12-25T12:04:09.616569+00:00",
+    "last_updated": "2026-12-25T12:04:09.616580+00:00"
+  },
+  "28504af276e4c713": {
+    "url": "https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027/",
+    "title": "The AIJN Investigative Story Grants and Mentorship Programme 2027 for independent Africa-based media organizations (USD 10,000 grant)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Application must be submitted by a registered independent Africa‑based media organization or a collaborative group of investigative units; individual applicants are explicitly excluded."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The programme explicitly states that the lead applicant must be a registered independent Africa‑based media network/organization (or a collaborative group of investigative units). Applications led by individuals are listed as ineligible. The candidate is an individual professional, not a media organization, thus does not meet the core eligibility criterion.",
+    "id": "28504af276e4c713",
+    "first_seen": "2026-12-25T12:05:33.114314+00:00",
+    "last_updated": "2026-12-25T12:05:33.114328+00:00"
+  },
+  "76a362cf418a8c4a": {
+    "url": "https://opportunitytracker.ug/opportunity/fully-funded-apply-for-the-climate-equity-lab-2026-2027-leadership-programme-on-climate-gender-just-energy-transitions",
+    "title": "FULLY FUNDED : Apply for the Climate Equity Lab 2026–2027 | Leadership Programme on Climate, Gender & Just Energy Transitions | Opportunity Tracker",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Region eligibility: program limited to applicants based in India or Indonesia"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The Climate Equity Lab explicitly limits eligibility to women and gender-diverse leaders *based in India and Indonesia*. The candidate is an Ethiopian national residing in Laos, which does not meet the regional requirement. Therefore the candidate is ineligible regardless of other qualifications.",
+    "id": "76a362cf418a8c4a",
+    "first_seen": "2026-12-25T12:06:18.422259+00:00",
+    "last_updated": "2026-12-25T12:06:18.422270+00:00"
+  },
+  "ce378cb645d28f53": {
+    "url": "https://opportunitiesforyouth.org/2026/08/15/diem-international-training-of-trainers-programme-2026-apply-for-the-international-cultural-heritage-capacity-building-programme",
+    "title": "DIEM International Training of Trainers Programme 2026: Apply for the International Cultural Heritage Capacity-Building Programme - Opportunities for Youth",
+    "status": "closed",
+    "deadline": "2026-08-31",
+    "id": "ce378cb645d28f53",
+    "first_seen": "2026-12-25T12:06:50.600279+00:00",
+    "last_updated": "2026-12-25T12:06:50.600293+00:00"
+  },
+  "add5e067e84dd11e": {
+    "url": "https://www.incorpx.io/grants/parivartan-startup-grants-incubator-rfp-fy-2026-27-hdfc-bank-csr",
+    "title": "HDFC Bank Parivartan Startup Grants 2026–27 – Incubator RFP",
+    "status": "closed",
+    "deadline": "2026-10-24",
+    "id": "add5e067e84dd11e",
+    "first_seen": "2026-12-25T12:07:04.841752+00:00",
+    "last_updated": "2026-12-25T12:07:04.841762+00:00"
+  },
+  "dab401c9e68cc840": {
+    "url": "https://www.linkedin.com/posts/runway-startup-incubator_the-venture-2027-open-call-is-closing-activity-7528387596956106752-H7Xk",
+    "title": "venture 2027 Open Call Closes Soon for Ambitious Startups | RUNWAY Startup Incubator posted on the topic | LinkedIn",
+    "status": "analyzed",
+    "score": 3.3,
+    "category": "incubators",
+    "official_url": "https://www.linkedin.com/posts/runway-startup-incubator_the-venture-2027-open-call-is-closing-activity-7528387596956106752-H7Xk",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "dab401c9e68cc840",
+    "first_seen": "2026-12-25T12:10:28.577056+00:00",
+    "last_updated": "2026-12-25T12:10:28.577066+00:00"
+  },
+  "9cb1ef5bd3328fd9": {
+    "url": "https://www.femaleswitch.com/little_sister_ai_app/tpost/startup-incubators-europe",
+    "title": "Startup Incubators in Europe (2027): 20 Programmes for Early-Stage Founders and How to Apply",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Explicit nationality eligibility (whether non‑EU citizens like Ethiopian nationals are accepted).",
+      "Whether current student enrollment is required for any of the programmes.",
+      "Any age limits imposed by individual incubators.",
+      "Degree level requirements (some may prefer or require a graduate degree)."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (Duolingo, MOI, or IELTS/TOEFL) if required by a specific incubator.",
+      "Prepare a concise startup idea or MVP documentation to satisfy programmes that require an existing project or traction.",
+      "Verify and meet any country‑specific eligibility (e.g., EU citizenship) for individual incubators."
+    ],
+    "reasoning": "The page is a guide to 20 European incubator programmes and does not state a single set of eligibility criteria. Some incubators may restrict applicants by nationality (e.g., EU citizens only), student status, age, or degree level, but these requirements are not disclosed in the text, so we cannot confirm that the candidate meets them. No hard blockers are explicitly mentioned, but the lack of verifiable eligibility details creates uncertainty.",
+    "id": "9cb1ef5bd3328fd9",
+    "first_seen": "2026-12-25T12:12:19.666415+00:00",
+    "last_updated": "2026-12-25T12:12:19.666436+00:00"
+  },
+  "9bb0d4e8ff21a223": {
+    "url": "https://www.startupgrantsindia.com/providers/ghrtbi-nagpur",
+    "title": "G.H. Raisoni Technology Business Incubator Foundation (GHRTBI) — Programs & How to Apply | Startup Grants India",
+    "status": "closed",
+    "deadline": null,
+    "id": "9bb0d4e8ff21a223",
+    "first_seen": "2026-12-25T12:12:37.379090+00:00",
+    "last_updated": "2026-12-25T12:12:37.379107+00:00"
+  },
+  "beb569b4a0f1dd2c": {
+    "url": "https://grantedai.com/grants/2027-global-learning-challenge-mit-solve-765f9a7a",
+    "title": "2027 Global Learning Challenge (2026) | Granted AI",
+    "status": "closed",
+    "deadline": null,
+    "id": "beb569b4a0f1dd2c",
+    "first_seen": "2026-12-25T12:13:16.005316+00:00",
+    "last_updated": "2026-12-25T12:13:16.005329+00:00"
+  },
+  "a028c408e7833a16": {
+    "url": "https://grants.watch/programs/ai-boost-ai-challenge-competition",
+    "title": "AI-BOOST AI Challenge Competition · grants.watch",
+    "status": "closed",
+    "deadline": null,
+    "id": "a028c408e7833a16",
+    "first_seen": "2026-12-25T12:13:43.451886+00:00",
+    "last_updated": "2026-12-25T12:13:43.451899+00:00"
+  },
+  "cf49ed571cd208c7": {
+    "url": "https://www.facebook.com/InnovationBridge/posts/open-call-build-with-gemini-xprize-launches-2-million-global-ai-venture-challeng/1460945936069507",
+    "title": "Innovation Bridge Portal on Facebook: \"OPEN CALL | Build with Gemini XPRIZE Launches $2 Million Global AI Venture Challenge What if a hacka…\"",
+    "status": "closed",
+    "deadline": "2026-08-17",
+    "id": "cf49ed571cd208c7",
+    "first_seen": "2026-12-25T12:13:54.686499+00:00",
+    "last_updated": "2026-12-25T12:13:54.686515+00:00"
+  },
+  "cf6375cbe1b45c6b": {
+    "url": "https://jobs4bw.com/10-remote-jobs-websites-less-competition-2026",
+    "title": "10 Remote Job Websites With Less Competition in 2026 [Worldwide Hiring]",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The URL displays only a verification placeholder ('One moment, please... Please wait while your request is being verified') with no actual content to evaluate. Without substantive information, we cannot determine if the site is legitimate or a scam.",
+    "id": "cf6375cbe1b45c6b",
+    "first_seen": "2026-12-25T12:14:08.008734+00:00",
+    "last_updated": "2026-12-25T12:14:08.008746+00:00"
+  },
+  "8a6c349c1a6d3813": {
+    "url": "https://www.remotejobslibrary.com/guides/best-remote-job-boards-worldwide-2026",
+    "title": "Best Remote Job Boards for Worldwide Applicants (2026) | Remote Jobs Library",
+    "status": "analyzed",
+    "score": 2.1,
+    "category": "remote_jobs",
+    "official_url": "https://www.remotejobslibrary.com/guides/best-remote-job-boards-worldwide-2026",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "none",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "8a6c349c1a6d3813",
+    "first_seen": "2026-12-25T12:15:45.507300+00:00",
+    "last_updated": "2026-12-25T12:15:45.507311+00:00"
+  },
+  "868ca09012b2a00e": {
+    "url": "https://hirelanz.com/remote-jobs-hiring-worldwide",
+    "title": "Remote Jobs Hiring Worldwide: Real Wins and Costly Traps in 2026 - Hire Lanz",
+    "status": "filtered_out",
+    "reason": "The text describes remote job resources, not a scholarship or funded program.",
+    "id": "868ca09012b2a00e",
+    "first_seen": "2026-12-25T12:15:51.201193+00:00",
+    "last_updated": "2026-12-25T12:15:51.201204+00:00"
+  },
+  "c3f0c24c08999938": {
+    "url": "https://scholancer.com/2026/07/13/remote-jobs-with-visa-sponsorship-pathways-for-international-workers",
+    "title": "Remote Jobs with Visa Sponsorship Pathways (2026/2027)",
+    "status": "filtered_out",
+    "reason": "The listing is a generic guide to remote jobs, not a funded scholarship or fellowship.",
+    "id": "c3f0c24c08999938",
+    "first_seen": "2026-12-25T12:16:15.325576+00:00",
+    "last_updated": "2026-12-25T12:16:15.325589+00:00"
   }
 }

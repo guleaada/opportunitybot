@@ -1,188 +1,5 @@
 [
   {
-    "at": "2026-11-27T14:49:47.889393+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://opportunitiesforyouth.org/2026/08/20/aku-fall-2026-virtual-internship-programme-virtual-internships-for-students/: 403"
-  },
-  {
-    "at": "2026-11-27T14:52:36.954095+00:00",
-    "kind": "run",
-    "mode": "watchlist",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 0,
-      "already_seen": 0,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 1,
-      "scam": 0,
-      "legit_unknown": 0,
-      "ineligible": 0,
-      "closed": 0,
-      "deep_analyzed": 2,
-      "scored_high": 1,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 0,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "reopened": 4,
-      "matches": 1
-    }
-  },
-  {
-    "at": "2026-11-27T14:52:37.282872+00:00",
-    "kind": "scan_start",
-    "message": "daily scan started"
-  },
-  {
-    "at": "2026-11-27T14:54:39.998897+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
-  },
-  {
-    "at": "2026-11-27T14:54:40.313539+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/groups/921972255262066/posts/2146490136143599: 400"
-  },
-  {
-    "at": "2026-11-27T15:00:48.911814+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/groups/FullyFundedScholarship/posts/2078929759580379: 400"
-  },
-  {
-    "at": "2026-11-27T15:06:02.433116+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://opportunities.youthhubafrica.org/princeton-in-africa-fellowships-2026-2027-for-young-african-graduates: 403"
-  },
-  {
-    "at": "2026-11-27T15:06:38.968240+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/100046901685352/posts/research-fellows-program-20262027-apply-for-a-nine-month-research-fellowship-on-/1682520406654666: 400"
-  },
-  {
-    "at": "2026-11-27T15:08:33.025923+00:00",
-    "kind": "scan_complete",
-    "message": "daily scan finished",
-    "matches": 0,
-    "stats": {
-      "discovered": 280,
-      "already_seen": 70,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 5,
-      "ineligible": 6,
-      "closed": 0,
-      "deep_analyzed": 3,
-      "scored_high": 0,
-      "eligibility_demoted": 1,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 4,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 57
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 287,
-          "after_dedupe": 280
-        }
-      },
-      "signal_rescued": 5,
-      "deduped": 0
-    }
-  },
-  {
-    "at": "2026-11-27T15:08:33.031608+00:00",
-    "kind": "run",
-    "mode": "scan",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 280,
-      "already_seen": 70,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 5,
-      "ineligible": 6,
-      "closed": 0,
-      "deep_analyzed": 3,
-      "scored_high": 0,
-      "eligibility_demoted": 1,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 4,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 57
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 287,
-          "after_dedupe": 280
-        }
-      },
-      "signal_rescued": 5,
-      "deduped": 0,
-      "matches": 0
-    }
-  },
-  {
     "at": "2026-11-28T13:59:47.600536+00:00",
     "kind": "run",
     "mode": "watchlist",
@@ -4555,6 +4372,190 @@
       },
       "signal_rescued": 2,
       "analysis_unavailable": 1,
+      "deduped": 0,
+      "matches": 0
+    }
+  },
+  {
+    "at": "2026-12-25T12:00:31.762181+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.for9a.com/en/opportunity/fully-funded-global-leadership-program-by-the-asia-foundation-2026: 403"
+  },
+  {
+    "at": "2026-12-25T12:04:12.988760+00:00",
+    "kind": "run",
+    "mode": "watchlist",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 0,
+      "already_seen": 0,
+      "known_scam": 0,
+      "fetch_failed": 0,
+      "first_pass_dropped": 0,
+      "scam": 0,
+      "legit_unknown": 1,
+      "ineligible": 0,
+      "closed": 1,
+      "deep_analyzed": 2,
+      "scored_high": 1,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 1,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "signal_rescued": 3,
+      "reopened": 4,
+      "matches": 1
+    }
+  },
+  {
+    "at": "2026-12-25T12:04:13.183123+00:00",
+    "kind": "scan_start",
+    "message": "daily scan started"
+  },
+  {
+    "at": "2026-12-25T12:05:58.401569+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+    "at": "2026-12-25T12:06:50.714539+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.incorpx.io/grants/parivartan-startup-grants-incubator-rfp-fy-2026-27-hdfc-bank-csr: 403"
+  },
+  {
+    "at": "2026-12-25T12:12:19.775897+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.startupgrantsindia.com/providers/ghrtbi-nagpur: 403"
+  },
+  {
+    "at": "2026-12-25T12:13:43.597309+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.facebook.com/InnovationBridge/posts/open-call-build-with-gemini-xprize-launches-2-million-global-ai-venture-challeng/1460945936069507: 400"
+  },
+  {
+    "at": "2026-12-25T12:15:45.736213+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://hirelanz.com/remote-jobs-hiring-worldwide: 403"
+  },
+  {
+    "at": "2026-12-25T12:16:17.206970+00:00",
+    "kind": "scan_complete",
+    "message": "daily scan finished",
+    "matches": 0,
+    "stats": {
+      "discovered": 279,
+      "already_seen": 84,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 2,
+      "scam": 0,
+      "legit_unknown": 1,
+      "ineligible": 3,
+      "closed": 6,
+      "deep_analyzed": 2,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 4,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 52
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 282,
+          "after_dedupe": 279
+        }
+      },
+      "signal_rescued": 4,
+      "deduped": 0
+    }
+  },
+  {
+    "at": "2026-12-25T12:16:17.210401+00:00",
+    "kind": "run",
+    "mode": "scan",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 279,
+      "already_seen": 84,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 2,
+      "scam": 0,
+      "legit_unknown": 1,
+      "ineligible": 3,
+      "closed": 6,
+      "deep_analyzed": 2,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 4,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 52
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 282,
+          "after_dedupe": 279
+        }
+      },
+      "signal_rescued": 4,
       "deduped": 0,
       "matches": 0
     }

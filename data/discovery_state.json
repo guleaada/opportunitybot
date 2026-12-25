@@ -1,27 +1,27 @@
 {
-  "rotation_cursor": 5,
+  "rotation_cursor": 15,
   "category_performance": {
-    "dev_jobs": 2109,
-    "fellowships": 2116,
-    "grants": 2120,
-    "remote_jobs": 2112,
-    "ai_competitions": 728,
+    "dev_jobs": 2125,
+    "fellowships": 2132,
+    "grants": 2136,
+    "remote_jobs": 2128,
+    "ai_competitions": 744,
     "cash_prize_competitions": 727,
     "coding_competitions": 767,
     "creator_programs": 728,
     "developer_programs": 767,
     "freelance": 768,
-    "programs": 751,
+    "programs": 767,
     "research": 693,
     "scholarships": 770,
-    "security_bounties": 735,
+    "security_bounties": 751,
     "startup_competitions": 728,
     "startup_funding": 787,
-    "incubators": 729,
+    "incubators": 745,
     "open_source_bounties": 728,
-    "paid_internships": 751,
+    "paid_internships": 767,
     "accelerators": 709,
-    "hackathons": 751
+    "hackathons": 767
   },
-  "last_run": "2026-12-24T12:20:52.183925+00:00"
+  "last_run": "2026-12-25T12:05:21.365835+00:00"
 }
