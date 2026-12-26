@@ -29869,7 +29869,7 @@
   "f7c4538b3c95b053": {
     "url": "https://opportunitytracker.ug?p=19123",
     "title": "FULLY REMOTE : Apply for the Refugees International Fellowship Program 2026–2027  | Opportunity Tracker",
-    "status": "unknown",
+    "status": "legitimacy_unknown",
     "eligibility_status": "UNCERTAIN",
     "model_eligibility_status": "UNCERTAIN",
     "missing_requirements": [
@@ -29883,10 +29883,12 @@
     "addressable_gaps": [
       "Obtain an English proficiency test result (Duolingo, TOEFL, IELTS) or a Medium of Instruction certificate to satisfy language requirements that many programs impose."
     ],
-    "reasoning": "The page lists multiple scholarships, fellowships, and programs but does not provide specific eligibility criteria for any single opportunity. Without explicit requirements (e.g., citizenship restrictions, student status, age limits, degree level), we cannot confirm whether the candidate meets them. Therefore a decision‑relevant criterion could potentially exclude the candidate, making the eligibility uncertain.",
+    "reasoning": "The page is an aggregator listing many scholarships and fellowships without requesting any payment, personal email contact, or providing suspicious details. However, no specific program details or official source links are shown, so there is insufficient evidence to confirm legitimacy of any individual opportunity.",
     "id": "f7c4538b3c95b053",
     "first_seen": "2026-12-22T12:46:51.925993+00:00",
-    "last_updated": "2026-12-22T12:46:51.926011+00:00"
+    "last_updated": "2026-12-26T11:35:47.184363+00:00",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4"
   },
   "f4203e7b3c08c5c0": {
     "url": "https://protax.co.in/grants/parivartan-startup-grants-incubator-rfp-fy-2026-27-hdfc-bank-csr",
@@ -30264,10 +30266,10 @@
     "status": "legitimacy_unknown",
     "credibility_status": "NEEDS_VERIFICATION",
     "source_tier": "TIER_4",
-    "reasoning": "The post describes a small £1,500 grant from the Africa Impact Finance Initiative with clear eligibility criteria and no explicit fee or payment request, which are positive signs. However, the sponsoring organization is not widely recognized, and the application link is a LinkedIn short URL that cannot be verified here, leaving uncertainty about the program’s authenticity.",
+    "reasoning": "The post does not request any application fee or payment, which is a positive sign, but the sponsoring organization (Africa Impact Finance Initiative) lacks a verifiable official website and the application link is a short LinkedIn URL, providing no clear evidence of legitimacy.",
     "id": "7a64f33e8f5d656f",
     "first_seen": "2026-12-24T12:24:05.362053+00:00",
-    "last_updated": "2026-12-24T12:24:05.362069+00:00"
+    "last_updated": "2026-12-26T11:33:08.566390+00:00"
   },
   "614c684fe2402901": {
     "url": "https://blog.techdella.com/finding-startup-grants-in-africa",
@@ -30572,5 +30574,184 @@
     "id": "c3f0c24c08999938",
     "first_seen": "2026-12-25T12:16:15.325576+00:00",
     "last_updated": "2026-12-25T12:16:15.325589+00:00"
+  },
+  "3acc4cd36e1a8ac5": {
+    "url": "https://www.fundraisingdispatch.com/p/funding-opportunities-december-18-2026",
+    "title": "Grant & Investment Funding Opportunities - December 18, 2026",
+    "status": "analyzed",
+    "score": 4.4,
+    "category": null,
+    "official_url": "https://www.fundraisingdispatch.com/p/funding-opportunities-december-18-2026",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [],
+    "id": "3acc4cd36e1a8ac5",
+    "first_seen": "2026-12-26T11:31:56.926782+00:00",
+    "last_updated": "2026-12-26T11:31:56.926798+00:00"
+  },
+  "f20e806bfaa549fb": {
+    "url": "https://fullyfundedscholarship.org/best-fully-funded-opportunities-for-international-students-in-2026",
+    "title": "Best Fully Funded Opportunities for International Students in 2026-2027 - FullyFundedScholarship.org",
+    "status": "analyzed",
+    "score": 4.6,
+    "category": null,
+    "official_url": "https://fullyfundedscholarship.org/best-fully-funded-opportunities-for-international-students-in-2026",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [],
+    "id": "f20e806bfaa549fb",
+    "first_seen": "2026-12-26T11:35:14.308031+00:00",
+    "last_updated": "2026-12-26T11:35:14.308048+00:00"
+  },
+  "0f9a7f3f77918cbf": {
+    "url": "https://abroadbridge.blog/best-fully-funded-scholarships-international-students",
+    "title": "Fully Funded Scholarships 2027: 8 Options & Deadlines",
+    "status": "closed",
+    "deadline": null,
+    "id": "0f9a7f3f77918cbf",
+    "first_seen": "2026-12-26T11:37:40.433951+00:00",
+    "last_updated": "2026-12-26T11:37:40.433984+00:00"
+  },
+  "a9f1379a6ef9a695": {
+    "url": "https://www.opportunitiesforwomen.org/wageningen-university-scholarships-2026-2027-fully-funded-partial-masters-scholarships-for-international-students",
+    "title": "Wageningen University Scholarships 2026–2027: Fully Funded & Partial Master’s Scholarships for International Students - Opportunities For Women",
+    "status": "analyzed",
+    "score": 4.2,
+    "category": "scholarships",
+    "official_url": "https://www.opportunitiesforwomen.org/wageningen-university-scholarships-2026-2027-fully-funded-partial-masters-scholarships-for-international-students",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "a9f1379a6ef9a695",
+    "first_seen": "2026-12-26T11:39:47.346380+00:00",
+    "last_updated": "2026-12-26T11:39:47.346400+00:00"
+  },
+  "335da10f287a732d": {
+    "url": "https://scholarshipsforafricans.com/blog/top-fully-funded-masters-2026",
+    "title": "115 Top Fully Funded Masters Scholarships for Africans 2026",
+    "status": "notified",
+    "score": 5.7,
+    "category": "scholarships",
+    "official_url": "https://scholarshipsforafricans.com/blog/top-fully-funded-masters-2026",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "335da10f287a732d",
+    "first_seen": "2026-12-26T11:43:01.504674+00:00",
+    "last_updated": "2026-12-26T11:51:00.892479+00:00",
+    "notification_tier": "WATCHLIST",
+    "notified_at": "2026-12-26T11:51:00.870438+00:00"
+  },
+  "01f279cd821e98c7": {
+    "url": "https://grantedai.com/grants/africa-grant-karibu-foundation-e24f35a8",
+    "title": "Africa Grant (2027) | Granted AI",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The listing provides no fee information and no obvious demand for payment, but there is no verifiable official Karibu Foundation website or contact details, and the description contains contradictory statements (grant not open yet a deadline is listed). Without external confirmation, legitimacy cannot be determined.",
+    "id": "01f279cd821e98c7",
+    "first_seen": "2026-12-26T11:43:41.684890+00:00",
+    "last_updated": "2026-12-26T11:43:41.684906+00:00"
+  },
+  "e3635e23d83b6fff": {
+    "url": "https://southafricaportal.com/africa-startup-initiative-programme",
+    "title": "Africa Startup Initiative Programme 2026/2027 | How To Apply - South Africa Portal",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Proof of formal incorporation",
+      "Team composition and commitment details",
+      "Customer/client verification",
+      "Revenue documentation"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Incorporate the startup as a legal entity",
+      "Add at least one additional co‑founder/team member who dedicates ≥50% of their time",
+      "Demonstrate existing customers or clients using the product/service",
+      "Show evidence of revenue generation from the product/service"
+    ],
+    "reasoning": "The ASIP program requires the applicant's startup to be formally incorporated, have at least two team members devoting ≥50% of their time, have paying customers, and generate revenue. The candidate’s profile mentions solo projects and a solo founder status but provides no evidence of a legally incorporated entity, a qualified team, existing customers, or revenue streams. These are decision‑relevant criteria that are currently missing or unverifiable.",
+    "id": "e3635e23d83b6fff",
+    "first_seen": "2026-12-26T11:44:46.123112+00:00",
+    "last_updated": "2026-12-26T11:44:46.123131+00:00"
+  },
+  "2bc2305abe55ae5c": {
+    "url": "https://msmeafricaonline.com/call-for-applications-y-combinator-fall-2026-startup-accelerator-and-funding-program",
+    "title": "Call For Applications: Y Combinator Fall 2026 Startup Accelerator and - MSME Africa",
+    "status": "closed",
+    "deadline": "2026-07-27",
+    "id": "2bc2305abe55ae5c",
+    "first_seen": "2026-12-26T11:45:12.963723+00:00",
+    "last_updated": "2026-12-26T11:45:12.963742+00:00"
+  },
+  "548efe0ba1b8faf9": {
+    "url": "https://www.eunita.eu/analyses/eic-accelerator-2027.pdf",
+    "title": "EIC ACCELERATOR 2027: Open Call Analysis",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The PDF contains only nonsensical gibberish with no intelligible details about the EIC Accelerator 2027 program, no fees, no official contact information, and no trust signals, making it impossible to assess legitimacy.",
+    "id": "548efe0ba1b8faf9",
+    "first_seen": "2026-12-26T11:45:37.597745+00:00",
+    "last_updated": "2026-12-26T11:45:37.597764+00:00"
+  },
+  "591ac514c4885361": {
+    "url": "https://jemima.brennen@raeng.org.uk/media/1t4cfhv1/applicant-guidance-rf-eoi-2026-27-final.pdf",
+    "title": "Research Fellowships 2026/27",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The PDF content is garbled and unreadable, providing no substantive details about fees, selection criteria, or organizer legitimacy. While the domain (raeng.org.uk) appears legitimate, the lack of visible evidence prevents a definitive assessment.",
+    "id": "591ac514c4885361",
+    "first_seen": "2026-12-26T11:46:37.316181+00:00",
+    "last_updated": "2026-12-26T11:46:37.316201+00:00"
+  },
+  "721b171d9c75e7e2": {
+    "url": "https://www.careerflora.com/post/jyu-visiting-fellow-programme-2027-finland",
+    "title": "JYU Visiting Fellow Programme 2027 | Fully | Career Flora",
+    "status": "closed",
+    "deadline": null,
+    "id": "721b171d9c75e7e2",
+    "first_seen": "2026-12-26T11:47:19.970461+00:00",
+    "last_updated": "2026-12-26T11:47:19.970479+00:00"
+  },
+  "fb8ccea6416bc506": {
+    "url": "https://ercim-news.ercim.eu/en144/announcements/inesc-tec-international-visiting-researcher-programme-2026",
+    "title": "INESC TEC International Visiting Researcher Programme 2026",
+    "status": "closed",
+    "deadline": "2026-05-15",
+    "id": "fb8ccea6416bc506",
+    "first_seen": "2026-12-26T11:47:28.947590+00:00",
+    "last_updated": "2026-12-26T11:47:28.947607+00:00"
   }
 }
