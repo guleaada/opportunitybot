@@ -2098,15 +2098,6 @@
     "added": "2026-12-26T11:35:47.243688+00:00",
     "last_checked": "2026-12-26T11:35:47.242632"
   },
-  "fcc458592259af64": {
-    "url": "https://scholarshipsforafricans.com/categories/research-fellowships",
-    "title": "Research Fellowships for Africans 2026 — Postdoc & ECR",
-    "retry_analysis": true,
-    "snippet": "A research grant of about EUR 5,000 for an individual fellow, or about EUR 7,500 in total for a joint project by two fellows. Fellows join an international research community from February 2027 to February 2028. Deadline: 8 January 2027.\n\nTravel, accommodation and meals for a one-week summer camp near Frankfurt. Team prizes of EUR 25,000, EUR 10,000 and EUR 5,000. Deadline: 31 January 2027. [...] Weizmann Outstanding Postdoctoral Program 2027: Annual tax-free USD 55,000-equivalent for three years, paid in NIS; selected pre-application visit economy airfare and accommodation. Eligibility: International applicants not currently doctoral/postdoctoral at Weizmann; programme within four years of PhD/MD; thesis submission required; ho",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
-    "id": "fcc458592259af64",
-    "added": "2026-12-26T11:46:21.724523+00:00"
-  },
   "591ac514c4885361": {
     "url": "https://jemima.brennen@raeng.org.uk/media/1t4cfhv1/applicant-guidance-rf-eoi-2026-27-final.pdf",
     "title": "Research Fellowships 2026/27",
@@ -2114,16 +2105,18 @@
     "snippet": "# Programme overview\nResearch Fellowships must begin between 1 August 2027 and 31 October 2027. The duration of a Research Fellowship is five years full time, calculated on a pro-rata basis for part-time awards. Requests for a shorter Research Fellowship are not accepted.\n\nThere are no nationality and age restrictions for applicants. The host institution is responsible for securing all necessary work permits and related costs for the Research Fellows. [...] The scheme provides funding for five years. Each application is capped at a maximum contribution from the Academy of £800,000 over the five-year period, at 80% of the full economic costs (fEC).\n\nIn addition to the direct financial support, the scheme benefits include:\n- Mentoring support from an Academy Fellow to offer advice on research and career development.\n- Reduction of teaching and administrative duties to dedicate time to research.\n- Training and additional funding opportunities. [...] \nIn addition to the direct financial support, the scheme benefits include:\nfrom the 2026/27 round onward, the Research Fellowship scheme will move to a two-stage application process, replacing the current single-stage full application model. The first stage will require submission of an Expression of Interest (deadline: 25 June 2026), followed by a second stage where selected applicants will receive an invitation to submit a full proposal (deadline: 10 December 2026). Please see the",
     "reason": "legitimacy check returned an unparseable reply; retry on a later run",
     "id": "591ac514c4885361",
-    "added": "2026-12-21T13:10:16.584750+00:00"
+    "added": "2026-12-27T11:39:48.048401+00:00",
+    "last_checked": "2026-12-27T11:39:11.905442"
   },
   "43cd7a5597d397e0": {
     "url": "https://www.globalsouthopportunities.com/2026/08/25/swedish-2",
     "title": "Swedish Research Council Opens 2026 Grant for Recruiting International Visiting Researchers to Sweden - Global South Opportunities",
     "retry_analysis": true,
     "snippet": "# Swedish Research Council Opens 2026 Grant for Recruiting International Visiting Researchers to Sweden\nThe programme aims to strengthen Sweden’s research environment by enabling institutions to attract outstanding international scholars who can contribute to long-term research development, knowledge exchange, and international collaboration. The grant offers 2 million Swedish kronor (SEK) for a 12-month visiting appointment, with applications accepted on a rolling basis until 10 November 2026. [...] \n## Funding Details\n• Funding type: Visiting Researcher Grant\n\n• Support category: Research Environment and Collaboration Support\n\nThe funded visit must begin no earlier than 1 May 2026 and no later than 1 March 2027.\n\n### Who Can Apply?\n\nApplications must be submitted by eligible Swedish organisations rather than individual researchers.\n\nEligible applicants include:\n\n• Swedish higher education institutions (HEIs) [...] \n## Required Application Documents\n• Publication list covering research outputs from 2018–2026.\n\n• Signed certificate confirming the researcher’s willingness to relocate and participate.\n\n• Budget justification describing how the funding will be used.\n\nApplications may be prepared in either English or Swedish.\n\n### Evaluation Criteria\n\nApplications will undergo competitive peer review by expert assessment panels.\n\nReviewers will consider two primary criteria:\n\nScientific Excellence\n\n• Scientific achievements.",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
     "id": "43cd7a5597d397e0",
-    "added": "2026-12-21T13:11:16.465617+00:00"
+    "added": "2026-12-27T11:42:04.521256+00:00",
+    "last_checked": "2026-12-27T11:39:48.073442"
   },
   "7597df4c18c8d48a": {
     "url": "https://www.kemi.se/en/international-cooperation/support-for-chemicals-control/international-training-programme-itp",
@@ -2131,7 +2124,8 @@
     "last_known_deadline": "2026-11-15",
     "reason": "closed at discovery; likely annual",
     "id": "7597df4c18c8d48a",
-    "added": "2026-12-23T12:13:54.863722+00:00"
+    "added": "2026-12-27T11:42:04.548820+00:00",
+    "last_checked": "2026-12-27T11:42:04.547444"
   },
   "64117d1a5c1de7cb": {
     "url": "https://artswestchester.org/press-releases/2027-alexander-rutsch-award-for-painting-open-call-for-submissions",
@@ -2139,7 +2133,8 @@
     "last_known_deadline": "2026-12-13",
     "reason": "closed at discovery; likely annual",
     "id": "64117d1a5c1de7cb",
-    "added": "2026-12-24T12:22:06.902561+00:00"
+    "added": "2026-12-27T11:42:08.499751+00:00",
+    "last_checked": "2026-12-27T11:42:08.498504"
   },
   "614c684fe2402901": {
     "url": "https://blog.techdella.com/finding-startup-grants-in-africa",
@@ -2290,5 +2285,13 @@
     "reason": "monitoring — not confirmed open at scan time",
     "id": "335da10f287a732d",
     "added": "2026-12-26T11:50:58.573804+00:00"
+  },
+  "2cb2da07cec0217b": {
+    "url": "https://startuphub.today/en/opportunity-radar/54/usd-180k-for-11-after-a-10-week-dubai-or-riyadh-residency-antler-menap",
+    "title": "USD 180K for 11% after a 10-week Dubai or Riyadh residency | Antler MENAP · StartupHub.today",
+    "last_known_deadline": "2026-12-20",
+    "reason": "closed at discovery; likely annual",
+    "id": "2cb2da07cec0217b",
+    "added": "2026-12-27T11:53:36.003191+00:00"
   }
 }

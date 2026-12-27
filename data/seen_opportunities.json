@@ -30753,5 +30753,232 @@
     "id": "fb8ccea6416bc506",
     "first_seen": "2026-12-26T11:47:28.947590+00:00",
     "last_updated": "2026-12-26T11:47:28.947607+00:00"
+  },
+  "fcc458592259af64": {
+    "url": "https://scholarshipsforafricans.com/categories/research-fellowships",
+    "title": "Research Fellowships for Africans 2026 — Postdoc & ECR",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Explicit statement of required degree level for each listed fellowship",
+      "Exact English language score requirements",
+      "Evidence of host institution agreement or outreach",
+      "Details on eligibility windows (e.g., years since PhD completion) for each opportunity"
+    ],
+    "blocking_issues": [
+      "Degree level mismatch: no PhD or equivalent terminal degree required for postdoctoral fellowships"
+    ],
+    "addressable_gaps": [
+      "English proficiency proof (IELTS/TOEFL, Duolingo, or MOI certificate)",
+      "Research proposal / host‑PI outreach documentation",
+      "Specific fellowship application materials (CV, recommendation letters, etc.)"
+    ],
+    "reasoning": "The program lists postdoctoral and early‑career research fellowships, which almost universally require a completed PhD or equivalent terminal degree. The candidate holds only a BSc, so the core academic qualification is missing. While the candidate meets the African nationality criterion and age is not a barrier, the lack of a PhD is a hard blocker for the majority of the listed opportunities. English proficiency evidence is also missing but can be obtained, so it is an addressable gap rather than a blocker.",
+    "id": "fcc458592259af64",
+    "first_seen": "2026-12-27T11:39:11.841244+00:00",
+    "last_updated": "2026-12-27T11:39:11.841261+00:00"
+  },
+  "69ecb5491bf6ffa4": {
+    "url": "https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027/",
+    "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_3",
+    "reasoning": "The page claims CDC, NCDC, and AFENET funding but provides only generic Gmail-like contact emails and no direct link to an official CDC or partner website, which makes verification impossible. No application fees are mentioned, but the lack of official domain and concrete source links prevents confirming legitimacy.",
+    "id": "69ecb5491bf6ffa4",
+    "first_seen": "2026-12-27T11:43:32.388368+00:00",
+    "last_updated": "2026-12-27T11:43:32.388384+00:00"
+  },
+  "32ec17a414d800a8": {
+    "url": "https://opportunitiescorners.com/fusep-summer-research-program-2027/",
+    "title": "FuSEP Summer Research Program 2027 in China (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Must be a full-time registered undergraduate or graduate student at the home university during the program (hard blocker)"
+    ],
+    "addressable_gaps": [
+      "Provide proof of good English proficiency (e.g., Duolingo English Test or MOI certificate) if needed"
+    ],
+    "reasoning": "The program explicitly requires applicants to be full-time registered undergraduate or graduate students at their home university during the program. The candidate is a working professional and not currently enrolled, which is a hard blocker. All other criteria (nationality, age, degree level, English proficiency) are either met or can be addressed, but the student‑status requirement is not met.",
+    "id": "32ec17a414d800a8",
+    "first_seen": "2026-12-27T11:44:36.199195+00:00",
+    "last_updated": "2026-12-27T11:44:36.199213+00:00"
+  },
+  "ca19e879f53a7c7a": {
+    "url": "https://www.opportunitiesforafricans.com/the-british-council-study-uk-great-scholarships-2027-2028/",
+    "title": "The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality not among eligible participating countries (hard blocker)"
+    ],
+    "addressable_gaps": [
+      "English language test (can obtain Duolingo or MOI certificate) – if the program accepts these, the candidate could meet the language requirement"
+    ],
+    "reasoning": "The scholarship explicitly requires applicants to be passport holders and permanent residents of one of the listed participating countries (Vietnam, Bangladesh, China, Egypt, Germany, Ghana, Greece, India, Indonesia, Italy, Kenya, Malaysia, Mexico, Nigeria, Pakistan, Spain, Thailand, Turkey, USA). The candidate is an Ethiopian national, which is not on the list, creating a hard nationality blocker. Other criteria (undergraduate degree, work experience, English proficiency) are potentially meetable, but the nationality requirement alone disqualifies the candidate.",
+    "id": "ca19e879f53a7c7a",
+    "first_seen": "2026-12-27T11:45:38.185591+00:00",
+    "last_updated": "2026-12-27T11:45:38.185614+00:00"
+  },
+  "e069d1590e70d06b": {
+    "url": "https://opportunitiescorners.com/istanbul-2027-european-games-volunteer-program/",
+    "title": "Istanbul 2027 European Games Volunteer Program (Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The program description matches a typical volunteer scheme for the European Games, but the only contact provided is a free Gmail address (opportunitiescorners.com@gmail.com) and no official event website or verified organizer link is shown, which are common red flags for fraudulent listings.",
+    "id": "e069d1590e70d06b",
+    "first_seen": "2026-12-27T11:46:21.113301+00:00",
+    "last_updated": "2026-12-27T11:46:21.113319+00:00"
+  },
+  "e9e4ddb47a26e92c": {
+    "url": "https://www.opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027/",
+    "title": "The West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training Program 2027 for mid-career public health professionals.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality: Ethiopian (not a West African citizen)",
+      "Degree level: only a BSc, program requires a postgraduate degree",
+      "Current employment: not a full‑time public health role in West Africa",
+      "Relevant professional experience: lacks public health/Emergency Operations experience",
+      "Required training certificates: no PHEM Basic or FEMA IS‑100C/200C/700B certificates"
+    ],
+    "addressable_gaps": [
+      "Can obtain a postgraduate degree in public health (time‑consuming)",
+      "Can acquire the required PHEM/FEMA training certificates",
+      "Can provide English proficiency proof (already has professional proficiency)"
+    ],
+    "reasoning": "The program explicitly requires applicants to be citizens of any West African country, hold a postgraduate degree in public health or a related field, be employed full‑time in a public health role within West Africa, have relevant public health experience, and possess a certificate from PHEM Basic or FEMA courses. The candidate is an Ethiopian national (not West African), holds only a BSc, works as an AI developer/marketing specialist (not a public health professional), and lacks the required training certificates. These are hard blockers.",
+    "id": "e9e4ddb47a26e92c",
+    "first_seen": "2026-12-27T11:47:26.395641+00:00",
+    "last_updated": "2026-12-27T11:47:26.395664+00:00"
+  },
+  "ede7e7d2cd66cf4c": {
+    "url": "https://www.mangofetch.com/funding",
+    "title": "Grants and funding for development work",
+    "status": "analyzed",
+    "score": 2.2,
+    "category": "grants",
+    "official_url": "https://www.mangofetch.com/funding",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "none",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "ede7e7d2cd66cf4c",
+    "first_seen": "2026-12-27T11:51:18.552253+00:00",
+    "last_updated": "2026-12-27T11:51:18.552267+00:00"
+  },
+  "b3b09fd6ec8bc040": {
+    "url": "https://www.femaleswitch.com/little_sister_ai_app/tpost/startup-incubators-asia",
+    "title": "Startup Incubators in Asia (2027): 15 Programmes for Early-Stage Founders, Country by Country",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Explicit eligibility criteria (nationality restrictions, age caps, student‑status requirement, minimum degree level, English language test) are not provided in the program text."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "If any incubator requires proof of English proficiency, the candidate can obtain a Duolingo English Test or a Medium‑of‑Instruction certificate."
+    ],
+    "reasoning": "The program description lists a set of Asian startup incubators but does not state any explicit eligibility criteria such as nationality, age limit, student status, degree level, or English proficiency requirements. Because these decision‑relevant criteria are missing, we cannot confirm that the candidate meets them, nor can we rule them out. No hard blockers (e.g., nationality exclusion, mandatory student status) are identified in the text.",
+    "id": "b3b09fd6ec8bc040",
+    "first_seen": "2026-12-27T11:53:09.371101+00:00",
+    "last_updated": "2026-12-27T11:53:09.371118+00:00"
+  },
+  "590d1245286816e3": {
+    "url": "https://www.facebook.com/africaelbowroom/posts/call-for-applications-cassava-technologiesaisca-africa-aipreneur-prize-2027-offe/1215738471405077",
+    "title": "Africa Elbowroom on Facebook: \"Call for Applications: Cassava Technologies/AISCA Africa AiPreneur Prize 2027 Offers $200,000 to Afr…\"",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_4",
+    "reasoning": "The prize advertises a $200,000 award but provides no verifiable sponsor information, official website, or contact details beyond a Facebook post. The organizers (Cassava Technologies/AISCA Africa) cannot be independently confirmed, and large cash awards without clear backing are typical red flags.",
+    "id": "590d1245286816e3",
+    "first_seen": "2026-12-27T11:53:27.766008+00:00",
+    "last_updated": "2026-12-27T11:53:27.766024+00:00"
+  },
+  "2cb2da07cec0217b": {
+    "url": "https://startuphub.today/en/opportunity-radar/54/usd-180k-for-11-after-a-10-week-dubai-or-riyadh-residency-antler-menap",
+    "title": "USD 180K for 11% after a 10-week Dubai or Riyadh residency | Antler MENAP · StartupHub.today",
+    "status": "closed",
+    "deadline": "2026-12-20",
+    "id": "2cb2da07cec0217b",
+    "first_seen": "2026-12-27T11:53:35.966680+00:00",
+    "last_updated": "2026-12-27T11:53:35.966696+00:00"
+  },
+  "5dfb7a08bdd160ec": {
+    "url": "https://vacancybridge.com/grants-funding/austrian-development",
+    "title": "Austrian Development Agency (ADA) €9 Million Call for Proposals 2026: Funding for African Countries Across Three Lots - Vacancy Bridge",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Individuals not eligible – the program is limited to organisations only"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The Austrian Development Agency call explicitly states that only eligible organisations (NGOs, universities, research institutions, intergovernmental organisations) can apply and that individuals are not eligible. The candidate is an individual professional, not an organisation, which directly violates the eligibility criteria.",
+    "id": "5dfb7a08bdd160ec",
+    "first_seen": "2026-12-27T11:55:09.037720+00:00",
+    "last_updated": "2026-12-27T11:55:09.037737+00:00"
+  },
+  "a5c6ec705db5dcd7": {
+    "url": "https://hubbion.com/blog/remote-jobs-tools",
+    "title": "Best Online Tools To Apply For Remote Jobs In 2026",
+    "status": "filtered_out",
+    "reason": "The text is an article about job‑search tools, not a funded scholarship or fellowship",
+    "id": "a5c6ec705db5dcd7",
+    "first_seen": "2026-12-27T11:55:27.832424+00:00",
+    "last_updated": "2026-12-27T11:55:27.832440+00:00"
+  },
+  "ba187312cd2951d2": {
+    "url": "https://kenbizz.com/2026/05/24/remote-positions-available",
+    "title": "Remote Positions in 2026/2027: Best Online Jobs You Can Start.",
+    "status": "filtered_out",
+    "reason": "The text describes remote job listings, not a funded scholarship or fellowship.",
+    "id": "ba187312cd2951d2",
+    "first_seen": "2026-12-27T11:55:40.983637+00:00",
+    "last_updated": "2026-12-27T11:55:40.983654+00:00"
+  },
+  "d5d80dcd793d82db": {
+    "url": "https://trulyremotework.com/remote-senior-jobs",
+    "title": "Remote Senior Jobs Worldwide 2026 | TrulyRemoteWork",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Explicit confirmation of meeting the 5+ years experience requirement"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide documented proof of at least 5 years of relevant senior‑level professional experience"
+    ],
+    "reasoning": "The program requires senior-level candidates with 5+ years of professional experience. The candidate's profile does not specify the total length of work experience, so it cannot be confirmed that this criterion is met. All other stated requirements (no nationality restriction, no student status, no age cap, no degree requirement) are satisfied.",
+    "id": "d5d80dcd793d82db",
+    "first_seen": "2026-12-27T11:56:49.355182+00:00",
+    "last_updated": "2026-12-27T11:56:49.355200+00:00"
+  },
+  "df7b40d92fc76283": {
+    "url": "https://wehireanywhere.com/blog/50-companies-hire-worldwide-2026",
+    "title": "50 Companies That Hire Worldwide in 2026 (No Geography Required) | WeHireAnywhere | WeHireAnywhere",
+    "status": "filtered_out",
+    "reason": "The listing is for remote jobs, not a funded scholarship or fellowship.",
+    "id": "df7b40d92fc76283",
+    "first_seen": "2026-12-27T11:57:12.048437+00:00",
+    "last_updated": "2026-12-27T11:57:12.048457+00:00"
   }
 }
