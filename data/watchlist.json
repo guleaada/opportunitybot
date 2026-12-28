@@ -2142,34 +2142,19 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "614c684fe2402901",
-    "added": "2026-12-24T12:24:16.439983+00:00"
-  },
-  "0bcc5b04f0753cb3": {
-    "url": "https://mina7portal.com/en/opportunity-type/awards",
-    "title": "International awards and prizes 2026-2027: 153 open | Mina7",
-    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
-    "retry_analysis": true,
-    "snippet": "# International awards and prizes 2026-2027\nInternational awards and prizes 2026-2027: contests with cash prizes for students, artists and young talents. Eligibility and deadlines.\n\n## Deadline within 30 days\n\nFull list → [...] \n## Who can apply?\nThese awards are typically open to students who are enrolled or accepted into an undergraduate or high school program at a recognized institution. Applicants must be citizens or residents of the countries listed as eligible, which in this case includes worldwide and the United States of America. Some awards may have additional criteria, such as academic performance, leadership skills, or community involvement. [...] \n## Frequently asked questions\n### Are there any fees associated with applying?\nMost international awards are free to apply for. However, some may require a small application fee. Be sure to review the specific details for each award you're interested in.\n\n### Can I apply for multiple awards?\n\nYes, you can apply for multiple awards as long as you meet the eligibility criteria for each one. Just make sure to carefully follow the application instructions and deadlines for each award.",
-    "id": "0bcc5b04f0753cb3",
-    "added": "2026-12-24T12:34:19.493151+00:00"
+    "added": "2026-12-28T13:57:59.675069+00:00",
+    "last_checked": "2026-12-28T13:57:59.673798"
   },
   "9288f4feef5377c5": {
     "url": "https://echonews.ng/apply-now-wellcome-photography-prize-2027-offers-10000-cash-award",
     "title": "Apply Now: Wellcome Photography Prize 2027 Offers £10,000 Cash Award",
     "retry_analysis": true,
     "snippet": "# Apply Now: Wellcome Photography Prize 2027 Offers £10,000 Cash Award\nOrganised by Wellcome, a global charitable foundation supporting scientific research, the competition offers successful entrants the opportunity to win cash prizes, showcase their work to international audiences and contribute to conversations about pressing health challenges and scientific discoveries.\n\nThe competition is free to enter and open to participants from any country, including Nigeria. The deadline for submissions is October 21, 2026.",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "reason": "closed at discovery; likely annual",
     "id": "9288f4feef5377c5",
-    "added": "2026-12-24T12:34:45.254213+00:00"
-  },
-  "2835cc64aa4a5d4e": {
-    "url": "https://art-vision-syndicate.de/fotowettbewerbe-open-calls-en",
-    "title": "Photo Competitions and Open Calls: Current Deadlines - Art Vision Syndicate",
-    "retry_analysis": true,
-    "snippet": "# Photo contests & open calls.\n## Open now\n### 7th AOYF Human Rights Photography Prize\nDeadline: 20 December 2026, 23:59 CET · Entry fee: free  \nA project of 8 to 25 images on the theme “Post-Truth: Reality in Question”, open worldwide to artists aged 18 and over. Award: CHF 10,000; four further finalists receive CHF 1,000 each. Exhibition at the Centre de la photographie Genève from 16 June to 21 August 2027. [...] \n### Fine Art Photography Awards 2026–2027\nDeadline: 14 February 2027 · Entry fee: USD 24–34 per entry (single image or series, amateur or professional)  \nOpen to amateurs and professionals alike, with 20 categories including Fine Art, Street Photography and Conceptual. Grand prizes: USD 3,000 (professional) and USD 2,000 (amateur).",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
-    "id": "2835cc64aa4a5d4e",
-    "added": "2026-12-24T12:35:21.446276+00:00"
+    "added": "2026-12-28T13:58:20.578858+00:00",
+    "last_checked": "2026-12-28T13:58:07.812926",
+    "last_known_deadline": "2026-10-21"
   },
   "ce378cb645d28f53": {
     "url": "https://opportunitiesforyouth.org/2026/08/15/diem-international-training-of-trainers-programme-2026-apply-for-the-international-cultural-heritage-capacity-building-programme",
@@ -2177,7 +2162,8 @@
     "last_known_deadline": "2026-08-31",
     "reason": "closed at discovery; likely annual",
     "id": "ce378cb645d28f53",
-    "added": "2026-12-25T12:06:50.627487+00:00"
+    "added": "2026-12-28T14:01:16.371642+00:00",
+    "last_checked": "2026-12-28T14:01:16.370431"
   },
   "add5e067e84dd11e": {
     "url": "https://www.incorpx.io/grants/parivartan-startup-grants-incubator-rfp-fy-2026-27-hdfc-bank-csr",
@@ -2293,5 +2279,120 @@
     "reason": "closed at discovery; likely annual",
     "id": "2cb2da07cec0217b",
     "added": "2026-12-27T11:53:36.003191+00:00"
+  },
+  "c80f02d3546b86d3": {
+    "url": "https://galmeek.com/international-court-of-justice-judicial-fellowship-programme-2026-2027-fully-funded",
+    "title": "International Court of Justice Judicial Fellowship Programme 2026–2027; Fully Funded. - GALMEEK",
+    "last_known_deadline": "2026-02-05",
+    "reason": "closed at discovery; likely annual",
+    "id": "c80f02d3546b86d3",
+    "added": "2026-12-28T14:02:45.536411+00:00"
+  },
+  "a63d776bd9904be8": {
+    "url": "https://opportunitiescorners.com/st-andrews-blue-carbon-summer-course-2027/",
+    "title": "St Andrews Blue Carbon Summer Course 2027 in Scotland (Fully Funded)",
+    "retry_analysis": true,
+    "snippet": "Are you ready to attend a Summer program in the UK? Applications are now open for the University of St Andrews Blue Carbon Summer Course 2027 in Scotland. It is a Fully Funded Summer Program for International students and will run from 5 to 19 June 2027. There is no application fee, and candidates from all […] The post St Andrews Blue Carbon Summer Course 2027 in Scotland (Fully Funded) appeared first on Opportunities Corners .",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "a63d776bd9904be8",
+    "added": "2026-12-28T14:03:35.960884+00:00"
+  },
+  "69775d84438c95fd": {
+    "url": "https://opportunitiescorners.com/ayfn-japan-spring-culture-camp-2027/",
+    "title": "AYFN Japan Spring Culture Camp 2027 (Fully Funded)",
+    "retry_analysis": true,
+    "snippet": "This is your once-in-a-lifetime opportunity to experience the Culture Camp in Japan in Spring 2027 and enjoy the pleasant weather, Cherry Blossoms, and Beautiful Scenery. The ASEAN Youth Friendship Network (AYFN) invites Youth from all over the world to apply for the AYFN JAPAN Winter Culture Camp 2027 in Tokyo. It is a 6-night Cultural […] The post AYFN Japan Spring Culture Camp 2027 (Fully Funded) appeared first on Opportunities Corners .",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "69775d84438c95fd",
+    "added": "2026-12-28T14:04:15.566312+00:00"
+  },
+  "cc316f41356b7e9e": {
+    "url": "https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling/",
+    "title": "2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling (US$5,000 cash prize & professional development program at The Economist’s HQ in London, UK).",
+    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "retry_analysis": true,
+    "snippet": "Application Deadline: Friday, January 8, 2027. Applications are now open for the 2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling. The International Center for Journalists (ICFJ), the ONE… The post 2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling (US$5,000 cash prize & professional development program at The Economist’s HQ in London, UK). appeared first on Opportunities For Africans .",
+    "id": "cc316f41356b7e9e",
+    "added": "2026-12-28T14:06:21.683462+00:00"
+  },
+  "5bb759ba653c3f2f": {
+    "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/czech-government-scholarships-2026-27-fully-funded-masters-phd-for-developing-countries",
+    "title": "Czech Government Scholarships 2026/27 – Fully Funded Master’s & PhD for Developing Countries - OYA Opportunities | OYA Opportunities",
+    "retry_analysis": true,
+    "snippet": "# Czech Government Scholarships 2026/27 – Fully Funded Master’s & PhD for Developing Countries\n## Details\n\nThe Ministry of Education, Youth and Sports of the Czech Republic (MŠMT) offers the Czech Government Scholarship Programme (CGS) to support students from select developing countries pursuing Master’s or PhD degrees at Czech public universities. This is part of the Czech Republic’s international development assistance framework. [...] \n## Why It Matters\n* Provides comprehensive funding and living support, making Czech public universities highly accessible.\n* Supports capacity-building by expanding educational access to countries under bilateral cooperation frameworks.\n* Enhances academic diversity—scholars often contribute to cross-cultural research, interdisciplinary collaboration, and development agendas. [...] \n\n## Specifications\n|  |  |\n| --- | --- |\n| Type of Opportunity | Scholarships and Fellowships |\n| Deadline | 30 September,2025 |\n| Country | Czech Republic |\n| Open to | All Nationalities |",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "5bb759ba653c3f2f",
+    "added": "2026-12-28T14:07:48.587665+00:00"
+  },
+  "f4c11c0a75af6e97": {
+    "url": "https://www2.fundsforngos.org/fellowships/apply-now-act-foundation-scale-up-grants-for-proven-impact-africa",
+    "title": "Apply Now: ACT Foundation Scale-up Grants for Proven Impact (Africa) - fundsforNGOs",
+    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "retry_analysis": true,
+    "snippet": "The Aspire Coronation Trust (ACT) Foundation invites applications for its 2027 Grant Cycle, offering scale-up grants to support high-impact initiatives across Africa. The application period opens on 30 November 2026 and closes on 18 December 2026. These grants aim to foster sustainable projects that address social, economic, and environmental challenges in the region. [...] \n# How to Apply\nFor detailed application guidelines, visit the ACT Foundation official guidelines.\n\n## Frequently Asked Questions\n\nWhat is the deadline for the 2027 Grant Cycle?\n\nApplications must be submitted by 18 December 2026, 11:59 PM WAT.\n\nWho can apply for these grants?\n\nOrganizations across Africa that can demonstrate measurable results and credible project effectiveness are eligible.\n\nWhat is the duration of the funding?\n\nThe grants support projects for a period of 6 to 12 months.",
+    "id": "f4c11c0a75af6e97",
+    "added": "2026-12-28T14:10:50.917030+00:00"
+  },
+  "42062d21c51409cc": {
+    "url": "https://thestudentscholarships.com/scholarships-international-students",
+    "title": "Scholarships for International Students 2026 and 2027",
+    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "retry_analysis": true,
+    "snippet": "# Scholarships for International Students 2026 and 2027: Fully Funded Options, Eligibility and How to Apply\n## Best Scholarships for International Students at a Glance\n| Scholarship | Destination | Level | Funding | Application Route | Current Timing |\n|---|---|---|---|---|---|\n| Chevening Scholarship | United Kingdom | Masters | Full financial support | Direct scholarship application | Open until October 6, 2026 |\n| Commonwealth Masters Scholarship | United Kingdom | Masters | Full tuition, airfare and about USD 2,311 monthly outside London or USD 2,700 in London | CSC plus nomination route | Opens September 8, 2026 | [...] \n| Swiss Government Excellence | Switzerland | Research, PhD and selected arts Masters | About USD 3,029 monthly plus eligible benefits | Country route with Swiss academic support for research | 2027 to 2028 applications open | [...] \n| France Excellence Eiffel | France | Masters and PhD | About USD 1,393 monthly at Masters level and USD 2,437 at PhD level plus selected services | French institution nomination | Cycle specific |\n| Australia Awards | Australia | Country and program specific | Full tuition, travel, living support and health cover | Participating country route | Main 2027 cycle closed |",
+    "id": "42062d21c51409cc",
+    "added": "2026-12-28T14:14:20.341169+00:00"
+  },
+  "74af689f2ee46adf": {
+    "url": "https://www.scholarshiptab.com/masters/2",
+    "title": "20 Masters Degree Scholarships for International Students 2026-2027. Scholarships for masters study abroad for international students (Page 2) | ScholarshipTab",
+    "last_known_deadline": "2026-02-27",
+    "reason": "closed at discovery; likely annual",
+    "id": "74af689f2ee46adf",
+    "added": "2026-12-28T14:14:36.736571+00:00"
+  },
+  "1072b4a8d7439546": {
+    "url": "https://devgrantsdaily.com/industry/ai",
+    "title": "AI grants, hackathons and bounties: 118 open (Dec 2026)",
+    "reason": "ANALYSIS_UNAVAILABLE — final_scoring: incomplete or invalid response after retry",
+    "retry_analysis": true,
+    "snippet": "# AI grants, hackathons and bounties\n| Program | Amount | Deadline | Who can apply | Region |\n|---|---|---|---|---|\n| Google Agent Harness on Physical Engineering's Last Exam, Kaggle 2026Hackathon, Google | $400,000 in total prizes: First Prize $250,000, Second Prize $100,000, Third Prize $50,000 | 5 Jan 2027 | Registered Kaggle users aged 18 or the age of majority where they live, whichever is older. | Worldwide | [...] \n| Pi Next Hackathon 2026: 200,000 USDT for apps on PiHackathon, Pi Network | 200,000 USDT total prize pool, plus up to 20 million Pi in ecosystem marketing support | 5 Jan 2027 | Developers, startups and teams worldwide with a Pi account and the Pi Browser. | Worldwide | [...] \n| Open Agentic Web Challenge 2026Hackathon, Cognizant, hosted on Devpost | $10,000 in cash prizes | 11 Jan 2027 | Individuals over the age of majority where they live, teams of such individuals, and registered... | Worldwide |",
+    "id": "1072b4a8d7439546",
+    "added": "2026-12-28T14:20:13.280102+00:00"
+  },
+  "842f53d15429c836": {
+    "url": "https://carraadesk.com/best-remote-job-platforms-for-2026-2027-work-from-anywhere",
+    "title": "Best Remote Job Platforms for 2026–2027 Work From Anywhere - Carraadesk.com",
+    "retry_analysis": true,
+    "snippet": "12 Best Remote Job Platforms for 2026–2027 — Work From Anywhere\n\nWant a fully remote job but tired of wading through fake “remote” listings? Here are the 12 best platforms that actually deliver legitimate, high-quality remote roles worldwide.\n\nWhat You Get (Across All Platforms)  \n• Access to 100,000+ live remote roles globally  \n• Salary transparency on many listings  \n• Timezone and location filters  \n• Scam-free, vetted employers (on curated boards)  \n• Direct apply — no middlemen [...] Who Should Use These  \n• Anyone seeking 100% remote work (not hybrid)  \n• Developers, designers, marketers, writers, support specialists  \n• Digital nomads and location-independent professionals  \n• Entry-level to executive-level candidates  \n• Non-US applicants welcome (timezone filters available)\n\nTop 12 Platforms\n1. LinkedIn Jobs — linkedin.com/jobs  \nLargest professional network. Use “Remote” location filter. Optimise headline with “remote” + your role.",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "842f53d15429c836",
+    "added": "2026-12-28T14:21:02.726439+00:00"
+  },
+  "5d879958b6865062": {
+    "url": "https://meetinglyai.com/blog/companies-hiring-remotely-worldwide-2027",
+    "title": "Companies Hiring Remotely Worldwide in 2027",
+    "retry_analysis": true,
+    "snippet": "As of December 20, 2026: Fully remote job listings increased by 33% during Q3 2026 on FlexJobs, but fewer than 5% of remote vacancies advertised on the platform throughout 2025 offered unrestricted geographic flexibility.\n\n## 1. Companies hiring remotely worldwide in 2027\n\nThe following employers advertised remote opportunities or maintained international recruitment programs as of December 20, 2026. Individual vacancies may close or change during 2027, so confirm availability before applying. [...] \n## CloudLinux\nCloudLinux describes its workforce as fully remote, with flexible working hours. Its indexed recruitment listings nevertheless specify eligible countries.\n\nExamples include:\n- Sales Engineer — Japan, South Korea and Singapore.\n- Graduate Engineer — Georgia, Armenia, Serbia, Montenegro and Poland.\n- Senior ML Engineer, Malware Detection — Poland, Spain, Georgia, Bulgaria, Armenia and Montenegro. [...] \n## More international remote employers to watch\nThese companies have a history of advertising location-independent opportunities. Their current worldwide vacancies and individual eligibility requirements remain unconfirmed.\n\n## 2. Understanding geographic restrictions on international remote jobs\n\nFully remote companies can still limit recruitment to particular countries or regions. Read the location field and employment conditions before spending time on an application.",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "5d879958b6865062",
+    "added": "2026-12-28T14:21:27.324181+00:00"
+  },
+  "647db98d9f8b5e6d": {
+    "url": "https://www.remogrid.com/blog/remote-work/remote-jobs-from-anywhere",
+    "title": "47 Remote Jobs You Can Do From Anywhere (2026 Guide)",
+    "reason": "ANALYSIS_UNAVAILABLE — all configured providers unavailable for 'check_deadline' (tried: openrouter, mistral, gemini)",
+    "retry_analysis": true,
+    "snippet": "# 47 Remote Jobs You Can Do From Anywhere (2026 Guide)\n## 47 Legitimate Remote Jobs by Category\n### Category D: Specialized Gigs & Niche Roles\nEarning potential: Varies heavily by niche.\n\n## 10 Companies That Hire Globally (No Location Restrictions)\n\nIf you want to skip the location filters, apply directly to these companies. They are famous for hiring from anywhere in the world and have EOR architectures in place: [...] \n- Automattic (The company behind WordPress.com and Tumblr)\n- GitLab (A fully remote DevSecOps platform with workers in 60+ countries)\n- Buffer (Social media management startup known for radical salary transparency)\n- Doist (The makers of Todoist, heavily focused on asynchronous work)\n- Hotjar (Behavior analytics software company that provides generous remote work stipends) [...] \n- Wikimedia Foundation (The nonprofit behind Wikipedia)\n- Ghost (Open-source publishing platform run as a non-profit startup)\n- DuckDuckGo (Privacy-focused search engine with a global distributed team)\n- Basecamp (37signals) (The founders wrote the book Remote and practice what they preach)\n- Luko (European insurance startup hiring across multiple continents)",
+    "id": "647db98d9f8b5e6d",
+    "added": "2026-12-28T14:21:47.699561+00:00"
+  },
+  "1f14c93971887481": {
+    "url": "https://www.dispatch.com/press-release/story/273987/remote-work-in-2026-programming-customer-support-and-marketing-led-the-year-with-55-expecting-growth",
+    "title": "Remote Work in 2026: Programming, Customer Support and Marketing Led the Year, With 55% Expecting Growth - The Columbus Dispatch",
+    "reason": "ANALYSIS_UNAVAILABLE — all configured providers unavailable for 'first_pass_filter' (tried: mistral, gemini)",
+    "retry_analysis": true,
+    "snippet": "As the market matures, We Work Remotely sees its own role growing alongside it: connecting skilled professionals with legitimate, fully remote roles, and helping companies hire with confidence across the world. If 2026 was the year remote work settled in, the data suggests 2027 will be the year it keeps climbing.",
+    "id": "1f14c93971887481",
+    "added": "2026-12-28T14:21:48.015251+00:00"
   }
 }

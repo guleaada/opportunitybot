@@ -30980,5 +30980,82 @@
     "id": "df7b40d92fc76283",
     "first_seen": "2026-12-27T11:57:12.048437+00:00",
     "last_updated": "2026-12-27T11:57:12.048457+00:00"
+  },
+  "0bcc5b04f0753cb3": {
+    "url": "https://mina7portal.com/en/opportunity-type/awards",
+    "title": "International awards and prizes 2026-2027: 153 open | Mina7",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Specific award eligibility details (age limits, field of study, etc.) are not provided, but the student‑status requirement alone blocks the candidate."
+    ],
+    "blocking_issues": [
+      "must currently be a student (hard blocker)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program states that awards are typically open only to students enrolled or accepted into an undergraduate or high school program. The candidate is a working professional and not currently a student, which directly violates this requirement.",
+    "id": "0bcc5b04f0753cb3",
+    "first_seen": "2026-12-28T13:58:07.744630+00:00",
+    "last_updated": "2026-12-28T13:58:07.744649+00:00"
+  },
+  "9288f4feef5377c5": {
+    "url": "https://echonews.ng/apply-now-wellcome-photography-prize-2027-offers-10000-cash-award",
+    "title": "Apply Now: Wellcome Photography Prize 2027 Offers £10,000 Cash Award",
+    "status": "closed",
+    "deadline": "2026-10-21",
+    "id": "9288f4feef5377c5",
+    "first_seen": "2026-12-28T13:58:20.539852+00:00",
+    "last_updated": "2026-12-28T13:58:20.539874+00:00"
+  },
+  "2835cc64aa4a5d4e": {
+    "url": "https://art-vision-syndicate.de/fotowettbewerbe-open-calls-en",
+    "title": "Photo Competitions and Open Calls: Current Deadlines - Art Vision Syndicate",
+    "status": "analyzed",
+    "score": 2.9,
+    "category": null,
+    "official_url": "https://art-vision-syndicate.de/fotowettbewerbe-open-calls-en",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "none",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [],
+    "id": "2835cc64aa4a5d4e",
+    "first_seen": "2026-12-28T14:01:16.298245+00:00",
+    "last_updated": "2026-12-28T14:01:16.298263+00:00"
+  },
+  "c80f02d3546b86d3": {
+    "url": "https://galmeek.com/international-court-of-justice-judicial-fellowship-programme-2026-2027-fully-funded",
+    "title": "International Court of Justice Judicial Fellowship Programme 2026–2027; Fully Funded. - GALMEEK",
+    "status": "closed",
+    "deadline": "2026-02-05",
+    "id": "c80f02d3546b86d3",
+    "first_seen": "2026-12-28T14:02:45.495514+00:00",
+    "last_updated": "2026-12-28T14:02:45.495534+00:00"
+  },
+  "74af689f2ee46adf": {
+    "url": "https://www.scholarshiptab.com/masters/2",
+    "title": "20 Masters Degree Scholarships for International Students 2026-2027. Scholarships for masters study abroad for international students (Page 2) | ScholarshipTab",
+    "status": "closed",
+    "deadline": "2026-02-27",
+    "id": "74af689f2ee46adf",
+    "first_seen": "2026-12-28T14:14:36.699410+00:00",
+    "last_updated": "2026-12-28T14:14:36.699425+00:00"
+  },
+  "ac1415675d121996": {
+    "url": "https://www.instagram.com/p/DdS1_1SCCuT",
+    "title": "Fully Funded Scholarships on Instagram: \"Devin AI Ambassador Program 2027 for Global Developers (Earn Free Credits) Offered by: Devin Duratio…\"",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "No page text or visible content was supplied; I cannot inspect whether the Instagram post contains application fees, official links, or other warning signs, so the legitimacy cannot be determined.",
+    "id": "ac1415675d121996",
+    "first_seen": "2026-12-28T14:15:02.183571+00:00",
+    "last_updated": "2026-12-28T14:15:02.183590+00:00"
   }
 }
