@@ -31057,5 +31057,241 @@
     "id": "ac1415675d121996",
     "first_seen": "2026-12-28T14:15:02.183571+00:00",
     "last_updated": "2026-12-28T14:15:02.183590+00:00"
+  },
+  "b07329a324e197ba": {
+    "url": "https://potenue.com/2026/09/18/mats-residency-2026",
+    "title": "MATS Residency 2026: Fully Funded AI Safety Research Fellowship",
+    "status": "closed",
+    "deadline": null,
+    "id": "b07329a324e197ba",
+    "first_seen": "2026-12-29T13:22:53.288202+00:00",
+    "last_updated": "2026-12-29T13:22:53.288224+00:00"
+  },
+  "a63d776bd9904be8": {
+    "url": "https://opportunitiescorners.com/st-andrews-blue-carbon-summer-course-2027/",
+    "title": "St Andrews Blue Carbon Summer Course 2027 in Scotland (Fully Funded)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing is on a third‑party aggregator and provides only a generic Gmail address for contact, with no official University of St Andrews email or direct link to an official program page. The claim of a fully funded summer school covering travel, accommodation and fees for all international participants is unusually generous and lacks a clear funding source, which are common red flags for scams.",
+    "id": "a63d776bd9904be8",
+    "first_seen": "2026-12-29T13:23:20.494547+00:00",
+    "last_updated": "2026-12-29T13:23:20.494569+00:00"
+  },
+  "69775d84438c95fd": {
+    "url": "https://opportunitiescorners.com/ayfn-japan-spring-culture-camp-2027/",
+    "title": "AYFN Japan Spring Culture Camp 2027 (Fully Funded)",
+    "status": "scam",
+    "credibility_status": "HIGH_RISK",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing requires applicants to upload a \"Proof of application fee\" despite claiming the program is fully funded, and the official contact is a generic Gmail address. Additionally, there are inconsistencies (Tokyo vs Osaka, 5‑day vs 6‑day duration) that suggest the offer is not legitimate.",
+    "id": "69775d84438c95fd",
+    "first_seen": "2026-12-29T13:24:05.751909+00:00",
+    "last_updated": "2026-12-29T13:24:05.751933+00:00"
+  },
+  "6b38d76b209937a0": {
+    "url": "https://www.opportunitiesforafricans.com/the-renaissance-africa-energy-internship-programme-2027/",
+    "title": "The Renaissance Africa Energy Internship Programme 2027 for young Nigerian students.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality mismatch: must be a Nigerian citizen",
+      "Student status: must be enrolled full-time in an undergraduate programme"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly requires applicants to be Nigerian citizens and to be enrolled full-time in an undergraduate programme. The candidate is an Ethiopian national and is a working professional, not currently enrolled in any undergraduate program. These are hard blockers.",
+    "id": "6b38d76b209937a0",
+    "first_seen": "2026-12-29T13:25:10.061463+00:00",
+    "last_updated": "2026-12-29T13:25:10.061487+00:00"
+  },
+  "cc316f41356b7e9e": {
+    "url": "https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling/",
+    "title": "2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling (US$5,000 cash prize & professional development program at The Economist’s HQ in London, UK).",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Proof of current employment as a journalist in an African news organization",
+      "Copy of a qualifying published story (or broadcast clip) dated between Dec 1 2025 and Dec 1 2026",
+      "Official English language test certificate (if the contest requires formal proof)"
+    ],
+    "blocking_issues": [
+      "Not a journalist (no evidence of employment with a news media outlet)",
+      "Not working in Africa (currently based in Lao PDR)",
+      "No published journalistic piece submitted for the contest"
+    ],
+    "addressable_gaps": [
+      "Obtain a verifiable English proficiency test score (e.g., Duolingo, MOI) if required",
+      "Produce a published journalism piece within the required date window"
+    ],
+    "reasoning": "The award requires applicants to be English‑speaking journalists **working in Africa** for print, broadcast, or online news media and to submit a published piece from Dec 1 2025‑Dec 1 2026. Gulilat is an AI developer/marketing specialist/psychologist based in Laos, with no indication of journalism employment or a published journalistic work. These are hard eligibility gaps. English proficiency can be demonstrated, but the core requirement of being a journalist working in Africa is not met.",
+    "id": "cc316f41356b7e9e",
+    "first_seen": "2026-12-29T13:26:12.290626+00:00",
+    "last_updated": "2026-12-29T13:26:12.290649+00:00"
+  },
+  "80af92770a8953cb": {
+    "url": "https://www.abstechconnect.com/scholarships/call-for-applications-qwen-ambassador-program-2026",
+    "title": "Call for Applications: Qwen Ambassador Program 2026 | AbSApp",
+    "status": "analyzed",
+    "score": 3.8,
+    "category": "creator_programs",
+    "official_url": "https://www.abstechconnect.com/scholarships/call-for-applications-qwen-ambassador-program-2026",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "80af92770a8953cb",
+    "first_seen": "2026-12-29T13:27:44.794043+00:00",
+    "last_updated": "2026-12-29T13:27:44.794061+00:00"
+  },
+  "9e05a808ddc76a1a": {
+    "url": "https://toppingafrica.com/africas-300000-ai-startup-prize-eligibility-deadline-and-founder-checklist",
+    "title": "African AI Startup Grants: $300K Prize Guide 2027 - Topping Africa",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Company registration documents",
+      "Proof of live product or active market pilot",
+      "Evidence of revenue or clear user traction",
+      "Confirmation that the venture’s operations are mainly in Africa"
+    ],
+    "blocking_issues": [
+      "No legally registered African company",
+      "Operations not primarily based in Africa",
+      "No documented live product/pilot or revenue/user traction"
+    ],
+    "addressable_gaps": [
+      "Can register a company in an African country",
+      "Can relocate or establish primary operations in Africa",
+      "Can develop a live product/pilot and demonstrate revenue or traction"
+    ],
+    "reasoning": "The prize requires a legally registered company in an African country, with operations mainly on the continent, a live AI product or active pilot, and documented revenue or user traction. The candidate profile does not mention any registered African company, does not confirm that the venture operates primarily in Africa (the candidate is based in Laos), and provides no evidence of a live product with revenue or traction. Therefore the candidate does not meet the core eligibility criteria.",
+    "id": "9e05a808ddc76a1a",
+    "first_seen": "2026-12-29T13:29:24.284333+00:00",
+    "last_updated": "2026-12-29T13:29:24.284353+00:00"
+  },
+  "722dbe3d455cfe74": {
+    "url": "https://www.instagram.com/p/Dg5Jph9F5jR",
+    "title": "Founders Of UAE on Instagram: \"UAE startups can win Dh200,000 in equity-free grants at the SEF 2027 Pitch Competition. Applications…\"",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The source is an Instagram post with no visible content or details about a scholarship or fellowship, making it impossible to evaluate legitimacy. Without any description, contact information, or program specifics, no assessment can be made.",
+    "id": "722dbe3d455cfe74",
+    "first_seen": "2026-12-29T13:29:28.793064+00:00",
+    "last_updated": "2026-12-29T13:29:28.793102+00:00"
+  },
+  "38607c1c98504134": {
+    "url": "https://www.femaleswitch.com/little_sister_ai_app/tpost/89v1i09in1-top-20-startup-competitions-for-female-e",
+    "title": "Startup Competitions for Female Entrepreneurs (2027): 14 Pitch Competitions and Awards for Women Founders, With Prizes, Rules and Deadlines",
+    "status": "analyzed",
+    "score": 3.2,
+    "category": "startup_competitions",
+    "official_url": "https://www.femaleswitch.com/little_sister_ai_app/tpost/89v1i09in1-top-20-startup-competitions-for-female-e",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "38607c1c98504134",
+    "first_seen": "2026-12-29T13:32:50.185444+00:00",
+    "last_updated": "2026-12-29T13:32:50.185463+00:00"
+  },
+  "70955c11d48793e9": {
+    "url": "https://curatone.art/blog/free-art-competitions-in-2026",
+    "title": "Free Art Competitions 2026–2027: Open Calls With No Entry Fee",
+    "status": "analyzed",
+    "score": 3.1,
+    "category": "cash_prize_competitions",
+    "official_url": "https://curatone.art/blog/free-art-competitions-in-2026",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "70955c11d48793e9",
+    "first_seen": "2026-12-29T13:36:07.739694+00:00",
+    "last_updated": "2026-12-29T13:36:07.739713+00:00"
+  },
+  "76d3c0d66ea448e6": {
+    "url": "https://potenue.com/2026/08/12/4-fully-funded-global-competitions",
+    "title": "4 Fully Funded Global Competitions (Up to $30K Prizes)",
+    "status": "analyzed",
+    "score": 4.9,
+    "category": "cash_prize_competitions",
+    "official_url": "https://potenue.com/2026/08/12/4-fully-funded-global-competitions",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "CONFIRMED_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [
+      "3,000-word qualifying essay (for International Public Policy Forum)"
+    ],
+    "id": "76d3c0d66ea448e6",
+    "first_seen": "2026-12-29T13:38:14.538345+00:00",
+    "last_updated": "2026-12-29T13:38:14.538369+00:00"
+  },
+  "bbb9f2b7cf71cb5c": {
+    "url": "https://curatone.art/blog/free-art-competitions-in-2027",
+    "title": "Free Art Competitions 2026–2027: Open Calls With No Entry Fee",
+    "status": "analyzed",
+    "score": 3.4,
+    "category": "cash_prize_competitions",
+    "official_url": "https://curatone.art/blog/free-art-competitions-in-2027",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "bbb9f2b7cf71cb5c",
+    "first_seen": "2026-12-29T13:41:33.616841+00:00",
+    "last_updated": "2026-12-29T13:41:33.616862+00:00"
+  },
+  "6d3bc279eaf55464": {
+    "url": "https://artfond.me/en/open-calls/emerging-artists",
+    "title": "Open calls for emerging artists (2026–2027) | ArtFond",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Evidence of artistic practice (portfolio, exhibition history, art-related degree or training)"
+    ],
+    "blocking_issues": [
+      "Core requirement of being an artist / providing an artistic portfolio is not met"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "All listed calls are explicitly for artists (emerging, professional, or with recent graduation in art-related fields). The candidate's profile shows no artistic practice, portfolio, or evidence of work in visual/performing arts, which is a core eligibility criterion for every opportunity. Nationality, age, and student status are not blockers, but the lack of an artistic background is.",
+    "id": "6d3bc279eaf55464",
+    "first_seen": "2026-12-29T13:43:14.541106+00:00",
+    "last_updated": "2026-12-29T13:43:14.541129+00:00"
   }
 }

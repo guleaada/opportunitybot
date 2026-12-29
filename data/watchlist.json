@@ -2171,7 +2171,8 @@
     "last_known_deadline": "2026-10-24",
     "reason": "closed at discovery; likely annual",
     "id": "add5e067e84dd11e",
-    "added": "2026-12-25T12:07:04.868711+00:00"
+    "added": "2026-12-29T13:21:30.256504+00:00",
+    "last_checked": "2026-12-29T13:21:30.255201"
   },
   "9bb0d4e8ff21a223": {
     "url": "https://www.startupgrantsindia.com/providers/ghrtbi-nagpur",
@@ -2179,7 +2180,8 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "9bb0d4e8ff21a223",
-    "added": "2026-12-25T12:12:37.405716+00:00"
+    "added": "2026-12-29T13:21:30.352665+00:00",
+    "last_checked": "2026-12-29T13:21:30.351286"
   },
   "beb569b4a0f1dd2c": {
     "url": "https://grantedai.com/grants/2027-global-learning-challenge-mit-solve-765f9a7a",
@@ -2187,7 +2189,8 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "beb569b4a0f1dd2c",
-    "added": "2026-12-25T12:13:16.032526+00:00"
+    "added": "2026-12-29T13:21:30.464097+00:00",
+    "last_checked": "2026-12-29T13:21:30.462729"
   },
   "a028c408e7833a16": {
     "url": "https://grants.watch/programs/ai-boost-ai-challenge-competition",
@@ -2195,7 +2198,8 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "a028c408e7833a16",
-    "added": "2026-12-25T12:13:43.478758+00:00"
+    "added": "2026-12-29T13:21:32.535015+00:00",
+    "last_checked": "2026-12-29T13:21:32.533712"
   },
   "cf49ed571cd208c7": {
     "url": "https://www.facebook.com/InnovationBridge/posts/open-call-build-with-gemini-xprize-launches-2-million-global-ai-venture-challeng/1460945936069507",
@@ -2203,7 +2207,8 @@
     "last_known_deadline": "2026-08-17",
     "reason": "closed at discovery; likely annual",
     "id": "cf49ed571cd208c7",
-    "added": "2026-12-25T12:13:54.713512+00:00"
+    "added": "2026-12-29T13:21:34.444629+00:00",
+    "last_checked": "2026-12-29T13:21:34.443231"
   },
   "0f9a7f3f77918cbf": {
     "url": "https://abroadbridge.blog/best-fully-funded-scholarships-international-students",
@@ -2394,5 +2399,22 @@
     "snippet": "As the market matures, We Work Remotely sees its own role growing alongside it: connecting skilled professionals with legitimate, fully remote roles, and helping companies hire with confidence across the world. If 2026 was the year remote work settled in, the data suggests 2027 will be the year it keeps climbing.",
     "id": "1f14c93971887481",
     "added": "2026-12-28T14:21:48.015251+00:00"
+  },
+  "b07329a324e197ba": {
+    "url": "https://potenue.com/2026/09/18/mats-residency-2026",
+    "title": "MATS Residency 2026: Fully Funded AI Safety Research Fellowship",
+    "last_known_deadline": null,
+    "reason": "closed at discovery; likely annual",
+    "id": "b07329a324e197ba",
+    "added": "2026-12-29T13:22:53.325589+00:00"
+  },
+  "0901de0e2f5762ce": {
+    "url": "https://www.eunita.eu/analyses/eic-prize-women-innovators-2027.pdf",
+    "title": "WIP 2027: Open Call Analysis",
+    "retry_analysis": true,
+    "snippet": "# EUROPEAN PRIZE FOR WOMEN INNOVATORS 2027\n1991) and EIT Women Leadership (a direct link to the EIT Community) pay €50,000, €30,000 and €20,000 each. A jury scores each application from 0 to 10 on breakthrough innovation, impact and inspiration, using a Part B of up to 15 pages and a video of up to 90 seconds. The deadline is 1 December 2026, 17:00 CET. A company registered during 2025 may be eligible for the next edition; one registered in 2026 would not. [...] \n##### Deadline: 1 December 2026, 17:00 CET (18:00 in Romania) | Award ceremony\n\n##### planned for June 2027 | Next edition: Rules of Contest not published\n\nCall budget: €420,000 for nine prizes (Derived estimate) | Women Innovators: €100,000, €70,000, €50,000 | Rising Innovators and EIT Women Leadership: €50,000, €30,000, €20,000 each | A prize paid to a person, not a grant\n\nPrepared by\n\n### EUnita — EU Grant Advisory & Consultancy\n\nAnalysis date: 18 November 2026 [...] \n|Item|Position Source|\n|---|---|\nHORIZON-EIC-2026-PRIZE-WIP-RisingInnovators files (Rising Innovators) and HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP (EIT Women Leadership). Status “Open For Submission” on 18 November 2026; opened 2 September 2026; single-stage 1 December 2026, 17:00 CET (Brussels). Derived estimate: 16:00 Rules of Contest s. 4 p. 6, s. UTC, 18:00 in Romania. Call deadlines cannot be extended 13 p. 17 Women Innovators: €100,000, €70,000 and €50,000. Rising Rules of Contest s. 3 p.",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "0901de0e2f5762ce",
+    "added": "2026-12-29T13:43:47.023388+00:00"
   }
 }
