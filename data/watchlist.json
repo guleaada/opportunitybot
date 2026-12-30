@@ -2216,7 +2216,8 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "0f9a7f3f77918cbf",
-    "added": "2026-12-26T11:37:40.469104+00:00"
+    "added": "2026-12-30T12:36:28.914452+00:00",
+    "last_checked": "2026-12-30T12:36:28.913151"
   },
   "2bc2305abe55ae5c": {
     "url": "https://msmeafricaonline.com/call-for-applications-y-combinator-fall-2026-startup-accelerator-and-funding-program",
@@ -2224,16 +2225,8 @@
     "last_known_deadline": "2026-07-27",
     "reason": "closed at discovery; likely annual",
     "id": "2bc2305abe55ae5c",
-    "added": "2026-12-26T11:45:12.999150+00:00"
-  },
-  "77f7bea4d0477f5f": {
-    "url": "https://www.globalsouthopportunities.com/2026/12/07/waseda",
-    "title": "Waseda University Visiting Researcher Programme 2026–2027 in Japan for International Researchers - Global South Opportunities",
-    "retry_analysis": true,
-    "snippet": "# Waseda University Visiting Researcher Programme 2026–2027 in Japan for International Researchers\nSelected researchers will receive remuneration for their duties, accommodation support, shared office facilities, and assistance with visa arrangements for themselves and their spouses.\n\nApplications must be submitted online by January 29, 2027, at 5:00 PM Japan Standard Time.\n\nBE READY TO APPLY FOR FULLY FUNDED OPPORTUNITIES HERE [...] \n## Who Is Eligible to Apply?\nApplicants who have previously participated in the WIAS Visiting Researcher or Visiting Scholar programmes are not eligible to reapply under this call.\n\nA Waseda University host professor must agree to support the applicant’s collaborative research activities and provide the required recommendation.\n\nBE READY TO APPLY FOR FULLY FUNDED OPPORTUNITIES HERE\n\n## Duration and Research Activities\n\nSuccessful applicants will normally receive a one-month appointment lasting 31 days. [...] The appointment is intended to encourage meaningful research collaboration and academic engagement rather than simply provide a short-term institutional affiliation.\n\nBE READY TO APPLY FOR FULLY FUNDED OPPORTUNITIES HERE\n\n## Benefits of the Waseda University Visiting Researcher Programme\n\nSelected applicants will receive several forms of institutional support.",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
-    "id": "77f7bea4d0477f5f",
-    "added": "2026-12-26T11:47:08.138155+00:00"
+    "added": "2026-12-30T12:36:29.224101+00:00",
+    "last_checked": "2026-12-30T12:36:29.222680"
   },
   "721b171d9c75e7e2": {
     "url": "https://www.careerflora.com/post/jyu-visiting-fellow-programme-2027-finland",
@@ -2241,7 +2234,8 @@
     "last_known_deadline": null,
     "reason": "closed at discovery; likely annual",
     "id": "721b171d9c75e7e2",
-    "added": "2026-12-26T11:47:20.004629+00:00"
+    "added": "2026-12-30T12:37:24.108167+00:00",
+    "last_checked": "2026-12-30T12:37:24.106950"
   },
   "fb8ccea6416bc506": {
     "url": "https://ercim-news.ercim.eu/en144/announcements/inesc-tec-international-visiting-researcher-programme-2026",
@@ -2249,7 +2243,8 @@
     "last_known_deadline": "2026-05-15",
     "reason": "closed at discovery; likely annual",
     "id": "fb8ccea6416bc506",
-    "added": "2026-12-26T11:47:28.981487+00:00"
+    "added": "2026-12-30T12:37:24.235455+00:00",
+    "last_checked": "2026-12-30T12:37:24.234045"
   },
   "8cb0b99bcdeb6e7b": {
     "url": "https://www.facebook.com/61577918528007/posts/calling-all-researchersapplications-are-now-open-for-the-202627-fulbright-visiti/122125195736930617",
@@ -2332,11 +2327,12 @@
   "f4c11c0a75af6e97": {
     "url": "https://www2.fundsforngos.org/fellowships/apply-now-act-foundation-scale-up-grants-for-proven-impact-africa",
     "title": "Apply Now: ACT Foundation Scale-up Grants for Proven Impact (Africa) - fundsforNGOs",
-    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "reason": "closed at discovery; likely annual",
     "retry_analysis": true,
     "snippet": "The Aspire Coronation Trust (ACT) Foundation invites applications for its 2027 Grant Cycle, offering scale-up grants to support high-impact initiatives across Africa. The application period opens on 30 November 2026 and closes on 18 December 2026. These grants aim to foster sustainable projects that address social, economic, and environmental challenges in the region. [...] \n# How to Apply\nFor detailed application guidelines, visit the ACT Foundation official guidelines.\n\n## Frequently Asked Questions\n\nWhat is the deadline for the 2027 Grant Cycle?\n\nApplications must be submitted by 18 December 2026, 11:59 PM WAT.\n\nWho can apply for these grants?\n\nOrganizations across Africa that can demonstrate measurable results and credible project effectiveness are eligible.\n\nWhat is the duration of the funding?\n\nThe grants support projects for a period of 6 to 12 months.",
     "id": "f4c11c0a75af6e97",
-    "added": "2026-12-28T14:10:50.917030+00:00"
+    "added": "2026-12-30T12:43:40.353363+00:00",
+    "last_known_deadline": "2026-12-18"
   },
   "42062d21c51409cc": {
     "url": "https://thestudentscholarships.com/scholarships-international-students",
@@ -2416,5 +2412,13 @@
     "reason": "legitimacy check returned an unparseable reply; retry on a later run",
     "id": "0901de0e2f5762ce",
     "added": "2026-12-29T13:43:47.023388+00:00"
+  },
+  "552216dcf97828a8": {
+    "url": "https://www.femaleswitch.com/annie_ai_app/tpost/tg7k3pgy41-top-10-incubators-for-early-stage-startu",
+    "title": "Startup Incubators in Europe (2027): 20 Programmes for Early-Stage Founders and How to Apply",
+    "last_known_deadline": null,
+    "reason": "monitoring — not confirmed open at scan time",
+    "id": "552216dcf97828a8",
+    "added": "2026-12-30T12:54:42.686528+00:00"
   }
 }
