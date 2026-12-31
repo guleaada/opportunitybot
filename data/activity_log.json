@@ -1,183 +1,5 @@
 [
   {
-    "at": "2026-12-04T06:00:14.814074+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
-  },
-  {
-    "at": "2026-12-04T06:00:57.111001+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://worldscholarshipforum.com/20172018-fully-funded-scholarships-apply-now: 403"
-  },
-  {
-    "at": "2026-12-04T06:05:14.812406+00:00",
-    "kind": "scan_complete",
-    "message": "daily scan finished",
-    "matches": 1,
-    "stats": {
-      "discovered": 276,
-      "already_seen": 52,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 1,
-      "ineligible": 6,
-      "closed": 4,
-      "deep_analyzed": 3,
-      "scored_high": 1,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 2,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 55
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 285,
-          "after_dedupe": 276
-        }
-      },
-      "signal_rescued": 5,
-      "deduped": 0
-    }
-  },
-  {
-    "at": "2026-12-04T06:05:14.817286+00:00",
-    "kind": "run",
-    "mode": "scan",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 276,
-      "already_seen": 52,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 1,
-      "ineligible": 6,
-      "closed": 4,
-      "deep_analyzed": 3,
-      "scored_high": 1,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 2,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 55
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 285,
-          "after_dedupe": 276
-        }
-      },
-      "signal_rescued": 5,
-      "deduped": 0,
-      "matches": 1
-    }
-  },
-  {
-    "at": "2026-12-05T14:04:06.927959+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://worldscholarshipforum.com/20172018-fully-funded-scholarships-apply-now: 403"
-  },
-  {
-    "at": "2026-12-05T14:04:09.261801+00:00",
-    "kind": "run",
-    "mode": "watchlist",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 0,
-      "already_seen": 0,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 0,
-      "legit_unknown": 0,
-      "ineligible": 0,
-      "closed": 0,
-      "deep_analyzed": 0,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 0,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "reopened": 1,
-      "matches": 0
-    }
-  },
-  {
-    "at": "2026-12-05T14:04:09.530269+00:00",
-    "kind": "scan_start",
-    "message": "daily scan started"
-  },
-  {
-    "at": "2026-12-05T14:09:14.155072+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/fullyfundedscholarships2027/posts/list-of-26-fully-funded-fellowships-2027-for-international-student-applicants-wo/1586143056869390: 400"
-  },
-  {
-    "at": "2026-12-05T14:20:47.430551+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
-  },
-  {
     "at": "2026-12-05T14:22:33.552684+00:00",
     "kind": "scan_complete",
     "message": "daily scan finished",
@@ -4512,6 +4334,184 @@
         }
       },
       "signal_rescued": 5,
+      "deduped": 0,
+      "matches": 1
+    }
+  },
+  {
+    "at": "2026-12-31T12:54:38.764713+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.facebook.com/61577918528007/posts/calling-all-researchersapplications-are-now-open-for-the-202627-fulbright-visiti/122125195736930617: 400"
+  },
+  {
+    "at": "2026-12-31T12:57:17.162534+00:00",
+    "kind": "run",
+    "mode": "watchlist",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 0,
+      "already_seen": 0,
+      "known_scam": 0,
+      "fetch_failed": 0,
+      "first_pass_dropped": 0,
+      "scam": 0,
+      "legit_unknown": 0,
+      "ineligible": 2,
+      "closed": 1,
+      "deep_analyzed": 0,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 1,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "reopened": 3,
+      "matches": 0
+    }
+  },
+  {
+    "at": "2026-12-31T12:57:17.396667+00:00",
+    "kind": "scan_start",
+    "message": "daily scan started"
+  },
+  {
+    "at": "2026-12-31T13:00:46.912272+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+    "at": "2026-12-31T13:04:55.014004+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.facebook.com/ResearchKMUTT/posts/three-international-research-grants-for-2026-are-now-open-1-call-for-proposals-2/122226581576330861: 400"
+  },
+  {
+    "at": "2026-12-31T13:08:16.314260+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.sesamers.com/deadlines: 403"
+  },
+  {
+    "at": "2026-12-31T13:08:54.699733+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://22opportunities.com/open-calls: 403"
+  },
+  {
+    "at": "2026-12-31T13:09:57.288246+00:00",
+    "kind": "scan_complete",
+    "message": "daily scan finished",
+    "matches": 1,
+    "stats": {
+      "discovered": 275,
+      "already_seen": 106,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 2,
+      "scam": 1,
+      "legit_unknown": 1,
+      "ineligible": 6,
+      "closed": 1,
+      "deep_analyzed": 2,
+      "scored_high": 1,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 3,
+      "legit_unparseable": 1,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 49
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 279,
+          "after_dedupe": 275
+        }
+      },
+      "signal_rescued": 3,
+      "deduped": 0
+    }
+  },
+  {
+    "at": "2026-12-31T13:09:57.292635+00:00",
+    "kind": "run",
+    "mode": "scan",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 275,
+      "already_seen": 106,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 2,
+      "scam": 1,
+      "legit_unknown": 1,
+      "ineligible": 6,
+      "closed": 1,
+      "deep_analyzed": 2,
+      "scored_high": 1,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 3,
+      "legit_unparseable": 1,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 49
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 279,
+          "after_dedupe": 275
+        }
+      },
+      "signal_rescued": 3,
       "deduped": 0,
       "matches": 1
     }

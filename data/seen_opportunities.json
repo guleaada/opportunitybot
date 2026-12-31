@@ -30650,7 +30650,7 @@
   "335da10f287a732d": {
     "url": "https://scholarshipsforafricans.com/blog/top-fully-funded-masters-2026",
     "title": "115 Top Fully Funded Masters Scholarships for Africans 2026",
-    "status": "notified",
+    "status": "unknown",
     "score": 5.7,
     "category": "scholarships",
     "official_url": "https://scholarshipsforafricans.com/blog/top-fully-funded-masters-2026",
@@ -30659,16 +30659,30 @@
     "deadline": null,
     "reward": "fully_funded",
     "estimated_value": null,
-    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "eligibility_status": "UNCERTAIN",
     "credibility_status": "LIKELY_LEGITIMATE",
     "source_tier": "TIER_4",
     "source_quality": 0,
     "requirements": [],
     "id": "335da10f287a732d",
     "first_seen": "2026-12-26T11:43:01.504674+00:00",
-    "last_updated": "2026-12-26T11:51:00.892479+00:00",
+    "last_updated": "2026-12-31T12:56:56.274515+00:00",
     "notification_tier": "WATCHLIST",
-    "notified_at": "2026-12-26T11:51:00.870438+00:00"
+    "notified_at": "2026-12-26T11:51:00.870438+00:00",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Specific age caps for individual scholarships.",
+      "English language proficiency requirements (minimum scores or accepted tests).",
+      "Minimum GPA or academic standing criteria.",
+      "Field‑of‑study eligibility (some scholarships target specific disciplines).",
+      "Any residency or work‑experience requirements that may be stipulated per scholarship."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an English proficiency test accepted by the specific scholarship (e.g., Duolingo English Test, MOI certificate, IELTS/TOEFL).",
+      "Verify age limits for each scholarship and ensure the candidate (27) falls within any caps."
+    ],
+    "reasoning": "The page lists fully funded master’s scholarships that are targeted at African nationals, which matches the candidate's Ethiopian citizenship. The candidate holds a BSc (the typical minimum degree requirement) and is not a current student, which is acceptable for most of the listed awards. However, the page does not specify critical eligibility criteria such as age limits, required English proficiency scores (IELTS/TOEFL or equivalents), minimum GPA, or field‑of‑study restrictions. These missing details could potentially block the candidate, so a definitive eligibility determination cannot be made."
   },
   "01f279cd821e98c7": {
     "url": "https://grantedai.com/grants/africa-grant-karibu-foundation-e24f35a8",
@@ -31518,5 +31532,248 @@
     "id": "a1e875aabcfd7d85",
     "first_seen": "2026-12-30T12:54:42.655641+00:00",
     "last_updated": "2026-12-30T12:54:42.655658+00:00"
+  },
+  "8cb0b99bcdeb6e7b": {
+    "url": "https://www.facebook.com/61577918528007/posts/calling-all-researchersapplications-are-now-open-for-the-202627-fulbright-visiti/122125195736930617",
+    "title": "Calling All Researchers!\n\nApplications are now open for the 2026–27 Fulbright Visiting Scholar Program 🎓🌍 — a prestigious opportunity for post-doctoral researchers from over 100 countries to conduct research at U.S. institutions for up to one academic year.\n\n✅ Funding & health benefits\n✅ U.S. exchange visitor visa support\nDon’t miss your chance to join a global network of scholars making an impact across disciplines.\n\n🔗 Apply here: https://apply.iie.org/fvsp2026\nDeadline: December 30, 2025\n\n#Fulbright #Scholarship #ResearchOpportunity #ExchangePrograms #StudyInTheUSA | Maha World Textbooks - International Curricula",
+    "status": "closed",
+    "deadline": null,
+    "id": "8cb0b99bcdeb6e7b",
+    "first_seen": "2026-12-31T12:54:40.500099+00:00",
+    "last_updated": "2026-12-31T12:54:40.500117+00:00"
+  },
+  "236a8b6e0588c694": {
+    "url": "https://www.opportunitynest.org/guides/research-opportunities",
+    "title": "Research Internships for International Students: Funded Programmes",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Specific English language score requirements are not stated in the guide",
+      "Exact GPA or academic standing details for each programme are not provided"
+    ],
+    "blocking_issues": [
+      "Must be a currently enrolled student (hard blocker)"
+    ],
+    "addressable_gaps": [
+      "Enroll in a degree program to become a student",
+      "Obtain an English proficiency test (e.g., Duolingo, MOI certificate) if required by a specific programme"
+    ],
+    "reasoning": "All listed funded research internship programmes (KAUST Visiting Student Research Program, Amgen Scholars, DAAD RISE, CERN Summer Student, A*STAR ARAP, Mitacs Globalink, Max Planck internships) require the applicant to be a current undergraduate or graduate student (often in a specific year of study). The candidate is a working professional and not currently enrolled in any academic program, which is a hard blocker for these opportunities. No explicit nationality restriction is mentioned, but the student-status requirement excludes the candidate.",
+    "id": "236a8b6e0588c694",
+    "first_seen": "2026-12-31T12:55:17.656581+00:00",
+    "last_updated": "2026-12-31T12:55:17.656600+00:00"
+  },
+  "cd5aa17f063b313c": {
+    "url": "https://www.opportunitiesforafricans.com/humangle-strengthening-community-journalism-and-human-rights-advocacy-in-northern-nigeria-fellowship-ii/",
+    "title": "HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship II for community journalists and advocates (Monthly Stipend)",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_3",
+    "reasoning": "The listing provides no application fee and offers a monthly stipend, which is typical of legitimate fellowships, but the only contact information is a generic @opportunitiesforafricans.com email and no direct link to an official HumAngle website or sponsor is given. The lack of verifiable organizational details (e.g., a .org/.ng domain, known partner institutions) raises doubts about authenticity.",
+    "id": "cd5aa17f063b313c",
+    "first_seen": "2026-12-31T12:58:40.687681+00:00",
+    "last_updated": "2026-12-31T12:58:40.687698+00:00"
+  },
+  "b3f747de2b0c3aa7": {
+    "url": "https://www.opportunitiesforafricans.com/the-global-landscapes-forum-glf-landscape-leadership-camp-2027/",
+    "title": "The Global Landscapes Forum (GLF) Landscape Leadership Camp 2027 for emerging Environmental Leaders (Fully Funded to Nairobi, Kenya)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Current residency is outside Africa (must be a resident of an African country)"
+    ],
+    "addressable_gaps": [
+      "Relocate to an African country before the application deadline to meet the residency requirement"
+    ],
+    "reasoning": "The program requires applicants to be both a citizen and a current resident of an African country. The candidate is an Ethiopian citizen (eligible) but is currently residing in Vientiane, Lao PDR, which does not satisfy the residency requirement. All other stated criteria (age 27, passion for communities/landscapes) are met.",
+    "id": "b3f747de2b0c3aa7",
+    "first_seen": "2026-12-31T12:59:25.111451+00:00",
+    "last_updated": "2026-12-31T12:59:25.111470+00:00"
+  },
+  "ca736fc89107f410": {
+    "url": "https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists/",
+    "title": "The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Proof of published journalism work in the required languages."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Provide evidence of published journalism (articles, broadcasts, or social media pieces) in English, French, or Arabic."
+    ],
+    "reasoning": "The awards require applicants to be journalists who have published work in English, French, or Arabic. The candidate's profile does not mention any journalism experience or published articles, so this core eligibility criterion cannot be verified. All other potential hard blockers (nationality, age, student status, degree level) are satisfied or not applicable.",
+    "id": "ca736fc89107f410",
+    "first_seen": "2026-12-31T13:00:21.606183+00:00",
+    "last_updated": "2026-12-31T13:00:21.606200+00:00"
+  },
+  "5bb759ba653c3f2f": {
+    "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/czech-government-scholarships-2026-27-fully-funded-masters-phd-for-developing-countries",
+    "title": "Czech Government Scholarships 2026/27 – Fully Funded Master’s & PhD for Developing Countries - OYA Opportunities | OYA Opportunities",
+    "status": "analyzed",
+    "score": 4.8,
+    "category": "scholarships",
+    "official_url": "https://oyaop.com/opportunity/scholarships-and-fellowships/czech-government-scholarships-2026-27-fully-funded-masters-phd-for-developing-countries",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "5bb759ba653c3f2f",
+    "first_seen": "2026-12-31T13:02:21.104425+00:00",
+    "last_updated": "2026-12-31T13:02:21.104442+00:00"
+  },
+  "d1d51f070f2b0fd0": {
+    "url": "https://opportunitiescorners.com/oecd-internship-2027/",
+    "title": "OECD Internship 2027 in Paris, France (1000 Euros/Month)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Not currently enrolled in a full-time degree programme (must be a student)",
+      "Nationality not an OECD member country (internships primarily allocated to OECD nationals)"
+    ],
+    "addressable_gaps": [
+      "Enroll in a full-time degree programme to meet student status",
+      "Obtain an English proficiency test certificate if needed"
+    ],
+    "reasoning": "The OECD Internship explicitly requires applicants to be enrolled in a full-time degree programme and to remain enrolled throughout the internship. The candidate is a working professional and not currently a student, which violates this requirement. Additionally, the internship is primarily allocated to nationals of OECD member countries, and the candidate is Ethiopian (non‑OECD), creating a nationality mismatch. Both constitute hard blockers.",
+    "id": "d1d51f070f2b0fd0",
+    "first_seen": "2026-12-31T13:03:59.887785+00:00",
+    "last_updated": "2026-12-31T13:03:59.887804+00:00"
+  },
+  "77c3ce9a97438865": {
+    "url": "https://www.opportunitiesforafricans.com/the-centre-for-journalism-innovation-and-development-cjid-dubawa-practical-ai-for-ghanaian-media-professionals/",
+    "title": "The Centre for Journalism Innovation and Development (CJID)/DUBAWA Practical AI for Ghanaian Media Professionals.",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality mismatch: program limited to Ghanaian citizens",
+      "Location requirement: must be based in Accra or Kumasi, Ghana",
+      "Professional background: must be a media journalist or content creator in Ghana"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly states it is open only to Ghanaian media practitioners and content creators located in Accra or Kumasi. The candidate is an Ethiopian national, currently residing in Laos, and works as an AI developer/marketing specialist/psychologist, not as a Ghanaian journalist or media professional. Therefore the candidate does not meet the core nationality and professional criteria.",
+    "id": "77c3ce9a97438865",
+    "first_seen": "2026-12-31T13:04:54.802970+00:00",
+    "last_updated": "2026-12-31T13:04:54.802988+00:00"
+  },
+  "49565d6befbddc51": {
+    "url": "https://www.facebook.com/ResearchKMUTT/posts/three-international-research-grants-for-2026-are-now-open-1-call-for-proposals-2/122226581576330861",
+    "title": "สำนักงานวิจัย นวัตกรรมและพันธมิตร - สวนพ. on Facebook: \"📣Three international research grants for 2026 are now open: 1. Call for proposals 2026: Ophthalmolog…\"",
+    "status": "closed",
+    "deadline": "2026-10-01",
+    "id": "49565d6befbddc51",
+    "first_seen": "2026-12-31T13:05:05.487233+00:00",
+    "last_updated": "2026-12-31T13:05:05.487250+00:00"
+  },
+  "22848020180d7491": {
+    "url": "https://www.instagram.com/p/Dhep0fJDpoQ",
+    "title": "Eyes Of Hope on Instagram: \"🌍 GRANTS ROUND 4 — FOR AFRICA 🌍 5 open grants for work in Africa — verified today, 27 Dec 2026, from…\"",
+    "status": "filtered_out",
+    "reason": "Only mentions Instagram, not a funded scholarship or fellowship",
+    "id": "22848020180d7491",
+    "first_seen": "2026-12-31T13:05:11.642103+00:00",
+    "last_updated": "2026-12-31T13:05:11.642122+00:00"
+  },
+  "93d8bf126408a7d7": {
+    "url": "https://www.instagram.com/p/Dhaw_wFD7AK",
+    "title": "Eyes Of Hope on Instagram: \"🌍 GRANTS ROUND 4 — 5 OPEN GRANTS FOR AFRICA 🌍 Verified today, 25 Dec 2026, from official funder sour…\"",
+    "status": "filtered_out",
+    "reason": "The entry is just 'Instagram', not a scholarship or funded program.",
+    "id": "93d8bf126408a7d7",
+    "first_seen": "2026-12-31T13:05:16.494448+00:00",
+    "last_updated": "2026-12-31T13:05:16.494468+00:00"
+  },
+  "0901de0e2f5762ce": {
+    "url": "https://www.eunita.eu/analyses/eic-prize-women-innovators-2027.pdf",
+    "title": "WIP 2027: Open Call Analysis",
+    "status": "legitimacy_unknown",
+    "credibility_status": "NEEDS_VERIFICATION",
+    "source_tier": "TIER_4",
+    "reasoning": "The provided PDF contains only garbled, non-readable text with no discernible information about the EIC Prize Women Innovators 2027 program, making it impossible to assess legitimacy or identify any red flags.",
+    "id": "0901de0e2f5762ce",
+    "first_seen": "2026-12-31T13:05:36.131276+00:00",
+    "last_updated": "2026-12-31T13:05:36.131295+00:00"
+  },
+  "281fafb981755029": {
+    "url": "https://opportuning.art/opportunity/0e9aaa0c-ed96-4dfa-882f-f7ada951d978",
+    "title": "Open Call: Art Prize 2027 — €15,000 prize · Deadline 30 Dec 2026 | Opportuning",
+    "status": "notified",
+    "score": 5.8,
+    "category": "cash_prize_competitions",
+    "official_url": "https://opportuning.art/opportunity/0e9aaa0c-ed96-4dfa-882f-f7ada951d978",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "fully_funded",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": 0,
+    "requirements": [],
+    "id": "281fafb981755029",
+    "first_seen": "2026-12-31T13:08:15.912649+00:00",
+    "last_updated": "2026-12-31T13:09:57.251214+00:00",
+    "notification_tier": "WATCHLIST",
+    "notified_at": "2026-12-31T13:09:57.228705+00:00"
+  },
+  "138465cb90a919be": {
+    "url": "https://www.sesamers.com/deadlines",
+    "title": "The Deadline Desk: every open call in European tech",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [
+      "Whether the candidate has a registered legal entity (and in which country)",
+      "Company age/stage requirements (e.g. 'young startup' definitions)",
+      "Whether nationality or residency restrictions apply beyond the regional incorporation requirement",
+      "Full eligibility criteria for each call — the digest provides only one-line summaries",
+      "Co-funding requirements (EIT Health covers max 50% of budget; Start?Zuschuss covers 50% of costs) which conflict with the candidate's stated avoidance of partially funded programs"
+    ],
+    "blocking_issues": [
+      "All listed calls require a registered startup/company (or consortium) in a specific European jurisdiction (Switzerland, Bavaria/Germany, Sweden, Spain, France); candidate is an individual based in Lao PDR with no stated incorporated entity in any of these regions",
+      "EIT Health call requires a consortium and a medical device project — no matching consortium or device stated"
+    ],
+    "addressable_gaps": [
+      "Could incorporate a company or join a consortium, but not feasible within these deadlines",
+      "No English test needed for these calls, so the missing IELTS/TOEFL is not a barrier here"
+    ],
+    "reasoning": "This is a digest of six European tech funding calls, and every entry is scoped to a registered company/startup in a specific jurisdiction rather than to an individual: Venture Leaders Technology 2027 is for 'ten Swiss tech startups'; Start?Zuschuss! is a 'Bavarian grant' for 'young technology-oriented digital startups'; Vinnova – Innovative Startups is a 'Swedish government grant' for 'young startups'; EIT Health Innovation Validation funds 'consortia developing a digital or AI medical device'; Premios EmprendeXXI gives prizes 'to companies'; X-UP Create! recruits 'deeptech startups and projects' for an Ecole polytechnique incubation cohort. The candidate is an individual working professional based in Vientiane, Lao PDR, with no stated registered company in Switzerland, Bavaria, Sweden, Spain or France, and no stated consortium or incorporated entity behind SebilAI/JobsAI. The regional incorporation/registration conditions are implicit in the call titles rather than spelled out, so this is a likely rather than explicit exclusion.",
+    "id": "138465cb90a919be",
+    "first_seen": "2026-12-31T13:08:54.570908+00:00",
+    "last_updated": "2026-12-31T13:08:54.570930+00:00"
+  },
+  "87c29c429575219d": {
+    "url": "https://visarte.ch/de/ausschreibungen/open-call-un-realized-art-prize-2027",
+    "title": "Visarte | OPEN CALL UN-REALIZED ART PRIZE 2027",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Details on application format, required documentation, and jury evaluation criteria (not stated in the provided text)."
+    ],
+    "blocking_issues": [
+      "Nationality/residency requirement: must be living/working in Switzerland or be a Swiss artist abroad; candidate is Ethiopian in Lao PDR.",
+      "Professional field requirement: must be a professional visual artist; candidate's profile is AI/tech, marketing, psychology."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly states eligibility is limited to 'Professional visual artists and collectives living or working in Switzerland, as well as Swiss artists living abroad.' The candidate is an Ethiopian national residing in Lao PDR, not a Swiss citizen, and does not live or work in Switzerland. Additionally, the candidate's background is in AI development, marketing, and psychology, not visual arts. Both nationality/residency and professional field are hard blockers.",
+    "id": "87c29c429575219d",
+    "first_seen": "2026-12-31T13:09:54.894065+00:00",
+    "last_updated": "2026-12-31T13:09:54.894085+00:00"
   }
 }

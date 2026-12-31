@@ -84646,5 +84646,549 @@
     "tokens_in": 135,
     "tokens_out": 40,
     "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:54:39.730906+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 961,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:54:40.416155+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 533,
+    "tokens_out": 274,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:54:41.556098+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 2379,
+    "tokens_out": 269,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:54:42.177169+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 1951,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:54:53.861351+00:00",
+    "provider": "groq",
+    "task": "scam_detection",
+    "tokens_in": 2262,
+    "tokens_out": 189,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:55:17.561560+00:00",
+    "provider": "groq",
+    "task": "deep_eligibility",
+    "tokens_in": 2693,
+    "tokens_out": 829,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:55:41.942700+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 3051,
+    "tokens_out": 223,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:56:03.791742+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 2623,
+    "tokens_out": 241,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:56:27.771078+00:00",
+    "provider": "groq",
+    "task": "scam_detection",
+    "tokens_in": 2950,
+    "tokens_out": 335,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:56:56.190944+00:00",
+    "provider": "groq",
+    "task": "deep_eligibility",
+    "tokens_in": 3365,
+    "tokens_out": 601,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:57:15.487839+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 2149,
+    "tokens_out": 133,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:58:39.311296+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 1887,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:58:39.654137+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 1459,
+    "tokens_out": 162,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:58:40.603241+00:00",
+    "provider": "groq",
+    "task": "scam_detection",
+    "tokens_in": 1795,
+    "tokens_out": 394,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:58:41.366782+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 1778,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:58:53.020372+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 1350,
+    "tokens_out": 176,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:59:08.934736+00:00",
+    "provider": "groq",
+    "task": "scam_detection",
+    "tokens_in": 1678,
+    "tokens_out": 297,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:59:25.028184+00:00",
+    "provider": "groq",
+    "task": "deep_eligibility",
+    "tokens_in": 2092,
+    "tokens_out": 462,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:59:41.020191+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 1653,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T12:59:51.540038+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 1225,
+    "tokens_out": 130,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:00:06.263656+00:00",
+    "provider": "groq",
+    "task": "scam_detection",
+    "tokens_in": 1555,
+    "tokens_out": 258,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:00:21.523492+00:00",
+    "provider": "groq",
+    "task": "deep_eligibility",
+    "tokens_in": 1967,
+    "tokens_out": 533,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:00:51.727165+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 1905,
+    "tokens_out": 266,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:00:52.495687+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 1477,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:01:06.290872+00:00",
+    "provider": "groq",
+    "task": "scam_detection",
+    "tokens_in": 1824,
+    "tokens_out": 277,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:01:28.622844+00:00",
+    "provider": "groq",
+    "task": "deep_eligibility",
+    "tokens_in": 2219,
+    "tokens_out": 581,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:01:42.515098+00:00",
+    "provider": "groq",
+    "task": "extract_document_requirements",
+    "tokens_in": 1482,
+    "tokens_out": 341,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:01:55.070754+00:00",
+    "provider": "groq",
+    "task": "estimate_complexity",
+    "tokens_in": 1472,
+    "tokens_out": 211,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:02:21.017022+00:00",
+    "provider": "groq",
+    "task": "final_scoring",
+    "tokens_in": 2935,
+    "tokens_out": 946,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:02:41.427291+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 2270,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:02:53.044272+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 1842,
+    "tokens_out": 131,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:03:13.402510+00:00",
+    "provider": "groq",
+    "task": "scam_detection",
+    "tokens_in": 2156,
+    "tokens_out": 600,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:03:34.563283+00:00",
+    "provider": "groq",
+    "task": "scam_detection",
+    "tokens_in": 2177,
+    "tokens_out": 501,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:03:59.803476+00:00",
+    "provider": "groq",
+    "task": "deep_eligibility",
+    "tokens_in": 2584,
+    "tokens_out": 611,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:04:11.612849+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 1587,
+    "tokens_out": 192,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:04:21.008528+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 1159,
+    "tokens_out": 143,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:04:35.619167+00:00",
+    "provider": "groq",
+    "task": "scam_detection",
+    "tokens_in": 1495,
+    "tokens_out": 252,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:04:54.713080+00:00",
+    "provider": "groq",
+    "task": "deep_eligibility",
+    "tokens_in": 1901,
+    "tokens_out": 421,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:04:59.818798+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 921,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:05:05.401783+00:00",
+    "provider": "groq",
+    "task": "check_deadline",
+    "tokens_in": 493,
+    "tokens_out": 122,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:05:11.554679+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 593,
+    "tokens_out": 195,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:05:16.402826+00:00",
+    "provider": "groq",
+    "task": "first_pass_filter",
+    "tokens_in": 1105,
+    "tokens_out": 141,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:05:23.254002+00:00",
+    "provider": "openrouter",
+    "task": "first_pass_filter",
+    "tokens_in": 10159,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:05:31.254215+00:00",
+    "provider": "openrouter",
+    "task": "check_deadline",
+    "tokens_in": 8271,
+    "tokens_out": 238,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:05:36.043808+00:00",
+    "provider": "openrouter",
+    "task": "scam_detection",
+    "tokens_in": 10030,
+    "tokens_out": 354,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:05:40.195376+00:00",
+    "provider": "openrouter",
+    "task": "first_pass_filter",
+    "tokens_in": 1371,
+    "tokens_out": 138,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:06:00.428695+00:00",
+    "provider": "openrouter",
+    "task": "check_deadline",
+    "tokens_in": 827,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:06:12.644460+00:00",
+    "provider": "openrouter",
+    "task": "scam_detection",
+    "tokens_in": 1180,
+    "tokens_out": 600,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:06:55.732492+00:00",
+    "provider": "openrouter",
+    "task": "scam_detection",
+    "tokens_in": 1330,
+    "tokens_out": 509,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:07:24.946692+00:00",
+    "provider": "openrouter",
+    "task": "deep_eligibility",
+    "tokens_in": 1758,
+    "tokens_out": 1511,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:07:33.097505+00:00",
+    "provider": "openrouter",
+    "task": "extract_document_requirements",
+    "tokens_in": 960,
+    "tokens_out": 500,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:07:38.179569+00:00",
+    "provider": "openrouter",
+    "task": "estimate_complexity",
+    "tokens_in": 950,
+    "tokens_out": 400,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:07:55.321034+00:00",
+    "provider": "openrouter",
+    "task": "final_scoring",
+    "tokens_in": 2381,
+    "tokens_out": 1800,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:08:15.824876+00:00",
+    "provider": "openrouter",
+    "task": "final_scoring",
+    "tokens_in": 2381,
+    "tokens_out": 1232,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:08:17.913520+00:00",
+    "provider": "openrouter",
+    "task": "first_pass_filter",
+    "tokens_in": 897,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:08:25.306526+00:00",
+    "provider": "openrouter",
+    "task": "check_deadline",
+    "tokens_in": 523,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:08:31.845935+00:00",
+    "provider": "openrouter",
+    "task": "scam_detection",
+    "tokens_in": 836,
+    "tokens_out": 318,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:08:54.484596+00:00",
+    "provider": "openrouter",
+    "task": "deep_eligibility",
+    "tokens_in": 1283,
+    "tokens_out": 1062,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:02.839820+00:00",
+    "provider": "openrouter",
+    "task": "first_pass_filter",
+    "tokens_in": 893,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:11.052193+00:00",
+    "provider": "openrouter",
+    "task": "check_deadline",
+    "tokens_in": 412,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:15.693914+00:00",
+    "provider": "openrouter",
+    "task": "scam_detection",
+    "tokens_in": 758,
+    "tokens_out": 600,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:19.037033+00:00",
+    "provider": "openrouter",
+    "task": "scam_detection",
+    "tokens_in": 771,
+    "tokens_out": 600,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:22.114911+00:00",
+    "provider": "openrouter",
+    "task": "first_pass_filter",
+    "tokens_in": 1171,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:27.180967+00:00",
+    "provider": "openrouter",
+    "task": "check_deadline",
+    "tokens_in": 754,
+    "tokens_out": 300,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:42.172580+00:00",
+    "provider": "openrouter",
+    "task": "scam_detection",
+    "tokens_in": 969,
+    "tokens_out": 600,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:47.080003+00:00",
+    "provider": "openrouter",
+    "task": "scam_detection",
+    "tokens_in": 1113,
+    "tokens_out": 573,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:54.805651+00:00",
+    "provider": "openrouter",
+    "task": "deep_eligibility",
+    "tokens_in": 1555,
+    "tokens_out": 898,
+    "cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-12-31T13:09:55.700950+00:00",
+    "provider": "openrouter",
+    "task": "generate_email_subject",
+    "tokens_in": 92,
+    "tokens_out": 40,
+    "cost_usd": 0.0
   }
 ]
