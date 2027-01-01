@@ -31087,10 +31087,10 @@
     "status": "suspicious",
     "credibility_status": "SUSPICIOUS",
     "source_tier": "TIER_3",
-    "reasoning": "The listing is on a third‑party aggregator and provides only a generic Gmail address for contact, with no official University of St Andrews email or direct link to an official program page. The claim of a fully funded summer school covering travel, accommodation and fees for all international participants is unusually generous and lacks a clear funding source, which are common red flags for scams.",
+    "reasoning": "The page is hosted on a third‑party aggregator (opportunitiescorners.com) and provides only a generic Gmail address for contact, with no official University of St Andrews email or direct link to a university web page. Legitimate fully‑funded summer schools normally list a university‑domain application portal or official contact details.",
     "id": "a63d776bd9904be8",
     "first_seen": "2026-12-29T13:23:20.494547+00:00",
-    "last_updated": "2026-12-29T13:23:20.494569+00:00"
+    "last_updated": "2027-01-01T13:27:27.040658+00:00"
   },
   "69775d84438c95fd": {
     "url": "https://opportunitiescorners.com/ayfn-japan-spring-culture-camp-2027/",
@@ -31098,10 +31098,10 @@
     "status": "scam",
     "credibility_status": "HIGH_RISK",
     "source_tier": "TIER_3",
-    "reasoning": "The listing requires applicants to upload a \"Proof of application fee\" despite claiming the program is fully funded, and the official contact is a generic Gmail address. Additionally, there are inconsistencies (Tokyo vs Osaka, 5‑day vs 6‑day duration) that suggest the offer is not legitimate.",
+    "reasoning": "The listing requires a \"Proof of application fee\" and mentions a visa processing fee support, indicating applicants must pay money to apply. The official contact is a generic Gmail address and no verifiable AYFN or AYFN Academy website is provided, which are classic red flags for scholarship scams.",
     "id": "69775d84438c95fd",
     "first_seen": "2026-12-29T13:24:05.751909+00:00",
-    "last_updated": "2026-12-29T13:24:05.751933+00:00"
+    "last_updated": "2027-01-01T13:28:01.885765+00:00"
   },
   "6b38d76b209937a0": {
     "url": "https://www.opportunitiesforafricans.com/the-renaissance-africa-energy-internship-programme-2027/",
@@ -31127,23 +31127,24 @@
     "eligibility_status": "PROBABLY_INELIGIBLE",
     "model_eligibility_status": "PROBABLY_INELIGIBLE",
     "missing_requirements": [
-      "Proof of current employment as a journalist in an African news organization",
-      "Copy of a qualifying published story (or broadcast clip) dated between Dec 1 2025 and Dec 1 2026",
-      "Official English language test certificate (if the contest requires formal proof)"
+      "Proof of journalism employment or freelance work in Africa",
+      "Copy of a qualifying published story (English or with translation)",
+      "Confirmation of English‑language proficiency certificate (if required)"
     ],
     "blocking_issues": [
-      "Not a journalist (no evidence of employment with a news media outlet)",
-      "Not working in Africa (currently based in Lao PDR)",
-      "No published journalistic piece submitted for the contest"
+      "Not a journalist (career mismatch)",
+      "No published journalism piece within required dates",
+      "Currently based outside Africa (working location not verified as Africa)"
     ],
     "addressable_gaps": [
-      "Obtain a verifiable English proficiency test score (e.g., Duolingo, MOI) if required",
-      "Produce a published journalism piece within the required date window"
+      "Could produce a published journalism piece within the required timeframe",
+      "Could demonstrate current work for an African media outlet",
+      "Could provide evidence of English proficiency if required"
     ],
-    "reasoning": "The award requires applicants to be English‑speaking journalists **working in Africa** for print, broadcast, or online news media and to submit a published piece from Dec 1 2025‑Dec 1 2026. Gulilat is an AI developer/marketing specialist/psychologist based in Laos, with no indication of journalism employment or a published journalistic work. These are hard eligibility gaps. English proficiency can be demonstrated, but the core requirement of being a journalist working in Africa is not met.",
+    "reasoning": "The program requires applicants to be English‑speaking journalists working in Africa with a published piece from Dec 1 2025–Dec 1 2026 and ≤10 years of journalism experience. The candidate is an AI developer/psychologist, not a journalist, has no evidence of journalism work or a qualifying published story, and is currently based in Laos, not Africa. These are hard blockers. No nationality restriction is stated, so citizenship is acceptable.",
     "id": "cc316f41356b7e9e",
     "first_seen": "2026-12-29T13:26:12.290626+00:00",
-    "last_updated": "2026-12-29T13:26:12.290649+00:00"
+    "last_updated": "2027-01-01T13:29:03.593680+00:00"
   },
   "80af92770a8953cb": {
     "url": "https://www.abstechconnect.com/scholarships/call-for-applications-qwen-ambassador-program-2026",
@@ -31424,10 +31425,10 @@
     "url": "https://www2.fundsforngos.org/fellowships/apply-now-act-foundation-scale-up-grants-for-proven-impact-africa",
     "title": "Apply Now: ACT Foundation Scale-up Grants for Proven Impact (Africa) - fundsforNGOs",
     "status": "closed",
-    "deadline": "2026-12-18",
+    "deadline": null,
     "id": "f4c11c0a75af6e97",
     "first_seen": "2026-12-30T12:43:40.321987+00:00",
-    "last_updated": "2026-12-30T12:43:40.322017+00:00"
+    "last_updated": "2027-01-01T13:29:42.549488+00:00"
   },
   "552216dcf97828a8": {
     "url": "https://www.femaleswitch.com/annie_ai_app/tpost/tg7k3pgy41-top-10-incubators-for-early-stage-startu",
@@ -31614,13 +31615,13 @@
   "5bb759ba653c3f2f": {
     "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/czech-government-scholarships-2026-27-fully-funded-masters-phd-for-developing-countries",
     "title": "Czech Government Scholarships 2026/27 – Fully Funded Master’s & PhD for Developing Countries - OYA Opportunities | OYA Opportunities",
-    "status": "analyzed",
+    "status": "closed",
     "score": 4.8,
     "category": "scholarships",
     "official_url": "https://oyaop.com/opportunity/scholarships-and-fellowships/czech-government-scholarships-2026-27-fully-funded-masters-phd-for-developing-countries",
     "location": null,
     "remote": null,
-    "deadline": null,
+    "deadline": "2025-09-30",
     "reward": "fully_funded",
     "estimated_value": null,
     "eligibility_status": "PROBABLY_ELIGIBLE",
@@ -31630,7 +31631,7 @@
     "requirements": [],
     "id": "5bb759ba653c3f2f",
     "first_seen": "2026-12-31T13:02:21.104425+00:00",
-    "last_updated": "2026-12-31T13:02:21.104442+00:00"
+    "last_updated": "2027-01-01T13:29:29.938394+00:00"
   },
   "d1d51f070f2b0fd0": {
     "url": "https://opportunitiescorners.com/oecd-internship-2027/",
@@ -31775,5 +31776,153 @@
     "id": "87c29c429575219d",
     "first_seen": "2026-12-31T13:09:54.894065+00:00",
     "last_updated": "2026-12-31T13:09:54.894085+00:00"
+  },
+  "f5da5e50af44d5c4": {
+    "url": "https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme/",
+    "title": "Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Verified degree classification (2:1 or 2:2)",
+      "Proof of O’Level/WAEC/GCE credits",
+      "English language proof via O’Level (if not covered by other tests)"
+    ],
+    "blocking_issues": [
+      "Non‑Nigerian nationality (PTDF requires Nigerian citizenship and NIN)",
+      "No National Youth Service Corps (NYSC) certificate",
+      "No National Identity Number (NIN)",
+      "Missing required five O’Level/WAEC/GCE credits (including English and Mathematics)",
+      "Undergraduate degree classification not verified as at least Second Class Upper (2:1) or Second Class Lower (2:2) with relevant experience"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The PTDF scholarship explicitly requires applicants to be Nigerian citizens (evidence: National Identity Number (NIN) and NYSC certificate). The candidate is Ethiopian and does not possess a NIN or NYSC discharge. Additionally, the program mandates five O’Level credits (including English and Mathematics) and a minimum 2:1 (or 2:2 with relevant experience) undergraduate classification, neither of which are demonstrated for the candidate. These are hard, non‑addressable blockers.",
+    "id": "f5da5e50af44d5c4",
+    "first_seen": "2027-01-01T13:31:29.802149+00:00",
+    "last_updated": "2027-01-01T13:31:29.802168+00:00"
+  },
+  "02dbb42bd0592af1": {
+    "url": "https://www.linkedin.com/posts/global-south-opportunities_mcw-global-young-leaders-fellowship-2027-activity-7524838180810858496-SmHh",
+    "title": "MCW Global Young Leaders Fellowship 2027–2028: Fully Funded International Leadership Programme for Young People Worldwide | Global South Opportunities",
+    "status": "closed",
+    "deadline": "2026-12-03",
+    "id": "02dbb42bd0592af1",
+    "first_seen": "2027-01-01T13:32:18.829085+00:00",
+    "last_updated": "2027-01-01T13:32:18.829103+00:00"
+  },
+  "921a75df26d9dc6b": {
+    "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/iias-asia-in-the-world-fellowship-programme-2027-2028-fully-funded-international-research-fellowship-in-the-netherlands",
+    "title": "IIAS Asia in the World Fellowship Programme 2027–2028 | Fully Funded International Research Fellowship in the Netherlands - OYA Opportunities | OYA Opportunities",
+    "status": "closed",
+    "deadline": "2026-09-10",
+    "id": "921a75df26d9dc6b",
+    "first_seen": "2027-01-01T13:32:55.529795+00:00",
+    "last_updated": "2027-01-01T13:32:55.529814+00:00"
+  },
+  "86742041ea7b13b3": {
+    "url": "https://opportunitytracker.ug/opportunity/fully-funded-apply-for-the-fias-fellowship-programme-2027-2028-in-france",
+    "title": "FULLY FUNDED: Apply For The FIAS Fellowship Programme… | OpportunityTracker",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Doctoral degree required (candidate only has a BSc)",
+      "At least two years of full‑time research experience after PhD required (candidate lacks a PhD)"
+    ],
+    "addressable_gaps": [
+      "English language proof (candidate can obtain a Duolingo or MOI certificate if required)"
+    ],
+    "reasoning": "The FIAS Fellowship explicitly requires applicants to possess a doctoral degree and have at least two years of full‑time research experience after obtaining that PhD. Gulilat holds only a BSc and has no PhD, so she does not meet the core degree and post‑PhD experience requirements. Nationality is not a barrier (open to all countries) and the mobility rule is satisfied, but the degree requirement is a hard blocker.",
+    "id": "86742041ea7b13b3",
+    "first_seen": "2027-01-01T13:33:39.600021+00:00",
+    "last_updated": "2027-01-01T13:33:39.600041+00:00"
+  },
+  "904b9af9aeb399b5": {
+    "url": "https://opportunitiescorners.com/swire-summer-internship-2027/",
+    "title": "Swire Summer Internship 2027 in Hong Kong (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "PROBABLY_INELIGIBLE",
+    "model_eligibility_status": "PROBABLY_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Must be a currently enrolled undergraduate or postgraduate student (candidate is a working professional, not a student)",
+      "Must be in penultimate year or final year with graduation timeline matching internship dates (candidate graduated in 2021)"
+    ],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (Duolingo, MOI certificate) to satisfy the English requirement"
+    ],
+    "reasoning": "The Swire Summer Internship explicitly requires applicants to be undergraduate or postgraduate students, preferably in their penultimate year or final year with graduation expected by July 2028 (or Sep‑Dec 2027). Gulilat is a working professional who graduated in 2021 and is not currently enrolled in any academic program, which directly conflicts with the student‑status requirement. While English proficiency can be addressed, the lack of current student status is a hard blocker.",
+    "id": "904b9af9aeb399b5",
+    "first_seen": "2027-01-01T13:34:49.449609+00:00",
+    "last_updated": "2027-01-01T13:34:49.449623+00:00"
+  },
+  "a2f16ebde1ed6dec": {
+    "url": "https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027/",
+    "title": "The Masakhane Research Foundation paid research fellowship 2027 for early-career African researchers ($10,000 stipend)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Degree level mismatch / not within 3 years of highest degree (early‑career requirement)",
+      "Residency not in Africa (must be residing in an African country)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The fellowship requires applicants to be either a master's student, a PhD candidate, or within 3 years of their highest degree (2 years for women). Gulilat holds only a BSc (graduated 2021), is not enrolled in a graduate program, and it has been over 5 years since her last degree, violating the early‑career criterion. Additionally, applicants must be residing in Africa; Gulilat is currently residing in Vientiane, Lao PDR, which fails the residency requirement. Both criteria are hard blockers.",
+    "id": "a2f16ebde1ed6dec",
+    "first_seen": "2027-01-01T13:36:05.421630+00:00",
+    "last_updated": "2027-01-01T13:36:05.421647+00:00"
+  },
+  "e3c5b218fdf7a936": {
+    "url": "https://www.advance-africa.com/African-Union-Research-Grants.html",
+    "title": "African Union Research Grants 2027/2028 | AU Open Call for Proposals |",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Explicit rule on whether applicants must be currently enrolled as a student",
+      "Maximum age limit for applicants",
+      "Degree-level prerequisite (BSc vs Master's/PhD)",
+      "Geographic/residency requirement (Africa-based or remote-eligible)",
+      "Alignment with thematic priorities (post‑harvest, renewable energy, water/sanitation)",
+      "Application fee thresholds, required documents, and any partial‑funding constraints"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain a recognized Master's degree or equivalent to meet the postgraduate level expectation",
+      "Earn a Duolingo/MOI English certificate to satisfy English proficiency requirements",
+      "Clarify whether the programme mandates residence within Africa or ability to secure visas",
+      "Check if there is an age cap (candidate is 27 years old)"
+    ],
+    "reasoning": "The African Union Research Grants 2027/2028 page lists many related programmes and links but does not explicitly state core eligibility conditions such as whether the applicant must be a current student, the maximum age allowed, the required academic level (BSc vs Master's), or residence location. Gulilat Kasiye Worku is a working professional (not a student), holds only a BSc (undergraduate), and resides in Vientiane, Laos. She can obtain English proficiency through a MOI certificate and eventually pursue a master's, but these steps depend on criteria that are either absent or unverifiable on the page. Her Ethiopian nationality is consistent with the African Union scope, yet the program may still require an African base of operations or visa sponsorship. Therefore, a key disqualifier—current student status—is unknown and could exclude her.",
+    "id": "e3c5b218fdf7a936",
+    "first_seen": "2027-01-01T13:38:05.421199+00:00",
+    "last_updated": "2027-01-01T13:38:05.421216+00:00"
+  },
+  "2fa701909afd6fcd": {
+    "url": "https://nerdzfactory.org/hubert-h-humphrey-fellowship-program-2027-2028-fully-funded-to-the-united-states",
+    "title": "Hubert H. Humphrey Fellowship Program 2027/2028 (Fully Funded to the United States) – NerdzFactory Foundation",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "List of eligible countries / confirmation that Ethiopia participates in the Humphrey Program for 2027/2028",
+      "Verification of at least 5 years of full-time professional experience (graduated 2021, borderline)",
+      "Country-specific application deadline and required documents",
+      "Proof of limited prior experience in the United States",
+      "Evidence of leadership ability and public service commitment",
+      "Minimum English proficiency threshold/test accepted by the program"
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "No IELTS/TOEFL yet — can obtain Duolingo English Test or MOI certificate from Injibara University",
+      "Must apply through the U.S. Embassy/Fulbright Commission in Ethiopia (not Lao PDR) and meet the country-specific deadline",
+      "Need academic transcripts and two letters of recommendation including an employer reference"
+    ],
+    "reasoning": "The Humphrey Fellowship is a non-degree, mid-career professional program, which fits the candidate's status as a working professional (not a student) — so no student-status blocker. He holds a BSc (meets the bachelor's requirement) and is 27, and the page states no age cap. The two criteria that could actually exclude him are unresolved on this page: (1) 'Be a citizen of an eligible country' — the page never lists eligible countries, and Humphrey eligibility is determined by country-specific U.S. Embassy/Fulbright Commission participation, so Ethiopian eligibility cannot be verified from this text; (2) 'At least 5 years of full-time professional experience' — he graduated in 2021, so he is at roughly the 5-year threshold and the exact count is unverified. English proficiency is an addressable gap (no IELTS/TOEFL yet, but Duolingo or an MOI certificate can be obtained). 'Limited prior U.S. experience' and 'leadership/public service commitment' appear satisfiable from his profile but are not documented here.",
+    "id": "2fa701909afd6fcd",
+    "first_seen": "2027-01-01T13:44:25.449671+00:00",
+    "last_updated": "2027-01-01T13:44:25.449690+00:00"
   }
 }
