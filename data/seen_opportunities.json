@@ -31477,7 +31477,7 @@
   "5d879958b6865062": {
     "url": "https://meetinglyai.com/blog/companies-hiring-remotely-worldwide-2027",
     "title": "Companies Hiring Remotely Worldwide in 2027",
-    "status": "analyzed",
+    "status": "unknown",
     "score": 3.6,
     "category": "remote_jobs",
     "official_url": "https://meetinglyai.com/blog/companies-hiring-remotely-worldwide-2027",
@@ -31486,14 +31486,24 @@
     "deadline": null,
     "reward": "none",
     "estimated_value": null,
-    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "eligibility_status": "UNCERTAIN",
     "credibility_status": "LIKELY_LEGITIMATE",
     "source_tier": "TIER_4",
     "source_quality": 0,
     "requirements": [],
     "id": "5d879958b6865062",
     "first_seen": "2026-12-30T12:51:28.461627+00:00",
-    "last_updated": "2026-12-30T12:51:28.461643+00:00"
+    "last_updated": "2027-01-02T12:03:59.055606+00:00",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Proof of local work authorization or ability to be employed through an employer of record in the hiring company's jurisdiction.",
+      "Formal evidence of English proficiency (test score or certificate)."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an English proficiency test result (e.g., Duolingo English Test or MOI certificate) to demonstrate strong written English."
+    ],
+    "reasoning": "The program lists remote job opportunities with varying geographic eligibility. No explicit nationality, age, student‑status, or degree requirements are stated, so there are no hard blockers. However, many positions require 'strong written English' and 'local work authorization' (or eligibility to be employed via an employer of record). The candidate lacks a formal English test certificate (addressable) and it is unclear whether they can satisfy the local work‑authorization requirement for each employer, which could disqualify them for some roles."
   },
   "647db98d9f8b5e6d": {
     "url": "https://www.remogrid.com/blog/remote-work/remote-jobs-from-anywhere",
@@ -31924,5 +31934,202 @@
     "id": "2fa701909afd6fcd",
     "first_seen": "2027-01-01T13:44:25.449671+00:00",
     "last_updated": "2027-01-01T13:44:25.449690+00:00"
+  },
+  "42062d21c51409cc": {
+    "url": "https://thestudentscholarships.com/scholarships-international-students",
+    "title": "Scholarships for International Students 2026 and 2027",
+    "status": "closed",
+    "deadline": "2026-10-06",
+    "id": "42062d21c51409cc",
+    "first_seen": "2027-01-02T11:59:06.400620+00:00",
+    "last_updated": "2027-01-02T11:59:06.400634+00:00"
+  },
+  "1072b4a8d7439546": {
+    "url": "https://devgrantsdaily.com/industry/ai",
+    "title": "AI grants, hackathons and bounties: 118 open (Dec 2026)",
+    "status": "analyzed",
+    "score": 3.6,
+    "category": null,
+    "official_url": "https://devgrantsdaily.com/industry/ai",
+    "location": null,
+    "remote": null,
+    "deadline": null,
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_4",
+    "source_quality": null,
+    "requirements": [],
+    "id": "1072b4a8d7439546",
+    "first_seen": "2027-01-02T12:02:04.098750+00:00",
+    "last_updated": "2027-01-02T12:02:04.098765+00:00"
+  },
+  "842f53d15429c836": {
+    "url": "https://carraadesk.com/best-remote-job-platforms-for-2026-2027-work-from-anywhere",
+    "title": "Best Remote Job Platforms for 2026–2027 Work From Anywhere - Carraadesk.com",
+    "status": "filtered_out",
+    "reason": "Not a scholarship/fellowship; just a list of remote job platforms.",
+    "id": "842f53d15429c836",
+    "first_seen": "2027-01-02T12:02:21.363154+00:00",
+    "last_updated": "2027-01-02T12:02:21.363168+00:00"
+  },
+  "4a556b0097e150aa": {
+    "url": "https://opportunitiescorners.com/mbzuai-research-internship-2027/",
+    "title": "MBZUAI Research Internship 2027 in UAE (Fully Funded)",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [
+      "Official enrollment letter confirming final‑semester status",
+      "Detailed academic transcript covering all semesters",
+      "Proof of CGPA meeting the 3.5 threshold"
+    ],
+    "blocking_issues": [
+      "Not a current undergraduate student (must be enrolled in final semester)",
+      "Degree is in Psychology, not a STEM‑related major",
+      "Graduated in 2021; no ongoing enrollment",
+      "CGPA not provided (required minimum 3.5)"
+    ],
+    "addressable_gaps": [
+      "English proficiency test or exemption letter (candidate can obtain Duolingo or MOI certificate)"
+    ],
+    "reasoning": "The MBZUAI Research Internship requires the applicant to be an undergraduate student in a STEM-related major, have completed at least three years of study with a CGPA of 3.5, and be enrolled in the final semester of their degree. The candidate holds a BSc in Psychology (non‑STEM), graduated in 2021, and is currently a working professional, not enrolled in any university program. Therefore the core eligibility criteria are not met. Language requirements are addressable, but the student‑status and field‑of‑study blockers are hard and unresolvable.",
+    "id": "4a556b0097e150aa",
+    "first_seen": "2027-01-02T12:05:29.307735+00:00",
+    "last_updated": "2027-01-02T12:05:29.307750+00:00"
+  },
+  "86c2a8778dda5e14": {
+    "url": "https://www.opportunitiesforafricans.com/the-tony-elumelu-foundation-entrepreneurship-programme-teep-2027/",
+    "title": "The Tony Elumelu Foundation Entrepreneurship Programme (TEEP) 2027 for young African Entrepreneurs. ($5,000 in Seed Capital)",
+    "status": "analyzed",
+    "score": 3.5,
+    "category": null,
+    "official_url": "https://www.opportunitiesforafricans.com/the-tony-elumelu-foundation-entrepreneurship-programme-teep-2027/",
+    "location": null,
+    "remote": null,
+    "deadline": "2027-03-01",
+    "reward": "partial",
+    "estimated_value": null,
+    "eligibility_status": "PROBABLY_ELIGIBLE",
+    "credibility_status": "LIKELY_LEGITIMATE",
+    "source_tier": "TIER_3",
+    "source_quality": 7,
+    "requirements": [],
+    "id": "86c2a8778dda5e14",
+    "first_seen": "2027-01-02T12:07:50.233927+00:00",
+    "last_updated": "2027-01-02T12:07:50.233943+00:00"
+  },
+  "f59598944ea23231": {
+    "url": "https://opportunitylab.net/west-africa-research-funding-open-now-november-2026",
+    "title": "PhD, Fellowship and Research Grant Opportunities for West Africans",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Nationality/region mismatch (Ethiopian, not West African)",
+      "Degree level mismatch (holds BSc, not a PhD candidate/postdoc)"
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The program explicitly states it is for PhD candidates, postdocs and researchers from West African countries (Nigeria, Ghana, Senegal and the rest of West Africa). The candidate is an Ethiopian national (East Africa) and holds only a BSc, working as a professional, not a PhD candidate or postdoc. These criteria are hard blockers.",
+    "id": "f59598944ea23231",
+    "first_seen": "2027-01-02T12:09:38.631696+00:00",
+    "last_updated": "2027-01-02T12:09:38.631715+00:00"
+  },
+  "f5af136934541814": {
+    "url": "https://opportunitiesforeveryone.net/atlantic-fellows-for-social-and-economic-equity-2027-2028-fully-funded-international-fellowship-at-lse",
+    "title": "Atlantic Fellows for Social and Economic Equity 2027–2028: Fully Funded International Fellowship at LSE | opportunitiesforeveryone.net",
+    "status": "unknown",
+    "eligibility_status": "UNCERTAIN",
+    "model_eligibility_status": "UNCERTAIN",
+    "missing_requirements": [
+      "Verified proof of ≥7 years of experience working on inequality issues.",
+      "Official English‑language test results meeting LSE's criteria."
+    ],
+    "blocking_issues": [],
+    "addressable_gaps": [
+      "Obtain an English‑language test score accepted by LSE (e.g., IELTS, TOEFL, or other recognized test).",
+      "Provide documented evidence of at least seven years of relevant experience (e.g., CV detailing roles, dates, and impact)."
+    ],
+    "reasoning": "The programme requires at least seven years of experience challenging inequality and proof of meeting LSE's English‑language requirements. The candidate's profile does not confirm the 7‑year experience threshold, and no accepted English test score is provided (Duolingo may not be accepted by LSE). All other criteria (nationality, degree level, age) are met or not restricted.",
+    "id": "f5af136934541814",
+    "first_seen": "2027-01-02T12:11:15.764881+00:00",
+    "last_updated": "2027-01-02T12:11:15.764899+00:00"
+  },
+  "7dd416d58f47dbe0": {
+    "url": "https://www.globalsouthopportunities.com/2026/12/02/fellowship-342",
+    "title": "Knight-Bagehot Fellowship at Columbia University 2027–2028: Fully Funded International Opportunity - Global South Opportunities",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Lacks required journalism background; not a reporter/editor/freelance journalist.",
+      "Does not have the minimum four years of business/economics/financial journalism experience."
+    ],
+    "addressable_gaps": [],
+    "reasoning": "The Knight-Bagehot Fellowship explicitly requires applicants to be experienced journalists with at least four years of professional experience in business, economics, or financial journalism. The candidate is a working professional in AI development, marketing, psychology, and community leadership, with no demonstrated journalism background, thus does not meet the core professional experience requirement. All other criteria (bachelor's degree, nationality, age) are satisfied or not restrictive.",
+    "id": "7dd416d58f47dbe0",
+    "first_seen": "2027-01-02T12:12:46.771580+00:00",
+    "last_updated": "2027-01-02T12:12:46.771596+00:00"
+  },
+  "c619ce4801be7f9c": {
+    "url": "https://www.afterschoolafrica.com/87242/hubert-humphrey-fellowships",
+    "title": "USA: Fully Funded Hubert Humphrey Fellowships 2027/2028 for International Students",
+    "status": "closed",
+    "deadline": "2026-08-10",
+    "id": "c619ce4801be7f9c",
+    "first_seen": "2027-01-02T12:13:10.497312+00:00",
+    "last_updated": "2027-01-02T12:13:10.497328+00:00"
+  },
+  "5e1dd49ce21e975c": {
+    "url": "https://daadscholarship.com/hertz-fellowship-2027-2028-approaching-deadline-apply-using-these-simple-steps",
+    "title": "Hertz Fellowship 2027-2028 Approaching Deadline: Apply Using These Simple Steps - Fully-funded Scholarships 2027-2028 For International Students By DAADScholarships.com",
+    "status": "closed",
+    "deadline": "2026-10-30",
+    "id": "5e1dd49ce21e975c",
+    "first_seen": "2027-01-02T12:13:55.643724+00:00",
+    "last_updated": "2027-01-02T12:13:55.643735+00:00"
+  },
+  "2ba2c46aaecfb8c1": {
+    "url": "https://www.africaeuropeinnovation.net/capacity-building/princeton-in-africa-fellowship-nexus-programme-2027-2028",
+    "title": "Princeton in Africa Fellowship Nexus Programme 2027–2028 – Africa-Europe Innovation Platform",
+    "status": "closed",
+    "deadline": null,
+    "id": "2ba2c46aaecfb8c1",
+    "first_seen": "2027-01-02T12:14:20.972609+00:00",
+    "last_updated": "2027-01-02T12:14:20.972627+00:00"
+  },
+  "f17bc77988f7ce4d": {
+    "url": "https://thegrantindex.com/g/adlershof-startup-lab-berlin-startup-scholarship",
+    "title": "Adlershof Startup Lab (Berlin Startup Scholarship) — grant",
+    "status": "ineligible",
+    "eligibility_status": "CONFIRMED_INELIGIBLE",
+    "model_eligibility_status": "CONFIRMED_INELIGIBLE",
+    "missing_requirements": [],
+    "blocking_issues": [
+      "Team size requirement: candidate is a solo founder, but the scholarship is only for teams of 2‑5 founders.",
+      "Berlin residency requirement: candidate is not a registered resident of Berlin."
+    ],
+    "addressable_gaps": [
+      "Candidate could form a team with 1‑4 additional co‑founders.",
+      "Candidate could obtain a registered residence in Berlin before the scholarship start date."
+    ],
+    "reasoning": "The program explicitly requires (a) a team of 2‑5 founders with a prototype, and (b) that each founder be a registered resident of Berlin for the entire scholarship period. The candidate is a solo founder (team size 1) and currently resides in Vientiane, Laos, not Berlin. These are hard blockers that cannot be assumed to be met.",
+    "id": "f17bc77988f7ce4d",
+    "first_seen": "2027-01-02T12:15:23.174192+00:00",
+    "last_updated": "2027-01-02T12:15:23.174211+00:00"
+  },
+  "57db758bd675e774": {
+    "url": "https://www.facebook.com/groups/2992953417400836/posts/30344666628469479",
+    "title": "Sam Well on Facebook: \"Fully Funded Scholarships for International Students 2027/2028 APPLY LINK: https://studyabroad.nspsc…\"",
+    "status": "suspicious",
+    "credibility_status": "SUSPICIOUS",
+    "source_tier": "TIER_4",
+    "reasoning": "The post advertises fully funded scholarships via a third‑party link on a Facebook group, with no official website, sponsor verification, or contact details, which are common indicators of a potentially fraudulent offer.",
+    "id": "57db758bd675e774",
+    "first_seen": "2027-01-02T12:19:44.988521+00:00",
+    "last_updated": "2027-01-02T12:19:44.988538+00:00"
   }
 }

@@ -2300,11 +2300,13 @@
   "42062d21c51409cc": {
     "url": "https://thestudentscholarships.com/scholarships-international-students",
     "title": "Scholarships for International Students 2026 and 2027",
-    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "reason": "closed at discovery; likely annual",
     "retry_analysis": true,
     "snippet": "# Scholarships for International Students 2026 and 2027: Fully Funded Options, Eligibility and How to Apply\n## Best Scholarships for International Students at a Glance\n| Scholarship | Destination | Level | Funding | Application Route | Current Timing |\n|---|---|---|---|---|---|\n| Chevening Scholarship | United Kingdom | Masters | Full financial support | Direct scholarship application | Open until October 6, 2026 |\n| Commonwealth Masters Scholarship | United Kingdom | Masters | Full tuition, airfare and about USD 2,311 monthly outside London or USD 2,700 in London | CSC plus nomination route | Opens September 8, 2026 | [...] \n| Swiss Government Excellence | Switzerland | Research, PhD and selected arts Masters | About USD 3,029 monthly plus eligible benefits | Country route with Swiss academic support for research | 2027 to 2028 applications open | [...] \n| France Excellence Eiffel | France | Masters and PhD | About USD 1,393 monthly at Masters level and USD 2,437 at PhD level plus selected services | French institution nomination | Cycle specific |\n| Australia Awards | Australia | Country and program specific | Full tuition, travel, living support and health cover | Participating country route | Main 2027 cycle closed |",
     "id": "42062d21c51409cc",
-    "added": "2026-12-28T14:14:20.341169+00:00"
+    "added": "2027-01-02T11:59:06.439185+00:00",
+    "last_checked": "2027-01-02T11:59:04.629851",
+    "last_known_deadline": "2026-10-06"
   },
   "74af689f2ee46adf": {
     "url": "https://www.scholarshiptab.com/masters/2",
@@ -2312,34 +2314,8 @@
     "last_known_deadline": "2026-02-27",
     "reason": "closed at discovery; likely annual",
     "id": "74af689f2ee46adf",
-    "added": "2026-12-28T14:14:36.736571+00:00"
-  },
-  "1072b4a8d7439546": {
-    "url": "https://devgrantsdaily.com/industry/ai",
-    "title": "AI grants, hackathons and bounties: 118 open (Dec 2026)",
-    "reason": "ANALYSIS_UNAVAILABLE — final_scoring: incomplete or invalid response after retry",
-    "retry_analysis": true,
-    "snippet": "# AI grants, hackathons and bounties\n| Program | Amount | Deadline | Who can apply | Region |\n|---|---|---|---|---|\n| Google Agent Harness on Physical Engineering's Last Exam, Kaggle 2026Hackathon, Google | $400,000 in total prizes: First Prize $250,000, Second Prize $100,000, Third Prize $50,000 | 5 Jan 2027 | Registered Kaggle users aged 18 or the age of majority where they live, whichever is older. | Worldwide | [...] \n| Pi Next Hackathon 2026: 200,000 USDT for apps on PiHackathon, Pi Network | 200,000 USDT total prize pool, plus up to 20 million Pi in ecosystem marketing support | 5 Jan 2027 | Developers, startups and teams worldwide with a Pi account and the Pi Browser. | Worldwide | [...] \n| Open Agentic Web Challenge 2026Hackathon, Cognizant, hosted on Devpost | $10,000 in cash prizes | 11 Jan 2027 | Individuals over the age of majority where they live, teams of such individuals, and registered... | Worldwide |",
-    "id": "1072b4a8d7439546",
-    "added": "2026-12-28T14:20:13.280102+00:00"
-  },
-  "842f53d15429c836": {
-    "url": "https://carraadesk.com/best-remote-job-platforms-for-2026-2027-work-from-anywhere",
-    "title": "Best Remote Job Platforms for 2026–2027 Work From Anywhere - Carraadesk.com",
-    "retry_analysis": true,
-    "snippet": "12 Best Remote Job Platforms for 2026–2027 — Work From Anywhere\n\nWant a fully remote job but tired of wading through fake “remote” listings? Here are the 12 best platforms that actually deliver legitimate, high-quality remote roles worldwide.\n\nWhat You Get (Across All Platforms)  \n• Access to 100,000+ live remote roles globally  \n• Salary transparency on many listings  \n• Timezone and location filters  \n• Scam-free, vetted employers (on curated boards)  \n• Direct apply — no middlemen [...] Who Should Use These  \n• Anyone seeking 100% remote work (not hybrid)  \n• Developers, designers, marketers, writers, support specialists  \n• Digital nomads and location-independent professionals  \n• Entry-level to executive-level candidates  \n• Non-US applicants welcome (timezone filters available)\n\nTop 12 Platforms\n1. LinkedIn Jobs — linkedin.com/jobs  \nLargest professional network. Use “Remote” location filter. Optimise headline with “remote” + your role.",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
-    "id": "842f53d15429c836",
-    "added": "2026-12-28T14:21:02.726439+00:00"
-  },
-  "5d879958b6865062": {
-    "url": "https://meetinglyai.com/blog/companies-hiring-remotely-worldwide-2027",
-    "title": "Companies Hiring Remotely Worldwide in 2027",
-    "retry_analysis": true,
-    "snippet": "As of December 20, 2026: Fully remote job listings increased by 33% during Q3 2026 on FlexJobs, but fewer than 5% of remote vacancies advertised on the platform throughout 2025 offered unrestricted geographic flexibility.\n\n## 1. Companies hiring remotely worldwide in 2027\n\nThe following employers advertised remote opportunities or maintained international recruitment programs as of December 20, 2026. Individual vacancies may close or change during 2027, so confirm availability before applying. [...] \n## CloudLinux\nCloudLinux describes its workforce as fully remote, with flexible working hours. Its indexed recruitment listings nevertheless specify eligible countries.\n\nExamples include:\n- Sales Engineer — Japan, South Korea and Singapore.\n- Graduate Engineer — Georgia, Armenia, Serbia, Montenegro and Poland.\n- Senior ML Engineer, Malware Detection — Poland, Spain, Georgia, Bulgaria, Armenia and Montenegro. [...] \n## More international remote employers to watch\nThese companies have a history of advertising location-independent opportunities. Their current worldwide vacancies and individual eligibility requirements remain unconfirmed.\n\n## 2. Understanding geographic restrictions on international remote jobs\n\nFully remote companies can still limit recruitment to particular countries or regions. Read the location field and employment conditions before spending time on an application.",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
-    "id": "5d879958b6865062",
-    "added": "2026-12-28T14:21:27.324181+00:00"
+    "added": "2027-01-02T11:59:06.469171+00:00",
+    "last_checked": "2027-01-02T11:59:06.467835"
   },
   "647db98d9f8b5e6d": {
     "url": "https://www.remogrid.com/blog/remote-work/remote-jobs-from-anywhere",
@@ -2455,28 +2431,67 @@
   "c619ce4801be7f9c": {
     "url": "https://www.afterschoolafrica.com/87242/hubert-humphrey-fellowships",
     "title": "USA: Fully Funded Hubert Humphrey Fellowships 2027/2028 for International Students",
-    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "reason": "closed at discovery; likely annual",
     "retry_analysis": true,
     "snippet": "# USA: Fully Funded Hubert H. Humphrey Fellowship 2027/2028 for International Students\n## Who can Apply For The Fully Funded Hubert Humphrey Fellowships for International Students?\n* Be a citizen of an eligible country\n* Have an undergraduate (first university or Bachelor’s) degree\n* Have a minimum of five years of full-time professional experience\n* Demonstrated leadership qualities and a record of public service in the community\n* Limited experience in the United States\n* Demonstrated English language ability [...] \n## How to Apply:\n* Complete answers to all questions; essay responses in English must thoroughly address the prompt.\n* Two letters of reference in English; one must be from the applicant’s current employer.\n* Official transcripts in English: Ensure all transcripts uploaded by the applicant are official, valid documents. Transcripts must list courses taken and grades received. Diplomas need only be uploaded if the transcript does not show proof that the degree was obtained. [...] \nAfter national selection, independent review committees review nominations in the United States, and final candidate approval is determined by the J. William Fulbright Foreign Scholarship Board. After receiving approval from the Fulbright Foreign Scholarship Board, the U.S. Embassies and Binational Fulbright Commissions will inform candidates of their status.\n\nVisit the Application Webpage for Details",
     "id": "c619ce4801be7f9c",
-    "added": "2027-01-01T13:41:53.128645+00:00"
+    "added": "2027-01-02T12:13:10.537236+00:00",
+    "last_known_deadline": "2026-08-10"
   },
   "5e1dd49ce21e975c": {
     "url": "https://daadscholarship.com/hertz-fellowship-2027-2028-approaching-deadline-apply-using-these-simple-steps",
     "title": "Hertz Fellowship 2027-2028 Approaching Deadline: Apply Using These Simple Steps - Fully-funded Scholarships 2027-2028 For International Students By DAADScholarships.com",
     "retry_analysis": true,
     "snippet": "# Hertz Fellowship 2027-2028 Approaching Deadline: Apply Using These Simple Steps\n## Make your next scholarship move.\nYour first check is eligibility: you must be a U.S. citizen or permanent resident. International students holding only a student visa do not meet that rule, even if they already attend an American university. For eligible applicants, the next decision is whether their academic stage fits the 2027 funding cycle.\n\nStatus:Open for applications; funding starts in fall 2027.\n\nWho qualifies:U.S. citizens or permanent residents normally entering their first or second PhD year in fall 2027. [...] \n## What Does the Hertz Fellowship Cover, and What About Summer?\n| Funding situation | Published support | What to plan? |\n|---|---|---|\n| Coordination with another fellowship | The NSF example provides $44,000 for Hertz-funded nine-month periods and a $9,000 annual Hertz supplement during NSF-funded periods. | Your combination requires coordination; these figures are not automatic for every external award. |\n| Dependent children | An additional $5,000 per year. | Include childcare and family expenses in your budget. | [...] \n## How Do You Submit a Strong 2027 Hertz Fellowship Application?\nApply directly through the Hertz portal and build your answers around evidence of your scientific thinking. A formal proposed research project is not required.\n1. Confirm your fit. Review the official Hertz eligibility criteria against your citizenship, field and projected PhD year.\n2. Start your application. Use the Hertz Fellowship application portal. Check its current instructions and any fee information before submitting.",
-    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "reason": "closed at discovery; likely annual",
     "id": "5e1dd49ce21e975c",
-    "added": "2027-01-01T13:42:17.079390+00:00"
+    "added": "2027-01-02T12:13:55.681659+00:00",
+    "last_known_deadline": "2026-10-30"
   },
   "2ba2c46aaecfb8c1": {
     "url": "https://www.africaeuropeinnovation.net/capacity-building/princeton-in-africa-fellowship-nexus-programme-2027-2028",
     "title": "Princeton in Africa Fellowship Nexus Programme 2027–2028 – Africa-Europe Innovation Platform",
-    "reason": "ANALYSIS_UNAVAILABLE — deep_eligibility: incomplete or invalid response after retry",
+    "reason": "closed at discovery; likely annual",
     "retry_analysis": true,
     "snippet": "Opportunities\n\nOpportunities\n\n## Capacity Building\n\n### Princeton in Africa Fellowship Nexus Programme 2027–2028\n\n#### About\n\n### Overview\n\nApplications are open for the Princeton in Africa (PiAf) Fellowship Programme 2027–2028, offering 12-month paid professional placements with organisations working across the African continent. [...] For the 2027–2028 cycle, PiAf is also expanding its Innovation Fellowship opportunities, connecting emerging professionals with organisations and investors contributing to Africa’s innovation economy.\n\n### Who Can Apply?\n\nThe fellowship targets young professionals and current undergraduate students who will graduate by June 2027.\n\nApplicants must meet the following eligibility requirements:",
     "id": "2ba2c46aaecfb8c1",
-    "added": "2027-01-01T13:43:21.018002+00:00"
+    "added": "2027-01-02T12:14:21.012739+00:00",
+    "last_known_deadline": null
+  },
+  "8fcd19926f8c357d": {
+    "url": "https://gogetscholarship.com/gates-cambridge-scholarship-2027-2028",
+    "title": "Gates Cambridge Scholarship 2027-2028 | Fully Funded UK",
+    "reason": "ANALYSIS_UNAVAILABLE — final_scoring: incomplete or invalid response after retry",
+    "retry_analysis": true,
+    "snippet": "# Gates Cambridge Scholarship 2027–2028 in the UK: Fully Funded Postgraduate Scholarship\n## Scholarship Overview\nThe Gates Cambridge Scholarship 2027-2028 is a fully funded postgraduate scholarship for outstanding international students who wish to study at the University of Cambridge in the United Kingdom. Established in 2000 through a donation from the Bill and Melinda Gates Foundation, the programme supports talented candidates who demonstrate academic excellence, leadership potential, and a commitment to improving the lives of others. [...] \n## Gates Cambridge Scholarship 2027–2028 Details\n| Category | Information |\n| --- | --- |\n| Eligible Applicants | International students |\n| Funding Type | Fully funded |\n| Available Courses | Eligible postgraduate programmes |\n| Application Method | Online |\n| International Deadlines | 8 December 2026 or 6 January 2027, depending on the course |",
+    "id": "8fcd19926f8c357d",
+    "added": "2027-01-02T12:17:16.928398+00:00"
+  },
+  "311474443257cda7": {
+    "url": "https://brightscholarship.com/fully-funded-scholarships-for-international-students-2025",
+    "title": "Fully Funded Scholarships for International Students 2027/2028 - Bright Scholarship",
+    "retry_analysis": true,
+    "snippet": "# Fully Funded Scholarships for International Students:\n## 1# British Chevening Scholarship UK:\nApplications are invited to apply for British Chevening Scholarship 2027 in United Kingdom. All International Students from Chevening-eligible countries are eligible to apply for Chevening Scholarship. Students from 160 countries those who want to pursue their Masters Degree from UK are encouraged to apply. This is the one of the most prestigious scholarship offered by the Government. Fully Funded Scholarships are available for the academic session of 2027/28. [...] \n## 3# Czech Republic Scholarship for International Students:\nApplications are invited to apply for Czech Government Scholarship 2027 in Czech Republic. All International Students from developing countries are eligible to apply for Czech Republic Scholarship. Students those who want to undertake their Bachelors Degree, Masters Degree or Doctoral Degree from Czechia are encouraged to apply. This is the Fully Funded Scholarship to Study Free in Europe for the academic session of 2027/28. [...] \n## 5# Taiwan Government Scholarship for International Students:\nApplications are invited to apply for the Taiwan Government Scholarship for International Students 2027 in Taiwan. All International Students from all over the world are eligible to apply for Scholarships in Universities of Taiwan. Students those who want to pursue their Masters/MPhil Degree or PhD Degree from Taiwan are encouraged to apply. Taiwan Universities are offering Fully Funded Scholarships for students all around the world. The award is available for the academic session of 2027-28.",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "311474443257cda7",
+    "added": "2027-01-02T12:18:07.022192+00:00"
+  },
+  "001418dc3c85949c": {
+    "url": "https://mindshipglobal.com/opportunities/erasmus-mundus-mipdal-scholarship-2027-2028",
+    "title": "Erasmus Mundus MIPDaL Scholarship 2027–2028 (Fully Funded)",
+    "retry_analysis": true,
+    "snippet": "# Erasmus Mundus MIPDaL Scholarship 2027–2028 in Europe (Fully Funded)\n## Quick Overview\n| Opportunity overview |  |\n|---|---|\n| Duration | 12 Months |\n| Academic Credits | 60 ECTS |\n| Monthly Stipend | €1,400 |\n| Available Scholarships | Up to 12 per Intake |\n| Eligible Applicants | International Students |\n| Language of Instruction | English, French or Spanish, depending on the study pathway |\n| English Requirement | Normally CEFR C1, with limited B2+ exceptions |\n| Deadline | 15 January 2027 |",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "001418dc3c85949c",
+    "added": "2027-01-02T12:18:35.246174+00:00"
+  },
+  "415f41bb8211333e": {
+    "url": "https://scholarsroad.org/mext-japanese-government-scholarship-2027-2028-fully-funded-scholarship-for-international-students-apply-now-on-scholarsroad-org",
+    "title": "MEXT Japanese Government Scholarship 2027-2028 | Fully Funded Scholarship for International Students – Apply Now on ScholarsRoad.org - Scholars Road",
+    "retry_analysis": true,
+    "snippet": "# Search\nMay 3, 2026\n\nAre you dreaming of studying in Japan with full financial support? The MEXT Japanese Government Scholarship 2027-2028 (also known as the Monbukagakusho Scholarship) is now open for international students from over 80+ countries. This prestigious, fully funded scholarship offers a life-changing opportunity to pursue Undergraduate, Master’s, and PhD programs at top Japanese universities — completely free of cost.",
+    "reason": "legitimacy check returned an unparseable reply; retry on a later run",
+    "id": "415f41bb8211333e",
+    "added": "2027-01-02T12:19:05.416122+00:00"
   }
 }

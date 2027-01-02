@@ -1,183 +1,5 @@
 [
   {
-    "at": "2026-12-06T14:25:45.422764+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/ResearchKMUTT/photos/three-international-research-grants-for-2026-are-now-open-1-call-for-proposals-2/122226581360330861: 400"
-  },
-  {
-    "at": "2026-12-06T14:25:57.695284+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.meritleaders.com/grants/iki-small-grants-8th-call-for-proposals-2027: 402"
-  },
-  {
-    "at": "2026-12-06T14:26:33.786556+00:00",
-    "kind": "scan_complete",
-    "message": "daily scan finished",
-    "matches": 0,
-    "stats": {
-      "discovered": 275,
-      "already_seen": 54,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 2,
-      "legit_unknown": 1,
-      "ineligible": 3,
-      "closed": 7,
-      "deep_analyzed": 1,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 3,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 54
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 284,
-          "after_dedupe": 275
-        }
-      },
-      "signal_rescued": 6,
-      "deduped": 0
-    }
-  },
-  {
-    "at": "2026-12-06T14:26:33.789840+00:00",
-    "kind": "run",
-    "mode": "scan",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 275,
-      "already_seen": 54,
-      "known_scam": 0,
-      "fetch_failed": 1,
-      "first_pass_dropped": 0,
-      "scam": 2,
-      "legit_unknown": 1,
-      "ineligible": 3,
-      "closed": 7,
-      "deep_analyzed": 1,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 3,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "discovery": {
-        "tavily": {
-          "attempted": 20,
-          "successful": 20,
-          "429": 0,
-          "403": 0,
-          "errors": 0,
-          "candidates": 160,
-          "queries_planned": 20,
-          "disabled_reason": ""
-        },
-        "rss": {
-          "attempted": 4,
-          "successful": 4,
-          "failed": 0,
-          "skipped_dead": 1,
-          "candidates": 56
-        },
-        "api": {
-          "sources": 2,
-          "healthy": 2,
-          "failed": 0,
-          "candidates": 54
-        },
-        "seed": {
-          "attempted": 14,
-          "candidates": 14
-        },
-        "total": {
-          "raw": 284,
-          "after_dedupe": 275
-        }
-      },
-      "signal_rescued": 6,
-      "deduped": 0,
-      "matches": 0
-    }
-  },
-  {
-    "at": "2026-12-07T16:46:35.170694+00:00",
-    "kind": "run",
-    "mode": "watchlist",
-    "environment": "github_actions",
-    "stats": {
-      "discovered": 0,
-      "already_seen": 0,
-      "known_scam": 0,
-      "fetch_failed": 0,
-      "first_pass_dropped": 0,
-      "scam": 1,
-      "legit_unknown": 0,
-      "ineligible": 0,
-      "closed": 0,
-      "deep_analyzed": 1,
-      "scored_high": 0,
-      "eligibility_demoted": 0,
-      "jina_fetch": 0,
-      "jina_failed": 0,
-      "snippet_fallback": 0,
-      "legit_unparseable": 0,
-      "trusted_thin_pass": 0,
-      "reopened": 2,
-      "matches": 0
-    }
-  },
-  {
-    "at": "2026-12-07T16:46:35.373880+00:00",
-    "kind": "scan_start",
-    "message": "daily scan started"
-  },
-  {
-    "at": "2026-12-07T16:48:28.482343+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
-  },
-  {
-    "at": "2026-12-07T16:51:43.529972+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.facebook.com/theindependentphotographer/posts/dont-miss-out-our-2026-open-call-award-is-closing-tonight-rom-landscapes-to-port/1564004699098961: 400"
-  },
-  {
-    "at": "2026-12-07T16:58:42.114941+00:00",
-    "kind": "error",
-    "message": "Fetch failed for https://www.inspireopportunities.com/2026/03/7-funding-opportunities-for-african.html: 404"
-  },
-  {
     "at": "2026-12-07T17:00:57.318864+00:00",
     "kind": "scan_complete",
     "message": "daily scan finished",
@@ -4512,6 +4334,187 @@
       },
       "signal_rescued": 3,
       "analysis_unavailable": 3,
+      "deduped": 0,
+      "matches": 0
+    }
+  },
+  {
+    "at": "2027-01-02T11:59:04.788105+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://thestudentscholarships.com/scholarships-international-students: 403"
+  },
+  {
+    "at": "2027-01-02T12:04:00.934814+00:00",
+    "kind": "run",
+    "mode": "watchlist",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 0,
+      "already_seen": 0,
+      "known_scam": 0,
+      "fetch_failed": 0,
+      "first_pass_dropped": 1,
+      "scam": 0,
+      "legit_unknown": 0,
+      "ineligible": 1,
+      "closed": 1,
+      "deep_analyzed": 1,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 1,
+      "legit_unparseable": 0,
+      "trusted_thin_pass": 0,
+      "signal_rescued": 1,
+      "reopened": 4,
+      "matches": 0
+    }
+  },
+  {
+    "at": "2027-01-02T12:04:01.195716+00:00",
+    "kind": "scan_start",
+    "message": "daily scan started"
+  },
+  {
+    "at": "2027-01-02T12:08:15.377172+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+    "at": "2027-01-02T12:15:23.314963+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://gogetscholarship.com/gates-cambridge-scholarship-2027-2028: 403"
+  },
+  {
+    "at": "2027-01-02T12:18:35.303769+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://scholarsroad.org/mext-japanese-government-scholarship-2027-2028-fully-funded-scholarship-for-international-students-apply-now-on-scholarsroad-org: HTTPSConnectionPool(host='scholarsroad.org', port=443): Max retries exceeded with url: /mext-japanese-government-scholarship-2027-2028-fully-funded-scholarship-for-international-students-apply-now-on-scholarsroad-org (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'scholarsroad.org'. (_ssl.c:1018)\")))"
+  },
+  {
+    "at": "2027-01-02T12:19:05.628626+00:00",
+    "kind": "error",
+    "message": "Fetch failed for https://www.facebook.com/groups/2992953417400836/posts/30344666628469479: 400"
+  },
+  {
+    "at": "2027-01-02T12:19:46.806969+00:00",
+    "kind": "scan_complete",
+    "message": "daily scan finished",
+    "matches": 0,
+    "stats": {
+      "discovered": 275,
+      "already_seen": 41,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 1,
+      "legit_unknown": 0,
+      "ineligible": 5,
+      "closed": 3,
+      "deep_analyzed": 1,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 3,
+      "legit_unparseable": 3,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 49
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 279,
+          "after_dedupe": 275
+        }
+      },
+      "signal_rescued": 3,
+      "analysis_unavailable": 1,
+      "deduped": 0
+    }
+  },
+  {
+    "at": "2027-01-02T12:19:46.811956+00:00",
+    "kind": "run",
+    "mode": "scan",
+    "environment": "github_actions",
+    "stats": {
+      "discovered": 275,
+      "already_seen": 41,
+      "known_scam": 0,
+      "fetch_failed": 1,
+      "first_pass_dropped": 0,
+      "scam": 1,
+      "legit_unknown": 0,
+      "ineligible": 5,
+      "closed": 3,
+      "deep_analyzed": 1,
+      "scored_high": 0,
+      "eligibility_demoted": 0,
+      "jina_fetch": 0,
+      "jina_failed": 0,
+      "snippet_fallback": 3,
+      "legit_unparseable": 3,
+      "trusted_thin_pass": 0,
+      "discovery": {
+        "tavily": {
+          "attempted": 20,
+          "successful": 20,
+          "429": 0,
+          "403": 0,
+          "errors": 0,
+          "candidates": 160,
+          "queries_planned": 20,
+          "disabled_reason": ""
+        },
+        "rss": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "skipped_dead": 1,
+          "candidates": 56
+        },
+        "api": {
+          "sources": 2,
+          "healthy": 2,
+          "failed": 0,
+          "candidates": 49
+        },
+        "seed": {
+          "attempted": 14,
+          "candidates": 14
+        },
+        "total": {
+          "raw": 279,
+          "after_dedupe": 275
+        }
+      },
+      "signal_rescued": 3,
+      "analysis_unavailable": 1,
       "deduped": 0,
       "matches": 0
     }
